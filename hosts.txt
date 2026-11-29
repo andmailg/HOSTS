@@ -50,6 +50,7 @@
 0.0.0.0 prebid.a-mo.net
 0.0.0.0 sync.a-mo.net
 0.0.0.0 use3-sync.a-mo.net
+0.0.0.0 a-mx.com
 0.0.0.0 id.a-mx.com
 0.0.0.0 a-traffic.net
 0.0.0.0 s.a-traffic.net
@@ -720,6 +721,7 @@
 0.0.0.0 cs.ifedata.ru
 0.0.0.0 gurgle.ign.com
 0.0.0.0 kraken.ignimgs.com
+0.0.0.0 pg.ignimgs.com
 0.0.0.0 assets.ikhnaie.link
 0.0.0.0 assets.ikhnaie.me
 0.0.0.0 d.illuma-tech.com
@@ -765,6 +767,8 @@
 0.0.0.0 iqm.com
 0.0.0.0 cs.iqzone.com
 0.0.0.0 sync.iqzonertb.live
+0.0.0.0 deed.ironrainstorm.me
+0.0.0.0 0.deed.ironrainstorm.me
 0.0.0.0 journeyswitch.work
 0.0.0.0 go-us8.jumptrk.org
 0.0.0.0 cdn.justpremium.com
@@ -922,6 +926,7 @@
 0.0.0.0 new-programmatic.com
 0.0.0.0 match.new-programmatic.com
 0.0.0.0 events.newsroom.bi
+0.0.0.0 experiences.newsroom.bi
 0.0.0.0 icu.newsroom.bi
 0.0.0.0 cookies.nextmillmedia.com
 0.0.0.0 atp.nexus-network-systems.com
@@ -1034,8 +1039,13 @@
 0.0.0.0 sync.outbrain.com
 0.0.0.0 widget-pixels.outbrain.com
 0.0.0.0 widgets.outbrain.com
+0.0.0.0 amplify-imp.outbrainimg.com
+0.0.0.0 b1-nldc1-win.outbrainimg.com
+0.0.0.0 b1t-nldc1.outbrainimg.com
+0.0.0.0 dsp.outbrainimg.com
 0.0.0.0 images.outbrainimg.com
 0.0.0.0 log.outbrainimg.com
+0.0.0.0 mcdp-nldc1.outbrainimg.com
 0.0.0.0 mv.outbrainimg.com
 0.0.0.0 tcheck.outbrainimg.com
 0.0.0.0 widget-pixels.outbrainimg.com
@@ -1292,6 +1302,7 @@
 0.0.0.0 ds.serving-sys.ru
 0.0.0.0 setka.news
 0.0.0.0 cdn.setka.news
+0.0.0.0 btlr.sharethrough.com
 0.0.0.0 match.sharethrough.com
 0.0.0.0 cdn.rendering.sharethrough.com
 0.0.0.0 eqt-gc.rendering.sharethrough.com
@@ -1384,6 +1395,7 @@
 0.0.0.0 sync.springserve.com
 0.0.0.0 s.srvsynd.com
 0.0.0.0 bid.sspnet.tech
+0.0.0.0 stableid.online
 0.0.0.0 sync.srv.stackadapt.com
 0.0.0.0 stat-sputnik.ru
 0.0.0.0 stat.media
@@ -1673,5 +1685,3 @@
 0.0.0.0 cdn.ziffstatic.com
 0.0.0.0 pg.ziffstatic.com
 0.0.0.0 ksk.t.zucks.net
-0.0.0.0 id.a-mx.com
-0.0.0.0 a-mx.com
