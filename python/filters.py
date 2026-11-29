@@ -307,7 +307,7 @@ PROTECTED_FAMILIES = [
 # =============================================================================
 AD_APEX_BLACKLIST = [
     # === Цифры / Прочее ===
-    "1dmp.io", "2mdn.net", "24smi.net", "24smi.info",
+    "1dmp.io", "2xclick.ru", "2mdn.net", "24smi.net", "24smi.info",
     "33across.com", "3lift.com", "4dex.io", "360yield.com",
     "360playvid.com",
 
@@ -360,7 +360,7 @@ AD_APEX_BLACKLIST = [
     "hbrd.io", "hybrid.ai",
 
     # === I ===
-    "ia.box", "id5-sync.com", "ifedata.ru", "imrworldwide.com",
+    "ia.box", "ib-ibi.com", "id5-sync.com", "ifedata.ru", "imrworldwide.com",
     "indexww.com", "infolinks.com", "infox.sg", "ingage.tech", "injectoften.com",
     "inmobi.com", "insiad.com", "intent.ai", "intentiq.com",
     "iqm.com", "iqzone.com",
@@ -436,7 +436,7 @@ AD_APEX_BLACKLIST = [
     "uuidksinc.net",
 
     # === V ===
-    "vdo.ai", "videohead.tech", "videonow.ru", "viadata.store",
+    "vdo.ai", "vdsprts.ru", "videohead.tech", "videonow.ru", "viadata.store",
     "vidoomy.com", "viisfxlg.com", "vigo.tech", "vindicosuite.com",
     "vistarsagency.com", "visiblemeasures.com", "vk-analytics.ru",
     "voxexchange.io",
@@ -549,7 +549,7 @@ STRICT_SUBDOMAINS_BLACKLIST_PATTERNS = [
     # === Yandex ===
     (
         r"(?:^|\.)(?:"
-        r"an|mdd|ads|awaps|bs|context|direct|pagead|uaas"
+        r"an|mc|mdd|ads|awaps|bs|context|direct|pagead|uaas"
         r"|abt\.s3"
         r")\.yandex\.[a-z]+$"
     ),
