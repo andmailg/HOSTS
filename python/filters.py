@@ -102,12 +102,12 @@ NEVER_BLOCK_DOMAINS = [
     "1c.ai", "1c.ru", 
 
     # === A ===
-    "adobedtm.com", "acast.com", "akamaized.net", "amazonaws.com", "ampproject.org",
-    "apptracer.ru", "aspnetcdn.com", "awin1.com",  "awswaf.com",
+    "adobedtm.com", "acast.com", "akamaized.net", "amazon.com", "amazonaws.com", "ampproject.org",
+    "apple.com", "apptracer.ru", "aspnetcdn.com", "awin1.com",  "awswaf.com",
     
     # === B ===
     "banki.ru", "bankrate.com", "bazr.ru", "bbc.com", "bbc.co.uk",
-    "bbci.co.uk", "backblazeb2.com", "bunny.net", "boltdns.net",
+    "bbci.co.uk", "bbcverticals.com", "backblazeb2.com", "bunny.net", "boltdns.net",
     "brightcove.com", "brightcove.net", "brightcovecdn.com", "browser-intake-datadoghq.com",
 
     # === C ===
@@ -116,7 +116,7 @@ NEVER_BLOCK_DOMAINS = [
     "cloudfront.net", "cookielaw.org", "createjs.com", "cyllene.co",
     
     # === D ===
-    "dailymotion.com", "ddos-guard.net", "disquscdn.com", "dmcdn.net",
+    "dailymotion.com", "ddos-guard.net", "debugbear.com", "disquscdn.com", "dmcdn.net",
     "dropcatch.com", "dzeninfra.ru",
 
     # === E ===
@@ -145,7 +145,7 @@ NEVER_BLOCK_DOMAINS = [
     "cackle.me", "kinescope.io", "kinescopecdn.net", "kpcdn.net",
 
     # === L ===
-    "licdn.com",
+    "licdn.com", "live-video.net",
 
     # === M ===
     "mapgenie.io", "mave.digital", "media-amazon.com", "mindbox.ru",
@@ -161,11 +161,11 @@ NEVER_BLOCK_DOMAINS = [
     "openstreetmap.org",
     
     # === P ===
-    "pic4net.com", "plyr.io", "privacy-center.org", "privacy-mgmt.com",
+    "pic4net.com", "plyr.io", "privacy-center.org", "privacy-mgmt.com", "pushwoosh.com",
     
     # === R ===
     "rackcdn.com", "recaptcha.net", "rferl.org", "rbk.ru",
-    "redditmedia.com", "rutubelist.ru", "rtbcdn.ru",
+    "redditmedia.com", "riddle.com", "rutubelist.ru", "rtbcdn.ru",
     
     # === S ===
     "sber.ru", "sberbank.ru", "sberdevices.ru", "scdn.co",
@@ -177,7 +177,7 @@ NEVER_BLOCK_DOMAINS = [
     # === T ===
     "t-static.ru", "t.me", "t2.ru", "tbank.ru", "telegram.org",
     "telesco.pe", "tiktokcdn-us.com", "tildaapi.com", "tildacdn.com",
-    "timepad.ru", "travelatacdn.ru", "travelpayouts.com", "trustarc.com",
+    "timepad.ru", "tinypass.com", "travelatacdn.ru", "travelpayouts.com", "trustarc.com",
     "truste.com", "twimg.com", "twitter.com",
     
     # === U ===
@@ -216,7 +216,7 @@ PROTECTED_FAMILIES = [
     "1mi.media", "1mi-media.ru",
 
     # === A ===
-    "apple.com",
+    
 
     # === B ===
     "bazr.ru", "beeline.ru",
@@ -249,7 +249,7 @@ PROTECTED_FAMILIES = [
     "ixbt.com", "iz.ru",
 
     # === K ===
-    "knightlab.com", "kp.ru",
+    "knightlab.com", "kp.ru", "kraeuterhaus.de",
 
     # === L ===
     "lenta.ru", "linkedin.com",
@@ -425,7 +425,7 @@ AD_APEX_BLACKLIST = [
     # === T ===
     "taboola.com", "tagsrvcs.com", "tapad.com", "tappx.com", "targetads.io",
     "targetrtb.com", "teads.tv", "teads-xo.com", "telecid.ru",
-    "terratraf.com", "thrtle.com", "tinypass.com", "tns-counter.ru",
+    "terratraf.com", "thrtle.com", "tns-counter.ru",
     "traffaret.com", "trafmag.com", "tracookiepixel.xyz", "travelaudience.com",
     "travelpayouts.com", "tremorhub.com", "trustedstack.com", "turn.com",
     "tynt.com",
@@ -543,14 +543,13 @@ STRICT_SUBDOMAINS_BLACKLIST_PATTERNS = [
     # === Y ===
 
     # === Yahoo ===
-    r"(?:^|\.)(?:geo|pbd|pbs|ssp|bats\.video)\.yahoo.com$",
+    r"(?:^|\.)(?:pbd|pbs|ssp|bats\.video)\.yahoo.com$",
     r"^analytics.*\.yahoo\.[a-z]+$",
 
     # === Yandex ===
     (
         r"(?:^|\.)(?:"
-        r"an|mc|mdd|ads|awaps|bs|context|direct|pagead|uaas"
-        r"|abt\.s3"
+        r"an|mc|mdd|ads|awaps|bs|context|direct|pagead"
         r")\.yandex\.[a-z]+$"
     ),
     r"(?:^|\.)log\.strm\.yandex\.[a-z]+$",

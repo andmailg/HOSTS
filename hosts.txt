@@ -269,7 +269,6 @@
 0.0.0.0 web-banner.ads.aps.amazon-adsystem.com
 0.0.0.0 web-video.ads.aps.amazon-adsystem.com
 0.0.0.0 aes.us-east.3px.axp.amazon-adsystem.com
-0.0.0.0 unagi-na.amazon.com
 0.0.0.0 prod.us-east-1.cxm-bcn.publisher-services.amazon.dev
 0.0.0.0 tracker.exchange.amitydigital.io
 0.0.0.0 np1-cs.amx1.net
@@ -281,7 +280,6 @@
 0.0.0.0 api-taboola.com
 0.0.0.0 a.c.appier.net
 0.0.0.0 gocm.c.appier.net
-0.0.0.0 daf.xp.apple.com
 0.0.0.0 b.applovin.com
 0.0.0.0 exchange.appnerve.net
 0.0.0.0 arcspire.io
@@ -308,8 +306,6 @@
 0.0.0.0 icv.bannernow.com
 0.0.0.0 stats.bannernow.com
 0.0.0.0 storage.bannernow.com
-0.0.0.0 gnl-live.bbcverticals.com
-0.0.0.0 static-web-assets.gnl-common.bbcverticals.com
 0.0.0.0 autocontext.begun.ru
 0.0.0.0 ssp.bestssp.com
 0.0.0.0 c.betrad.com
@@ -518,7 +514,6 @@
 0.0.0.0 srv.datacygnal.io
 0.0.0.0 stream.datago.ru
 0.0.0.0 d5p.de17a.com
-0.0.0.0 cdn.debugbear.com
 0.0.0.0 match.deepintent.com
 0.0.0.0 demdex.net
 0.0.0.0 dpm.demdex.net
@@ -791,7 +786,6 @@
 0.0.0.0 assets.kontext.so
 0.0.0.0 bid.kontext.so
 0.0.0.0 identity.kp.house
-0.0.0.0 cdn.kraeuterhaus.de
 0.0.0.0 cs.krushmedia.com
 0.0.0.0 usermatch.krxd.net
 0.0.0.0 sync.kueez.com
@@ -822,7 +816,6 @@
 0.0.0.0 api.linkitbe.ru
 0.0.0.0 linkssp.ru
 0.0.0.0 sp.linkssp.ru
-0.0.0.0 prod.ivs-device-config.live-video.net
 0.0.0.0 cs.lkqd.net
 0.0.0.0 csync.loopme.me
 0.0.0.0 lotus-dsp.ru
@@ -984,10 +977,8 @@
 0.0.0.0 heartbeats.omtrdc.net
 0.0.0.0 pixel.onaudience.com
 0.0.0.0 impressions.onelink.me
-0.0.0.0 cdn.onesignal.com
 0.0.0.0 onetag-sys.com
 0.0.0.0 pixel.dsp.onetarget.ru
-0.0.0.0 geolocation.onetrust.com
 0.0.0.0 tracker.open-adsyield.com
 0.0.0.0 sync.opendsp.ru
 0.0.0.0 openfpcdn.io
@@ -1091,7 +1082,6 @@
 0.0.0.0 rainbet.post-view.com
 0.0.0.0 trck.postbank.de
 0.0.0.0 jadserve.postrelease.com
-0.0.0.0 service.pravo.ru
 0.0.0.0 presage.io
 0.0.0.0 dsp-2.presage.io
 0.0.0.0 ms-cookie-sync.presage.io
@@ -1134,8 +1124,6 @@
 0.0.0.0 req.pm2.punchmedia.ru
 0.0.0.0 push4site.com
 0.0.0.0 iz.push4site.com
-0.0.0.0 api.pushwoosh.com
-0.0.0.0 cdn.pushwoosh.com
 0.0.0.0 cm.pxltag.com
 0.0.0.0 q-bid.ru
 0.0.0.0 sp.q-bid.ru
@@ -1213,7 +1201,6 @@
 0.0.0.0 a.ria.ru
 0.0.0.0 cm.ria.ru
 0.0.0.0 sync.richaudience.com
-0.0.0.0 www.riddle.com
 0.0.0.0 mid.rkdms.com
 0.0.0.0 api.rlcdn.com
 0.0.0.0 ats.rlcdn.com
@@ -1479,7 +1466,6 @@
 0.0.0.0 mcs.tiktokw.us
 0.0.0.0 mssdk.tiktokw.us
 0.0.0.0 static2.tinkoffjournal.ru
-0.0.0.0 cdn.tinypass.com
 0.0.0.0 tns-counter.ru
 0.0.0.0 cm.tns-counter.ru
 0.0.0.0 www.tns-counter.ru
@@ -1490,7 +1476,6 @@
 0.0.0.0 cdn.traffaret.com
 0.0.0.0 yahoo2.global.transmit.live
 0.0.0.0 ads.travelaudience.com
-0.0.0.0 www.travelpayouts.com
 0.0.0.0 partners.tremorhub.com
 0.0.0.0 a.tribalfusion.com
 0.0.0.0 s.tribalfusion.com
@@ -1642,7 +1627,6 @@
 0.0.0.0 geoip.xoalt.com
 0.0.0.0 h.xoalt.com
 0.0.0.0 static.xoalt.com
-0.0.0.0 geo.yahoo.com
 0.0.0.0 pbd.yahoo.com
 0.0.0.0 pbs.yahoo.com
 0.0.0.0 bats.video.yahoo.com
@@ -1654,11 +1638,8 @@
 0.0.0.0 ups.analytics.yahoo.com
 0.0.0.0 mc.yandex.com
 0.0.0.0 mdd.yandex.net
-0.0.0.0 abt.s3.yandex.net
 0.0.0.0 an.yandex.ru
 0.0.0.0 mc.yandex.ru
-0.0.0.0 uaas.yandex.ru
-0.0.0.0 verify.yandex.ru
 0.0.0.0 log.strm.yandex.ru
 0.0.0.0 yellowblue.io
 0.0.0.0 cs-ob.yellowblue.io
