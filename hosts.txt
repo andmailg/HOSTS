@@ -309,6 +309,7 @@
 0.0.0.0 stats.bannernow.com
 0.0.0.0 storage.bannernow.com
 0.0.0.0 gnl-live.bbcverticals.com
+0.0.0.0 static-web-assets.gnl-common.bbcverticals.com
 0.0.0.0 autocontext.begun.ru
 0.0.0.0 ssp.bestssp.com
 0.0.0.0 c.betrad.com
@@ -616,6 +617,10 @@
 0.0.0.0 ps.eyeota.net
 0.0.0.0 api.feedad.com
 0.0.0.0 x.fidelity-media.com
+0.0.0.0 fireworkadservices1.com
+0.0.0.0 fireworkanalytics.com
+0.0.0.0 fireworkapi1.com
+0.0.0.0 cdn1-api.fireworktv.com
 0.0.0.0 ad-events.flashtalking.com
 0.0.0.0 cdn.flashtalking.com
 0.0.0.0 d9.flashtalking.com
@@ -640,8 +645,10 @@
 0.0.0.0 cache.pythia.futureplc.com
 0.0.0.0 eventsproxy.gargantuan.futureplc.com
 0.0.0.0 lobe.scv.public.sse-prod-eks-euw1.futureplc.engineering
+0.0.0.0 asset.fwcdn3.com
 0.0.0.0 fwmrm.net
 0.0.0.0 user-sync.fwmrm.net
+0.0.0.0 p2.fwpixel.com
 0.0.0.0 trck.fyrst.de
 0.0.0.0 cm-supply-web.gammaplatform.com
 0.0.0.0 gamoshi.io
@@ -713,6 +720,7 @@
 0.0.0.0 ssp.hybrid.ai
 0.0.0.0 st.hybrid.ai
 0.0.0.0 ia.box
+0.0.0.0 global.ib-ibi.com
 0.0.0.0 id5-sync.com
 0.0.0.0 api.id5-sync.com
 0.0.0.0 cdn.id5-sync.com
@@ -721,7 +729,6 @@
 0.0.0.0 cs.ifedata.ru
 0.0.0.0 gurgle.ign.com
 0.0.0.0 kraken.ignimgs.com
-0.0.0.0 pg.ignimgs.com
 0.0.0.0 assets.ikhnaie.link
 0.0.0.0 assets.ikhnaie.me
 0.0.0.0 d.illuma-tech.com
@@ -815,6 +822,7 @@
 0.0.0.0 api.linkitbe.ru
 0.0.0.0 linkssp.ru
 0.0.0.0 sp.linkssp.ru
+0.0.0.0 prod.ivs-device-config.live-video.net
 0.0.0.0 cs.lkqd.net
 0.0.0.0 csync.loopme.me
 0.0.0.0 lotus-dsp.ru
@@ -898,6 +906,7 @@
 0.0.0.0 mpartner.digital
 0.0.0.0 dsp.mpartner.digital
 0.0.0.0 mpsuadv.ru
+0.0.0.0 ad.mpsuadv.ru
 0.0.0.0 ad1.mpsuadv.ru
 0.0.0.0 ad2.mpsuadv.ru
 0.0.0.0 dmp.mpsuadv.ru
@@ -1380,6 +1389,7 @@
 0.0.0.0 csync.smilewanted.com
 0.0.0.0 tg.socdm.com
 0.0.0.0 solfrin.com
+0.0.0.0 chap.solidhill.pro
 0.0.0.0 sync.go.sonobi.com
 0.0.0.0 sparrow.ru
 0.0.0.0 images.sparrow.ru
@@ -1542,6 +1552,7 @@
 0.0.0.0 vdo.ai
 0.0.0.0 ortb.vdo.ai
 0.0.0.0 st.ads.prod.vdsprts.ru
+0.0.0.0 st.delivery.prod.vdsprts.ru
 0.0.0.0 st.sp.prod.vdsprts.ru
 0.0.0.0 ad-eu-bid.veonadx.com
 0.0.0.0 viadata.store
@@ -1641,10 +1652,13 @@
 0.0.0.0 signal-service.pbs.yahoo.com
 0.0.0.0 tb.pbs.yahoo.com
 0.0.0.0 ups.analytics.yahoo.com
+0.0.0.0 mc.yandex.com
 0.0.0.0 mdd.yandex.net
 0.0.0.0 abt.s3.yandex.net
 0.0.0.0 an.yandex.ru
+0.0.0.0 mc.yandex.ru
 0.0.0.0 uaas.yandex.ru
+0.0.0.0 verify.yandex.ru
 0.0.0.0 log.strm.yandex.ru
 0.0.0.0 yellowblue.io
 0.0.0.0 cs-ob.yellowblue.io
@@ -1685,8 +1699,3 @@
 0.0.0.0 cdn.ziffstatic.com
 0.0.0.0 pg.ziffstatic.com
 0.0.0.0 ksk.t.zucks.net
-0.0.0.0 mc.yandex.com
-0.0.0.0 mc.yandex.ru
-0.0.0.0 global.ib-ibi.com
-0.0.0.0 news.2xclick.ru
-0.0.0.0 st.delivery.prod.vdsprts.ru

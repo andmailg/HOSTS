@@ -205,6 +205,7 @@
 ||stats.bannernow.com^
 ||storage.bannernow.com^
 ||gnl-live.bbcverticals.com^
+||static-web-assets.gnl-common.bbcverticals.com^
 ||autocontext.begun.ru^
 ||ssp.bestssp.com^
 ||c.betrad.com^
@@ -413,6 +414,10 @@
 ||ps.eyeota.net^
 ||api.feedad.com^
 ||x.fidelity-media.com^
+||fireworkadservices1.com^
+||fireworkanalytics.com^
+||fireworkapi1.com^
+||cdn1-api.fireworktv.com^
 ||ad-events.flashtalking.com^
 ||cdn.flashtalking.com^
 ||d9.flashtalking.com^
@@ -433,7 +438,9 @@
 ||cache.pythia.futureplc.com^
 ||eventsproxy.gargantuan.futureplc.com^
 ||lobe.scv.public.sse-prod-eks-euw1.futureplc.engineering^
+||asset.fwcdn3.com^
 ||fwmrm.net^
+||p2.fwpixel.com^
 ||trck.fyrst.de^
 ||cm-supply-web.gammaplatform.com^
 ||gamoshi.io^
@@ -477,13 +484,13 @@
 ||meta.hostingradio.ru^
 ||hybrid.ai^
 ||ia.box^
+||global.ib-ibi.com^
 ||id5-sync.com^
 ||analytics.id5-tech.io^
 ||prebid.id5-tech.io^
 ||cs.ifedata.ru^
 ||gurgle.ign.com^
 ||kraken.ignimgs.com^
-||pg.ignimgs.com^
 ||assets.ikhnaie.link^
 ||assets.ikhnaie.me^
 ||d.illuma-tech.com^
@@ -561,6 +568,7 @@
 ||px.ads.linkedin.com^
 ||api.linkitbe.ru^
 ||linkssp.ru^
+||prod.ivs-device-config.live-video.net^
 ||cs.lkqd.net^
 ||csync.loopme.me^
 ||lotus-dsp.ru^
@@ -971,6 +979,7 @@
 ||csync.smilewanted.com^
 ||tg.socdm.com^
 ||solfrin.com^
+||chap.solidhill.pro^
 ||sync.go.sonobi.com^
 ||sparrow.ru^
 ||sync.sparteo.com^
@@ -1113,6 +1122,7 @@
 ||engage.vanilla.tools^
 ||vdo.ai^
 ||st.ads.prod.vdsprts.ru^
+||st.delivery.prod.vdsprts.ru^
 ||st.sp.prod.vdsprts.ru^
 ||ad-eu-bid.veonadx.com^
 ||viadata.store^
@@ -1180,10 +1190,13 @@
 ||c2shb-oao.ssp.yahoo.com^
 ||opus.analytics.yahoo.com^
 ||ups.analytics.yahoo.com^
+||mc.yandex.com^
 ||mdd.yandex.net^
 ||abt.s3.yandex.net^
 ||an.yandex.ru^
+||mc.yandex.ru^
 ||uaas.yandex.ru^
+||verify.yandex.ru^
 ||log.strm.yandex.ru^
 ||yellowblue.io^
 ||ad.yieldlab.net^
