@@ -23,6 +23,8 @@
 ||a-mx.com^
 ||a-traffic.net^
 ||prod.tahoe-analytics.publishers.advertising.a2z.com^
+||a.a47b.com^
+||aam.a47b.com^
 ||t.dsp.abdm.ru^
 ||phoenix.prod.ateam.acast.cloud^
 ||acint.net^
@@ -151,6 +153,8 @@
 ||stat.advideo.ru^
 ||cm-mx.advolve.io^
 ||adx.bid^
+||rtb-eu.adxe.com^
+||tracker.adxe.com^
 ||afrdtech.com^
 ||cs.afront.io^
 ||cs.agency2.ru^
@@ -169,7 +173,6 @@
 ||plugin-cdn.alphaintent.com^
 ||ads.altitude-arena.com^
 ||amazon-adsystem.com^
-||unagi-na.amazon.com^
 ||prod.us-east-1.cxm-bcn.publisher-services.amazon.dev^
 ||tracker.exchange.amitydigital.io^
 ||np1-cs.amx1.net^
@@ -181,7 +184,6 @@
 ||api-taboola.com^
 ||a.c.appier.net^
 ||gocm.c.appier.net^
-||daf.xp.apple.com^
 ||b.applovin.com^
 ||exchange.appnerve.net^
 ||arcspire.io^
@@ -204,8 +206,6 @@
 ||icv.bannernow.com^
 ||stats.bannernow.com^
 ||storage.bannernow.com^
-||gnl-live.bbcverticals.com^
-||static-web-assets.gnl-common.bbcverticals.com^
 ||autocontext.begun.ru^
 ||ssp.bestssp.com^
 ||c.betrad.com^
@@ -260,6 +260,7 @@
 ||cdn.celtra.com^
 ||celtraidentity.com^
 ||ceros.com^
+||dash.certainacorn.com^
 ||rtb.channelexco.com^
 ||mab.chartbeat.com^
 ||static.chartbeat.com^
@@ -278,6 +279,7 @@
 ||j.clarity.ms^
 ||k.clarity.ms^
 ||l.clarity.ms^
+||m.clarity.ms^
 ||n.clarity.ms^
 ||o.clarity.ms^
 ||q.clarity.ms^
@@ -343,7 +345,6 @@
 ||srv.datacygnal.io^
 ||stream.datago.ru^
 ||d5p.de17a.com^
-||cdn.debugbear.com^
 ||match.deepintent.com^
 ||demdex.net^
 ||trck.deutsche-bank.de^
@@ -531,6 +532,7 @@
 ||sync.iqzonertb.live^
 ||deed.ironrainstorm.me^
 ||journeyswitch.work^
+||cdn.js7k.com^
 ||go-us8.jumptrk.org^
 ||cdn.justpremium.com^
 ||match.justpremium.com^
@@ -544,7 +546,6 @@
 ||assets.kontext.so^
 ||bid.kontext.so^
 ||identity.kp.house^
-||cdn.kraeuterhaus.de^
 ||cs.krushmedia.com^
 ||usermatch.krxd.net^
 ||sync.kueez.com^
@@ -568,7 +569,6 @@
 ||px.ads.linkedin.com^
 ||api.linkitbe.ru^
 ||linkssp.ru^
-||prod.ivs-device-config.live-video.net^
 ||cs.lkqd.net^
 ||csync.loopme.me^
 ||lotus-dsp.ru^
@@ -733,6 +733,7 @@
 ||prism-tracking.pacvue.com^
 ||analytics.pangle-ads.com^
 ||plugin.ai.partner-alphaintent.com^
+||cdn.pathtosuccess.global^
 ||cdn.pbxai.com^
 ||floor.pbxai.com^
 ||s3sc.perfluence.net^
@@ -783,8 +784,6 @@
 ||tech.punchmedia.ru^
 ||req.pm2.punchmedia.ru^
 ||push4site.com^
-||api.pushwoosh.com^
-||cdn.pushwoosh.com^
 ||cm.pxltag.com^
 ||q-bid.ru^
 ||match.qtarget.tech^
@@ -856,7 +855,6 @@
 ||a.ria.ru^
 ||cm.ria.ru^
 ||sync.richaudience.com^
-||www.riddle.com^
 ||mid.rkdms.com^
 ||api.rlcdn.com^
 ||ats.rlcdn.com^
@@ -1060,7 +1058,6 @@
 ||mcs.tiktokw.us^
 ||mssdk.tiktokw.us^
 ||static2.tinkoffjournal.ru^
-||cdn.tinypass.com^
 ||tns-counter.ru^
 ||st.top100.ru^
 ||www.btd-cmh.tq-tungsten.com^
@@ -1068,7 +1065,6 @@
 ||traffaret.com^
 ||yahoo2.global.transmit.live^
 ||ads.travelaudience.com^
-||www.travelpayouts.com^
 ||partners.tremorhub.com^
 ||a.tribalfusion.com^
 ||s.tribalfusion.com^
@@ -1184,19 +1180,18 @@
 ||h.xoalt.com^
 ||static.xoalt.com^
 ||geo.yahoo.com^
+||noa.yahoo.com^
 ||pbd.yahoo.com^
 ||pbs.yahoo.com^
 ||bats.video.yahoo.com^
 ||c2shb-oao.ssp.yahoo.com^
 ||opus.analytics.yahoo.com^
+||pn.ybp.yahoo.com^
 ||ups.analytics.yahoo.com^
 ||mc.yandex.com^
 ||mdd.yandex.net^
-||abt.s3.yandex.net^
 ||an.yandex.ru^
 ||mc.yandex.ru^
-||uaas.yandex.ru^
-||verify.yandex.ru^
 ||log.strm.yandex.ru^
 ||yellowblue.io^
 ||ad.yieldlab.net^

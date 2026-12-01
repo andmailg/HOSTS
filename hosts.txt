@@ -56,6 +56,8 @@
 0.0.0.0 s.a-traffic.net
 0.0.0.0 s01.a-traffic.net
 0.0.0.0 prod.tahoe-analytics.publishers.advertising.a2z.com
+0.0.0.0 a.a47b.com
+0.0.0.0 aam.a47b.com
 0.0.0.0 t.dsp.abdm.ru
 0.0.0.0 phoenix.prod.ateam.acast.cloud
 0.0.0.0 acint.net
@@ -231,6 +233,8 @@
 0.0.0.0 cm-mx.advolve.io
 0.0.0.0 adx.bid
 0.0.0.0 id.adx.bid
+0.0.0.0 rtb-eu.adxe.com
+0.0.0.0 tracker.adxe.com
 0.0.0.0 afrdtech.com
 0.0.0.0 cs.afront.io
 0.0.0.0 cs.agency2.ru
@@ -291,6 +295,7 @@
 0.0.0.0 ads.avads.net
 0.0.0.0 cookiesync.axis-marketplace.com
 0.0.0.0 ay.delivery
+0.0.0.0 event.ay.delivery
 0.0.0.0 pbs-yahoo-us.ay.delivery
 0.0.0.0 wnsrvbjmeprtfrnfx.ay.delivery
 0.0.0.0 adsdkprod.azureedge.net
@@ -403,6 +408,7 @@
 0.0.0.0 media-s3-us-east-1.ceros.com
 0.0.0.0 media.ceros.com
 0.0.0.0 view.ceros.com
+0.0.0.0 dash.certainacorn.com
 0.0.0.0 rtb.channelexco.com
 0.0.0.0 mab.chartbeat.com
 0.0.0.0 static.chartbeat.com
@@ -422,6 +428,7 @@
 0.0.0.0 j.clarity.ms
 0.0.0.0 k.clarity.ms
 0.0.0.0 l.clarity.ms
+0.0.0.0 m.clarity.ms
 0.0.0.0 n.clarity.ms
 0.0.0.0 o.clarity.ms
 0.0.0.0 q.clarity.ms
@@ -772,6 +779,7 @@
 0.0.0.0 deed.ironrainstorm.me
 0.0.0.0 0.deed.ironrainstorm.me
 0.0.0.0 journeyswitch.work
+0.0.0.0 cdn.js7k.com
 0.0.0.0 go-us8.jumptrk.org
 0.0.0.0 cdn.justpremium.com
 0.0.0.0 match.justpremium.com
@@ -977,8 +985,10 @@
 0.0.0.0 heartbeats.omtrdc.net
 0.0.0.0 pixel.onaudience.com
 0.0.0.0 impressions.onelink.me
+0.0.0.0 cdn.onesignal.com
 0.0.0.0 onetag-sys.com
 0.0.0.0 pixel.dsp.onetarget.ru
+0.0.0.0 geolocation.onetrust.com
 0.0.0.0 tracker.open-adsyield.com
 0.0.0.0 sync.opendsp.ru
 0.0.0.0 openfpcdn.io
@@ -1056,6 +1066,7 @@
 0.0.0.0 prism-tracking.pacvue.com
 0.0.0.0 analytics.pangle-ads.com
 0.0.0.0 plugin.ai.partner-alphaintent.com
+0.0.0.0 cdn.pathtosuccess.global
 0.0.0.0 cdn.pbxai.com
 0.0.0.0 floor.pbxai.com
 0.0.0.0 s3sc.perfluence.net
@@ -1082,6 +1093,7 @@
 0.0.0.0 rainbet.post-view.com
 0.0.0.0 trck.postbank.de
 0.0.0.0 jadserve.postrelease.com
+0.0.0.0 service.pravo.ru
 0.0.0.0 presage.io
 0.0.0.0 dsp-2.presage.io
 0.0.0.0 ms-cookie-sync.presage.io
@@ -1627,12 +1639,15 @@
 0.0.0.0 geoip.xoalt.com
 0.0.0.0 h.xoalt.com
 0.0.0.0 static.xoalt.com
+0.0.0.0 geo.yahoo.com
+0.0.0.0 noa.yahoo.com
 0.0.0.0 pbd.yahoo.com
 0.0.0.0 pbs.yahoo.com
 0.0.0.0 bats.video.yahoo.com
 0.0.0.0 c2shb-oao.ssp.yahoo.com
 0.0.0.0 moca.pbs.yahoo.com
 0.0.0.0 opus.analytics.yahoo.com
+0.0.0.0 pn.ybp.yahoo.com
 0.0.0.0 signal-service.pbs.yahoo.com
 0.0.0.0 tb.pbs.yahoo.com
 0.0.0.0 ups.analytics.yahoo.com
