@@ -313,7 +313,7 @@ AD_APEX_BLACKLIST = [
 
     # === A ===
     "a-mo.net", "a-mx.com", "a-traffic.net", "adkit-advertising.amazon", "adsboosters.xyz", "advideo.ru",
-    "acuityplatform.com", "acint.net", "addthis.com",
+    "adxe.com", "acuityplatform.com", "acint.net", "addthis.com",
     "ad-delivery.net", "addslice.com", "adentifi.com", "adform.net", "adhaven.com",
     "adhigh.net", "adiam.tech", "adition.com", "adkernel.com",
     "adlook.online", "adlook.tech", "admanmedia.com", "admaster.cc",
