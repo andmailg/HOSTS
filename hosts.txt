@@ -233,6 +233,8 @@
 0.0.0.0 cm-mx.advolve.io
 0.0.0.0 adx.bid
 0.0.0.0 id.adx.bid
+0.0.0.0 adxe.com
+0.0.0.0 i.adxe.com
 0.0.0.0 rtb-eu.adxe.com
 0.0.0.0 tracker.adxe.com
 0.0.0.0 afrdtech.com
@@ -247,6 +249,7 @@
 0.0.0.0 logo.ajaxfeed.com
 0.0.0.0 text.ajaxfeed.com
 0.0.0.0 ac.ajur.info
+0.0.0.0 qsearch-a.akamaihd.net
 0.0.0.0 cdn.al-adtech.com
 0.0.0.0 ssp.al-adtech.com
 0.0.0.0 p.alcmpn.com
@@ -541,6 +544,7 @@
 0.0.0.0 uk-script.dotmetrics.net
 0.0.0.0 33across-match.dotomi.com
 0.0.0.0 amazon-tam-match.dotomi.com
+0.0.0.0 beachfront-match.dotomi.com
 0.0.0.0 casale-match.dotomi.com
 0.0.0.0 dclk-match.dotomi.com
 0.0.0.0 equativ-match.dotomi.com
@@ -554,6 +558,7 @@
 0.0.0.0 pubmatic-match.dotomi.com
 0.0.0.0 stx-match.dotomi.com
 0.0.0.0 tpt.dotomi.com
+0.0.0.0 triplelift-match.dotomi.com
 0.0.0.0 yahoo-match.dotomi.com
 0.0.0.0 match.sync.ad.cpe.dotomi.com
 0.0.0.0 doubleclick.net
@@ -875,6 +880,7 @@
 0.0.0.0 exchange.mediavine.com
 0.0.0.0 darcs.meinungsplatz.ch
 0.0.0.0 sync.dmp.melvad.com
+0.0.0.0 rtb-use.mfadsrvr.com
 0.0.0.0 rtb.mfadsrvr.com
 0.0.0.0 cm.mgid.com
 0.0.0.0 t-de.mindtake.com
@@ -1123,6 +1129,7 @@
 0.0.0.0 image4.pubmatic.com
 0.0.0.0 image6.pubmatic.com
 0.0.0.0 image8.pubmatic.com
+0.0.0.0 lyr.pubmatic.com
 0.0.0.0 simage2.pubmatic.com
 0.0.0.0 simage4.pubmatic.com
 0.0.0.0 st.pubmatic.com
@@ -1286,6 +1293,7 @@
 0.0.0.0 api.searchbooster.net
 0.0.0.0 cdn2.searchbooster.net
 0.0.0.0 securedvisit.com
+0.0.0.0 track2.securedvisit.com
 0.0.0.0 config.seedtag.com
 0.0.0.0 creatives.seedtag.com
 0.0.0.0 cs.seedtag.com
@@ -1300,6 +1308,7 @@
 0.0.0.0 su.semasio.net
 0.0.0.0 uipglob.semasio.net
 0.0.0.0 ads.servebom.com
+0.0.0.0 ads2.servebom.com
 0.0.0.0 pixel.servebom.com
 0.0.0.0 s.ads.servedbyopenx.org
 0.0.0.0 ads.servenobid.com
@@ -1396,6 +1405,7 @@
 0.0.0.0 sync.sparteo.com
 0.0.0.0 cdn.speedcurve.com
 0.0.0.0 ads.sportradar.com
+0.0.0.0 a.sportradarserving.com
 0.0.0.0 use.sportradarserving.com
 0.0.0.0 usw.sportradarserving.com
 0.0.0.0 api-ssp.spot.im
@@ -1417,6 +1427,7 @@
 0.0.0.0 worker.sttsmntz.ru
 0.0.0.0 sr.studiostack.com
 0.0.0.0 vop.sundaysky.com
+0.0.0.0 bog.sunnylinen.biz
 0.0.0.0 suprion.ru
 0.0.0.0 a.suprion.ru
 0.0.0.0 s.suprion.ru
@@ -1441,6 +1452,7 @@
 0.0.0.0 trc-events.taboola.com
 0.0.0.0 trc.taboola.com
 0.0.0.0 us-trc-events.taboola.com
+0.0.0.0 beacon.bidder.taboola.com
 0.0.0.0 display.bidder.taboola.com
 0.0.0.0 tagsrvcs.com
 0.0.0.0 tapad.com
@@ -1488,6 +1500,7 @@
 0.0.0.0 cdn.traffaret.com
 0.0.0.0 yahoo2.global.transmit.live
 0.0.0.0 ads.travelaudience.com
+0.0.0.0 www.travelpayouts.com
 0.0.0.0 partners.tremorhub.com
 0.0.0.0 a.tribalfusion.com
 0.0.0.0 s.tribalfusion.com
@@ -1640,7 +1653,6 @@
 0.0.0.0 h.xoalt.com
 0.0.0.0 static.xoalt.com
 0.0.0.0 geo.yahoo.com
-0.0.0.0 noa.yahoo.com
 0.0.0.0 pbd.yahoo.com
 0.0.0.0 pbs.yahoo.com
 0.0.0.0 bats.video.yahoo.com
@@ -1695,5 +1707,3 @@
 0.0.0.0 cdn.ziffstatic.com
 0.0.0.0 pg.ziffstatic.com
 0.0.0.0 ksk.t.zucks.net
-0.0.0.0 i.adxe.com
-0.0.0.0 adxe.com
