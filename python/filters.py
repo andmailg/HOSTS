@@ -539,6 +539,7 @@ STRICT_SUBDOMAINS_BLACKLIST_PATTERNS = [
     r"^(?:stats|metrics)\.viqeo\.tv$",
 
     # === W ===
+    r"^ads-media\.wildberries\.ru$",
 
     # === Y ===
 
