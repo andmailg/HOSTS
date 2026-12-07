@@ -40,11 +40,13 @@
 0.0.0.0 images.3lift.com
 0.0.0.0 img.3lift.com
 0.0.0.0 tlx.3lift.com
+0.0.0.0 s.update.3lift.com
 0.0.0.0 4dex.io
 0.0.0.0 u-ams.4dex.io
 0.0.0.0 u-las.4dex.io
 0.0.0.0 u.4dex.io
 0.0.0.0 usync.4dex.io
+0.0.0.0 t.6sc.co
 0.0.0.0 a-mo.net
 0.0.0.0 1x1.a-mo.net
 0.0.0.0 euw2-sync.a-mo.net
@@ -123,6 +125,7 @@
 0.0.0.0 a.adlook.tech
 0.0.0.0 s.adlook.tv
 0.0.0.0 am.adlooxtracking.com
+0.0.0.0 data00.adlooxtracking.com
 0.0.0.0 j.adlooxtracking.com
 0.0.0.0 pixel.adlooxtracking.ru
 0.0.0.0 cs.admanmedia.com
@@ -279,6 +282,8 @@
 0.0.0.0 aes.us-east.3px.axp.amazon-adsystem.com
 0.0.0.0 prod.us-east-1.cxm-bcn.publisher-services.amazon.dev
 0.0.0.0 tracker.exchange.amitydigital.io
+0.0.0.0 farm.amusingdish.biz
+0.0.0.0 0.farm.amusingdish.biz
 0.0.0.0 np1-cs.amx1.net
 0.0.0.0 a.amxrtb.com
 0.0.0.0 player.aniview.com
@@ -389,6 +394,7 @@
 0.0.0.0 pcs.ssp.cadent.com
 0.0.0.0 code.cake019.ru
 0.0.0.0 casalemedia.com
+0.0.0.0 a1716.casalemedia.com
 0.0.0.0 a1746.casalemedia.com
 0.0.0.0 a2044.casalemedia.com
 0.0.0.0 a2587.casalemedia.com
@@ -629,6 +635,7 @@
 0.0.0.0 ps.eyeota.net
 0.0.0.0 api.feedad.com
 0.0.0.0 x.fidelity-media.com
+0.0.0.0 front.finevid.link
 0.0.0.0 fireworkadservices1.com
 0.0.0.0 fireworkanalytics.com
 0.0.0.0 fireworkapi1.com
@@ -665,6 +672,7 @@
 0.0.0.0 cm-supply-web.gammaplatform.com
 0.0.0.0 gamoshi.io
 0.0.0.0 rtb.gamoshi.io
+0.0.0.0 static.gazeta.ru
 0.0.0.0 ids.api.gcprivacy.id
 0.0.0.0 s.cdn.gcprivacy.net
 0.0.0.0 adserver.gear-hub.ru
@@ -687,6 +695,7 @@
 0.0.0.0 fcgi7.gnezdo.ru
 0.0.0.0 news.gnezdo.ru
 0.0.0.0 rtb-dsp.gnezdo.ru
+0.0.0.0 zn4.gnezdo.ru
 0.0.0.0 zn5.gnezdo.ru
 0.0.0.0 gonet-ads.com
 0.0.0.0 sync.gonet-ads.com
@@ -716,6 +725,7 @@
 0.0.0.0 usersync.gumgum.com
 0.0.0.0 usync.gumgum.com
 0.0.0.0 va-g2.gumgum.com
+0.0.0.0 s.update.wo.gumgum.com
 0.0.0.0 rp.gwallet.com
 0.0.0.0 cdn.hadronid.net
 0.0.0.0 hbrd.io
@@ -742,12 +752,14 @@
 0.0.0.0 cdn.id5-sync.com
 0.0.0.0 analytics.id5-tech.io
 0.0.0.0 prebid.id5-tech.io
+0.0.0.0 telemetry.id5-tech.io
 0.0.0.0 cs.ifedata.ru
 0.0.0.0 gurgle.ign.com
 0.0.0.0 kraken.ignimgs.com
 0.0.0.0 assets.ikhnaie.link
 0.0.0.0 assets.ikhnaie.me
 0.0.0.0 d.illuma-tech.com
+0.0.0.0 s.imganalytics.com
 0.0.0.0 cdndc.imgria.ru
 0.0.0.0 cdnn21.imgria.ru
 0.0.0.0 media-advcycle.imgsmail.ru
@@ -833,8 +845,10 @@
 0.0.0.0 bb.lijit.com
 0.0.0.0 cdn.lijit.com
 0.0.0.0 ce.lijit.com
+0.0.0.0 n.adv.lijit.com
 0.0.0.0 red-n.stg-adv.lijit.com
 0.0.0.0 ruby-n.stg-adv.lijit.com
+0.0.0.0 rtb-trk4.linkedin.com
 0.0.0.0 rtb-us-east.linkedin.com
 0.0.0.0 rtb.linkedin.com
 0.0.0.0 px.ads.linkedin.com
@@ -1013,6 +1027,7 @@
 0.0.0.0 openfpcdn.io
 0.0.0.0 openssp.net
 0.0.0.0 as.openssp.net
+0.0.0.0 sync.openssp.net
 0.0.0.0 openssp.ru
 0.0.0.0 asr.openssp.ru
 0.0.0.0 realtime.openweb.com
@@ -1285,6 +1300,9 @@
 0.0.0.0 goya.rutube.ru
 0.0.0.0 log.rutube.ru
 0.0.0.0 ssp.rutube.ru
+0.0.0.0 s-onetag.com
+0.0.0.0 onetag-geo.s-onetag.com
+0.0.0.0 signal-beacon.s-onetag.com
 0.0.0.0 recs.s5o.ru
 0.0.0.0 pixel.mtrcs.samba.tv
 0.0.0.0 tracker.samplicio.us
@@ -1318,6 +1336,7 @@
 0.0.0.0 t.seedtag.com
 0.0.0.0 video.seedtag.com
 0.0.0.0 euw1.s.seedtag.com
+0.0.0.0 use4.s.seedtag.com
 0.0.0.0 video.seenthis.se
 0.0.0.0 px.segmel.com
 0.0.0.0 sync.selfclick.pro
@@ -1424,6 +1443,7 @@
 0.0.0.0 cdn.speedcurve.com
 0.0.0.0 ads.sportradar.com
 0.0.0.0 a.sportradarserving.com
+0.0.0.0 creatives.sportradarserving.com
 0.0.0.0 use.sportradarserving.com
 0.0.0.0 usw.sportradarserving.com
 0.0.0.0 api-ssp.spot.im
@@ -1678,6 +1698,7 @@
 0.0.0.0 c2shb-oao.ssp.yahoo.com
 0.0.0.0 moca.pbs.yahoo.com
 0.0.0.0 opus.analytics.yahoo.com
+0.0.0.0 pn.ybp.yahoo.com
 0.0.0.0 signal-service.pbs.yahoo.com
 0.0.0.0 tb.pbs.yahoo.com
 0.0.0.0 ups.analytics.yahoo.com
