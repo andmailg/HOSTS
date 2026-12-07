@@ -235,7 +235,7 @@ PROTECTED_FAMILIES = [
     "fontanka.ru",
 
     # === G ===
-    "gazeta.ru", "gazeta.press", "gear-hub.ru", "googleapis.com",
+    "gazeta.ru", "gazeta.press", "gear-hub.ru", "googleapis.com", ".goog",
 
     # === J ===
     "justwatch.com",
@@ -323,7 +323,7 @@ AD_APEX_BLACKLIST = [
     "adverticum.com", "adfox.ru", "adx.com.ru", "agkn.com",
     "aidata.io", "alcmpn.com", "alfasense.com", "amazon-adsystem.com",
     "amx1.net", "aniview.com", "apester.com", "appier.net",
-    "appsflyersdk.com", "applovin.com", "api-taboola.com", "arcspire.io",
+    "appsflyer.com", "appsflyersdk.com", "applovin.com", "api-taboola.com", "arcspire.io",
     "atwola.com", "axis-marketplace.com",
 
     # === B ===
@@ -340,7 +340,7 @@ AD_APEX_BLACKLIST = [
     "crashguard.me", "crwdcntrl.net", "ctnsnet.com", "cxense.com",
 
     # === D ===
-    "datacygnal.io", "demdex.net", "digitaltarget.ru", "dmxleo.com", "dotmetrics.net",
+    "datacygnal.io", "demdex.net", "digitaltarget.ru", "dmpxs.com", "dmxleo.com", "dotmetrics.net",
     "dotomi.com", "doubleclick.net", "doubleverify.com", "dv.tech",
     "dynotech.io",
 
@@ -360,7 +360,7 @@ AD_APEX_BLACKLIST = [
     "hbrd.io", "hybrid.ai",
 
     # === I ===
-    "ia.box", "ib-ibi.com", "id5-sync.com", "ifedata.ru", "imrworldwide.com",
+    "i18n-pglstatp.com", "ia.box", "ibytedtos.com", "ib-ibi.com", "id5-sync.com", "ifedata.ru", "imrworldwide.com",
     "indexww.com", "infolinks.com", "infox.sg", "ingage.tech", "injectoften.com",
     "inmobi.com", "insiad.com", "intent.ai", "intentiq.com",
     "iqm.com", "iqzone.com",
@@ -397,7 +397,7 @@ AD_APEX_BLACKLIST = [
     "orbitatech.io", "otm-r.com", "outbrain.com", "outbrainimg.com",
 
     # === P ===
-    "pathtosuccess.global", "perfluence.net", "permutive.app", "permutive.com",
+    "pangle-b.io", "pathtosuccess.global", "perfluence.net", "permutive.app", "permutive.com",
     "piano.io", "pippio.com", "pix.pub", "playdigo.com", "plusoneads.com", "polarcdn-terrax.com ",
     "postrelease.com", "presage.io", "primis.tech", "prmutv.co", "pro-market.net",
     "prodmp.ru", "profilemkt.com", "programmatica.com", "programmaticx.ai",
@@ -476,11 +476,10 @@ STRICT_SUBDOMAINS_BLACKLIST_PATTERNS = [
     r"^l\.euronews\.com$", r"^stat\.tech\.euronews\.com$",
 
     # === G ===
-    r"^fundingchoicesmessages\.google\.com$",          # Google Funding Choices (anti-adblock стена)
-    r"^imasdk\.googleapis\.com$",                      # Google IMA SDK (видеореклама)
-    r"^adservice\.google\.com$",
+    r"^(?:adservice|fundingchoicesmessages)\.google\.com$",  # Google Funding Choices (anti-adblock стена)
+    r"^(?:appsgrowthpromo-pa|imasdk)\.googleapis\.com$",     # Google IMA SDK (видеореклама)
     r"^adserver.gear-hub.ru$",
-    r"^imasdk\.googleapis\.com$",
+    r"^mediation\.goog$",
 
     # === H ===
     r"^px\.hsmedia\.ru$",                              # Медиа-трекер Hearst Shkulev Media
