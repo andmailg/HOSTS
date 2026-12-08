@@ -431,7 +431,7 @@ AD_APEX_BLACKLIST = [
     "tynt.com",
 
     # === U ===
-    "uncn.jp", "undertone.com", "upravel.com", "usbrowserspeed.com",
+    "udsp.io", "uncn.jp", "undertone.com", "upravel.com", "usbrowserspeed.com",
     "useinsider.com", "ussp.io", "utraff.com", "utraff.info",
     "uuidksinc.net",
 
