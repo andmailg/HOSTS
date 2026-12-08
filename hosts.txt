@@ -76,6 +76,7 @@
 0.0.0.0 data.ad-score.com
 0.0.0.0 js.ad-score.com
 0.0.0.0 ad-server.eu
+0.0.0.0 cs.ad-tech.ru
 0.0.0.0 profile.ad-tech.ru
 0.0.0.0 a.ad.gt
 0.0.0.0 ids4.ad.gt
@@ -191,6 +192,7 @@
 0.0.0.0 cstb.adsinteractive.com
 0.0.0.0 statistics.adsource.pro
 0.0.0.0 adsp.io
+0.0.0.0 ssp-asr.adsp.io
 0.0.0.0 sync.adsp.io
 0.0.0.0 a.adspector.io
 0.0.0.0 sync.adspend.space
@@ -211,6 +213,7 @@
 0.0.0.0 v.adsrvr.org
 0.0.0.0 vam-bid.adsrvr.org
 0.0.0.0 vat-bid.adsrvr.org
+0.0.0.0 wa2-bid.adsrvr.org
 0.0.0.0 s.update.adsrvr.org
 0.0.0.0 ad.adsrvx-targeting.com
 0.0.0.0 synchroscript.deliveryengine.adswizz.com
@@ -547,6 +550,8 @@
 0.0.0.0 code.directadvert.ru
 0.0.0.0 ssp.disqus.com
 0.0.0.0 pebed.dm-event.net
+0.0.0.0 dmpxs.com
+0.0.0.0 bob.dmpxs.com
 0.0.0.0 dmxleo.com
 0.0.0.0 ae.dmxleo.com
 0.0.0.0 ab.dns-finder.com
@@ -672,7 +677,6 @@
 0.0.0.0 cm-supply-web.gammaplatform.com
 0.0.0.0 gamoshi.io
 0.0.0.0 rtb.gamoshi.io
-0.0.0.0 static.gazeta.ru
 0.0.0.0 ids.api.gcprivacy.id
 0.0.0.0 s.cdn.gcprivacy.net
 0.0.0.0 adserver.gear-hub.ru
@@ -695,6 +699,7 @@
 0.0.0.0 fcgi7.gnezdo.ru
 0.0.0.0 news.gnezdo.ru
 0.0.0.0 rtb-dsp.gnezdo.ru
+0.0.0.0 video.gnezdo.ru
 0.0.0.0 zn4.gnezdo.ru
 0.0.0.0 zn5.gnezdo.ru
 0.0.0.0 gonet-ads.com
@@ -731,6 +736,7 @@
 0.0.0.0 hbrd.io
 0.0.0.0 ssp.hbrd.io
 0.0.0.0 st.hbrd.io
+0.0.0.0 bin.heronbranch.biz
 0.0.0.0 rtb.hhkld.com
 0.0.0.0 js.hostingradio.ru
 0.0.0.0 meta.hostingradio.ru
@@ -799,6 +805,7 @@
 0.0.0.0 agent.intentiq.com
 0.0.0.0 api.intentiq.com
 0.0.0.0 sync.intentiq.com
+0.0.0.0 invalid
 0.0.0.0 ipapi.co
 0.0.0.0 sync.ipredictive.com
 0.0.0.0 core.iprom.net
@@ -926,6 +933,7 @@
 0.0.0.0 moe.video
 0.0.0.0 3n2k57.moe.video
 0.0.0.0 cdn1.moe.video
+0.0.0.0 cdn3.moe.video
 0.0.0.0 rtb.moe.video
 0.0.0.0 pixelfnt-us.dsp-api.moloco.com
 0.0.0.0 ads.monetix.group
@@ -976,7 +984,6 @@
 0.0.0.0 cdn.nexus-network-systems.com
 0.0.0.0 rtb.nexverse.ai
 0.0.0.0 fast.nexx360.io
-0.0.0.0 cdn.ngs.ru
 0.0.0.0 lciapi.ninthdecimal.com
 0.0.0.0 nodals.io
 0.0.0.0 static.nodals.io
@@ -988,8 +995,10 @@
 0.0.0.0 pym.nprapps.org
 0.0.0.0 dsp.nrich.ai
 0.0.0.0 ssp-statistics.dsp.nt.technology
+0.0.0.0 ru.ssp-statistics.dsp.nt.technology
 0.0.0.0 ssp-statistics.ntsistema.ru
 0.0.0.0 odsp.net
+0.0.0.0 sync.odsp.net
 0.0.0.0 adv.office-partner.de
 0.0.0.0 ohmy.bid
 0.0.0.0 match.ohmy.bid
@@ -1692,16 +1701,18 @@
 0.0.0.0 geoip.xoalt.com
 0.0.0.0 h.xoalt.com
 0.0.0.0 static.xoalt.com
+0.0.0.0 dsp.yadro.network
+0.0.0.0 geo.yahoo.com
 0.0.0.0 pbd.yahoo.com
 0.0.0.0 pbs.yahoo.com
 0.0.0.0 bats.video.yahoo.com
 0.0.0.0 c2shb-oao.ssp.yahoo.com
 0.0.0.0 moca.pbs.yahoo.com
 0.0.0.0 opus.analytics.yahoo.com
-0.0.0.0 pn.ybp.yahoo.com
 0.0.0.0 signal-service.pbs.yahoo.com
 0.0.0.0 tb.pbs.yahoo.com
 0.0.0.0 ups.analytics.yahoo.com
+0.0.0.0 video-api.yql.yahoo.com
 0.0.0.0 mc.yandex.com
 0.0.0.0 mdd.yandex.net
 0.0.0.0 an.yandex.ru
@@ -1746,6 +1757,3 @@
 0.0.0.0 cdn.ziffstatic.com
 0.0.0.0 pg.ziffstatic.com
 0.0.0.0 ksk.t.zucks.net
-0.0.0.0 bob.dmpxs.com
-0.0.0.0 dmpxs.com
-0.0.0.0 appsgrowthpromo-pa.googleapis.com
