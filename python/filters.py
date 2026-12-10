@@ -185,7 +185,7 @@ NEVER_BLOCK_DOMAINS = [
     
     # === V ===
     "viafoura.co", "viafoura.net", "vimeo.com", "vimeocdn.com",
-    "vk-cdn.net", "vkcloud-storage.ru", "vk-portal.net", "vk.ru",
+    "viqeo.tv", "vk-cdn.net", "vkcloud-storage.ru", "vk-portal.net", "vk.ru",
     "vk.com", "vk.me", "vk.team", "vkuser.net",
     "vkuseraudio.net", "vkuserphoto.ru", "vkusernet.ru", "vkvideo.ru",
     "vkvd.net", "vtb.ru",
@@ -284,7 +284,7 @@ PROTECTED_FAMILIES = [
     "userapi.com",
 
     # === V ===
-    "vdmsti.ru", "vedomosti.ru", "viqeo.tv",
+    "vdmsti.ru", "vedomosti.ru",
 
     # === W ===
     "wi-fi.ru", "wildberries.ru", "wistia.com",
@@ -334,7 +334,7 @@ AD_APEX_BLACKLIST = [
 
     # === C ===
     "casalemedia.com", "chartbeat.net", "chartbeat.org", "ck-ie.com",
-    "clickagy.com", "colossusssp.com", "connatix.com", "connexity.net",
+    "clickagy.com", "cobra-code.ru", "colossusssp.com", "connatix.com", "connexity.net",
     "contentspread.net", "contextweb.com", "coolbonsai.com", "cootlogix.com",
     "cpx.to", "creativecdn.com", "criteo.com", "criteo.net",
     "crashguard.me", "crwdcntrl.net", "ctnsnet.com", "cxense.com",
