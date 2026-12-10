@@ -102,12 +102,13 @@ NEVER_BLOCK_DOMAINS = [
     "1c.ai", "1c.ru", 
 
     # === A ===
-    "adobedtm.com", "acast.com", "akamaized.net", "amazon.com", "amazonaws.com", "ampproject.org",
-    "apple.com", "apptracer.ru", "aspnetcdn.com", "awin1.com",  "awswaf.com",
+    "adobedtm.com", "acast.com", "akamaized.net", "akamaihd.net",
+    "amazon.com", "amazonaws.com", "ampproject.org", "apple.com",
+    "apptracer.ru", "aspnetcdn.com", "awin1.com",  "awswaf.com",
     
     # === B ===
-    "banki.ru", "bankrate.com", "bazr.ru", "bbc.com", "bbc.co.uk",
-    "bbci.co.uk", "bbcverticals.com", "backblazeb2.com", "bunny.net", "boltdns.net",
+    "backblazeb2.com", "banki.ru", "bankrate.com", "bazr.ru", "bbc.com", "bbc.co.uk",
+    "bbci.co.uk", "bbcverticals.com", "bunny.net", "boltdns.net",
     "brightcove.com", "brightcove.net", "brightcovecdn.com", "browser-intake-datadoghq.com",
 
     # === C ===
@@ -116,25 +117,26 @@ NEVER_BLOCK_DOMAINS = [
     "cloudfront.net", "cookielaw.org", "createjs.com", "cyllene.co",
     
     # === D ===
-    "dailymotion.com", "ddos-guard.net", "debugbear.com", "disquscdn.com", "dmcdn.net",
-    "dropcatch.com", "dzeninfra.ru",
+    "dailymotion.com", "ddos-guard.net", "debugbear.com", "deutsche-bank.de",
+    "disquscdn.com", "dmcdn.net", "dropcatch.com", "dzeninfra.ru",
 
     # === E ===
     "e-planning.net", "eaglecdn.com", "example.com",
 
     # === F ===
-    "flourish.studio", "futalis.de", "futurecdn.net",
+    "flourish.studio", "futalis.de", "futurecdn.net", "fyrst.de",
     
     # === G ===
-    "google.com", "googlevideo.com", "googleusercontent.com", "gpmdata.ru",
+    "geoip-js.com", "google.com", "googlevideo.com", "googleusercontent.com", "gpmdata.ru",
     "gstatic.com", "gvt1.com", "googletagmanager.com",
 
     # === H ===
     "hsmedia.ru",
     
     # === I ===
-    "imgchest.com", "imgsmail.ru", "infogram.com",
-    "iportal.ru", "ixbt.site", "ixbt.video", "ixbt.online",
+    "imgchest.com", "imgsmail.ru", "ipapi.co", "infogram.com",
+    "inmobi.com", "iportal.ru", "ixbt.site", "ixbt.video",
+    "ixbt.online",
 
     # === J ===
     "jivo.ru", "jivosite.com", "jquery.com", "jsdelivr.net",
@@ -148,20 +150,22 @@ NEVER_BLOCK_DOMAINS = [
     "licdn.com", "live-video.net",
 
     # === M ===
-    "mapgenie.io", "mave.digital", "media-amazon.com", "mindbox.ru",
-    "mos.ru", "mt.ru", "mtdata.ru", "mtml.ru",
-    "mycdn.me", "mzstatic.com",
+    "mapgenie.io", "mave.digital", "maxblue.de", "media-amazon.com",
+    "mindbox.ru", "mos.ru", "mt.ru", "mtdata.ru",
+    "mtml.ru", "mycdn.me", "mzstatic.com",
     
     # === N ===
     "net.ru", "nflximg.net", "nnmstatic.win",
     
     # === O ===
     "oauth.tg.dev", "okcdn.ru", "okko.tv", "on.aws",
-    "oncehuman.game", "onelink.me", "onesignal.com", "onetrust.com",
-    "openstreetmap.org",
+    "oncehuman.game", "onesignal.com", "onetrust.com",
+    "openstreetmap.org", "optimizely.com",
     
     # === P ===
-    "pic4net.com", "plyr.io", "privacy-center.org", "privacy-mgmt.com", "pushwoosh.com",
+    "piano.io", "pic4net.com", "plyr.io", "postbank.de",
+    "pravo.ru", "privacymanager.io", "privacy-center.org", "privacy-mgmt.com",
+    "pushwoosh.com",
     
     # === R ===
     "rackcdn.com", "recaptcha.net", "rferl.org", "rbk.ru",
@@ -169,9 +173,9 @@ NEVER_BLOCK_DOMAINS = [
     
     # === S ===
     "sber.ru", "sberbank.ru", "sberdevices.ru", "scdn.co",
-    "cdnjs.smi2.ru", "selcdn.ru", "sentry-saas.rambler-co.ru", "sentry.io",
-    "servicepipe.tech", "shazoo.ru", "sketchfab.com", "spotifycdn.com",
-    "squarespace.com", "squarespace-cdn.com", "sqspcdn.com",
+    "cdnjs.smi2.ru", "searchbooster.io", "selcdn.ru", "sentry-saas.rambler-co.ru",
+    "sentry.io", "servicepipe.tech", "shazoo.ru", "sketchfab.com",
+    "spotifycdn.com", "squarespace.com", "squarespace-cdn.com", "sqspcdn.com",
     "ssl-images-amazon.com", "supercdn.ru",
 
     # === T ===
@@ -181,7 +185,7 @@ NEVER_BLOCK_DOMAINS = [
     "truste.com", "twimg.com", "twitter.com",
     
     # === U ===
-    "u-login.com", "unpkg.com", "uxfeedback.ru",
+    "u-login.com", "unpkg.com", "uri.sh", "uxfeedback.ru",
     
     # === V ===
     "viafoura.co", "viafoura.net", "vimeo.com", "vimeocdn.com",
@@ -198,7 +202,7 @@ NEVER_BLOCK_DOMAINS = [
     "yimg.com", "ytimg.com", "yuga.ru", "youtube.com",
 
     # === Z ===
-    "zvuk.com",
+    "ziffstatic.com", "zvuk.com",
 ]
 
 # =============================================================================
@@ -216,10 +220,10 @@ PROTECTED_FAMILIES = [
     "1mi.media", "1mi-media.ru",
 
     # === A ===
-    
+    "azureedge.net", "azurefd.net",
 
     # === B ===
-    "bazr.ru", "beeline.ru",
+    "bazr.ru", "b-cdn.net", "beeline.ru", "bing.com",
 
     # === C ===
     "championat.com", "cnews.ru",
@@ -244,7 +248,7 @@ PROTECTED_FAMILIES = [
     "hostingkartinok.com", 
 
     # === I ===
-    "imageban.ru", "ign.com", "ignimgs.com", "infox.ru",
+    "ia.box", "imageban.ru", "ign.com", "ignimgs.com", "infox.ru",
     "insales.com", "insales-shop.ru", "instagram.com", "interfax.ru",
     "ixbt.com", "iz.ru",
 
@@ -262,10 +266,13 @@ PROTECTED_FAMILIES = [
     "ngs.ru", "ntv.ru",
 
     # === O ===
-    "oath.com", "odnoklassniki.ru", "ok.ru",
+    "oath.com", "odnoklassniki.ru", "ok.ru", "onelink.me",
 
     # === P ===
-    "pikabu.ru", "pravo.ru", 
+    "pikabu.ru",
+
+    # === Q ===
+    "quotiq.ru",
 
     # === R ===
     "rambler.ru", "rakuten.com", "rarus.ru", "rbc.ru", "reddit.com",
@@ -273,12 +280,12 @@ PROTECTED_FAMILIES = [
     "rutube.ru",
 
     # === S ===
-    "sbrf.ru", "sendsay.ru", "sports.ru", "spot.im", "spotify.com",
+    "sbrf.ru", "sendsay.ru", "setka.news", "sports.ru", "spot.im", "spotify.com",
 
     # === T ===
     "t-j.ru", "tinkoffjournal.ru", "tbank-online.com", "tchibo.de", "techradar.com",
     "temu.com", "thetruestory.news", "tiktok.com", "tinkoff.ru",
-    "tourdom.ru", "travelata.ru", "tvc.ru", "twitter.com",
+    "tourdom.ru", "travelata.ru", "ttwstatic.com", "tvc.ru", "twitter.com",
 
     # === U ===
     "userapi.com",
@@ -360,9 +367,9 @@ AD_APEX_BLACKLIST = [
     "hbrd.io", "hybrid.ai",
 
     # === I ===
-    "i18n-pglstatp.com", "ia.box", "ibytedtos.com", "ib-ibi.com", "id5-sync.com", "ifedata.ru", "imrworldwide.com",
+    "i18n-pglstatp.com", "ibytedtos.com", "ib-ibi.com", "id5-sync.com", "ifedata.ru", "imrworldwide.com",
     "indexww.com", "infolinks.com", "infox.sg", "ingage.tech", "injectoften.com",
-    "inmobi.com", "insiad.com", "intent.ai", "intentiq.com",
+    "insiad.com", "intent.ai", "intentiq.com",
     "iqm.com", "iqzone.com",
 
     # === J ===
@@ -393,18 +400,18 @@ AD_APEX_BLACKLIST = [
     "odsp.net", "ohmy.bid", "olanola.com",
     "omnitagjs.com", "omtrdc.net", "onetag-sys.com",
     "openfpcdn.io", "openx.net", "openssp.ru", "openwebmedia.org",
-    "openwebmp.com", "opti-digital.com", "optidigital.com", "optimizely.com",
+    "openwebmp.com", "opti-digital.com", "optidigital.com",
     "orbitatech.io", "otm-r.com", "outbrain.com", "outbrainimg.com",
 
     # === P ===
     "pangle-b.io", "pathtosuccess.global", "perfluence.net", "permutive.app", "permutive.com",
-    "piano.io", "pippio.com", "pix.pub", "playdigo.com", "plusoneads.com", "polarcdn-terrax.com ",
+    "pippio.com", "pix.pub", "playdigo.com", "plusoneads.com", "polarcdn-terrax.com ",
     "postrelease.com", "presage.io", "primis.tech", "prmutv.co", "pro-market.net",
     "prodmp.ru", "profilemkt.com", "programmatica.com", "programmaticx.ai",
     "pubmatic.com", "punchmedia.ru", "push4site.com", "positivecello.com",
 
     # === Q ===
-    "q-bid.ru", "qtarget.tech", "quantserve.com", "quotiq.ru",
+    "q-bid.ru", "qtarget.tech", "quantserve.com",
 
     # === R ===
     "relap.io", "rfihub.com", "rlcdn.com", "rqtrk.eu",
@@ -413,7 +420,7 @@ AD_APEX_BLACKLIST = [
 
     # === S ===
     "sape.ru", "sascdn.com", "scorecardresearch.com", "securedvisit.com",
-    "seedtag.com", "semasio.net", "servenobid.com", "setka.news",
+    "seedtag.com", "semasio.net", "servenobid.com",
     "sharethrough.com", "silvermob.com", "simpli.fi", "sitescout.com",
     "skimresources.com", "skcrtxr.com", "smartadserver.com", "smartcallback.ru",
     "smartytech.io", "smi2.ru", "smi2cdn.ru", "smi2.net",
@@ -427,8 +434,7 @@ AD_APEX_BLACKLIST = [
     "targetrtb.com", "teads.tv", "teads-xo.com", "telecid.ru",
     "terratraf.com", "thrtle.com", "tns-counter.ru",
     "traffaret.com", "trafmag.com", "tracookiepixel.xyz", "travelaudience.com",
-    "travelpayouts.com", "tremorhub.com", "trustedstack.com", "turn.com",
-    "tynt.com",
+    "tremorhub.com", "trustedstack.com", "turn.com", "tynt.com",
 
     # === U ===
     "udsp.io", "uncn.jp", "undertone.com", "upravel.com", "usbrowserspeed.com",
@@ -462,9 +468,10 @@ STRICT_SUBDOMAINS_BLACKLIST_PATTERNS = [
     # === A ===
     r"^cs\.agency2\.ru$",
     r"^daf\.xp\.apple\.com$",
+    r"^adsdkprod\.azureedge\.net$",
 
     # === B ===
-    r"^(?:bat|c)\.bing.com$",
+    r"^(?:gogotracker|gotrck)\.b-cdn\.net$",
 
     # === C ===
     r"^cnb\.cnews\.ru$",
@@ -510,8 +517,8 @@ STRICT_SUBDOMAINS_BLACKLIST_PATTERNS = [
     # === R ===
     (   # rambler.ru
         r"^(?:"
-        r"embeds|pixel|ssp\d*|api\.vp|cs|vp|"
-        r"imgserve|rcm(?:-tr|-js)?|mpx\d*|sync"
+        r"pixel|ssp\d*|api\.vp|cs|vp|"
+        r"rcm(?:-tr|-js)?|mpx\d*|sync"
         r")\.rambler\.ru$"
     ),
     r"^(?:goya|ssp|a)\.rutube\.ru$",
@@ -525,6 +532,7 @@ STRICT_SUBDOMAINS_BLACKLIST_PATTERNS = [
     r"^(target|exad)\.smi2\.[a-z]+$",
     r"^api-ssp\.spot\.im$",
     r"^static2\.tinkoffjournal\.ru$",
+    r"^hawk\.techradar\.com$",
 
     # === T ===
     r"^tagm\.tchibo\.de$",

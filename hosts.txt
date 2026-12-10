@@ -257,7 +257,6 @@
 0.0.0.0 logo.ajaxfeed.com
 0.0.0.0 text.ajaxfeed.com
 0.0.0.0 ac.ajur.info
-0.0.0.0 qsearch-a.akamaihd.net
 0.0.0.0 cdn.al-adtech.com
 0.0.0.0 ssp.al-adtech.com
 0.0.0.0 p.alcmpn.com
@@ -317,7 +316,6 @@
 0.0.0.0 pbs-yahoo-us.ay.delivery
 0.0.0.0 wnsrvbjmeprtfrnfx.ay.delivery
 0.0.0.0 adsdkprod.azureedge.net
-0.0.0.0 z01.azurefd.net
 0.0.0.0 gogotracker.b-cdn.net
 0.0.0.0 gotrck.b-cdn.net
 0.0.0.0 api.b2c.com
@@ -364,7 +362,6 @@
 0.0.0.0 bidvol.com
 0.0.0.0 ssp.bidvol.com
 0.0.0.0 uid.ssp.bidvol.com
-0.0.0.0 c.bing.com
 0.0.0.0 cdn.binsiad.com
 0.0.0.0 line55w.bk6bba-resources.com
 0.0.0.0 fastviewdata.bk6bba-resources.ru
@@ -548,7 +545,6 @@
 0.0.0.0 comcast.demdex.net
 0.0.0.0 dpm.demdex.net
 0.0.0.0 euronewsgroup.demdex.net
-0.0.0.0 trck.deutsche-bank.de
 0.0.0.0 target.digitalaudience.io
 0.0.0.0 sync.digitalcaramel.com
 0.0.0.0 dmg.digitaltarget.ru
@@ -682,7 +678,6 @@
 0.0.0.0 fwmrm.net
 0.0.0.0 user-sync.fwmrm.net
 0.0.0.0 p2.fwpixel.com
-0.0.0.0 trck.fyrst.de
 0.0.0.0 cm-supply-web.gammaplatform.com
 0.0.0.0 gamoshi.io
 0.0.0.0 rtb.gamoshi.io
@@ -693,7 +688,6 @@
 0.0.0.0 ls.hit.gemius.pl
 0.0.0.0 rumcdn.geoedge.be
 0.0.0.0 wrappers.geoedge.be
-0.0.0.0 geoip-js.com
 0.0.0.0 pixel.getads.ru
 0.0.0.0 usersync.getpublica.com
 0.0.0.0 metrics.getrockerbox.com
@@ -715,7 +709,6 @@
 0.0.0.0 sync.gonet-ads.com
 0.0.0.0 region1.google-analytics.com
 0.0.0.0 www.google-analytics.com
-0.0.0.0 fundingchoicesmessages.google.com
 0.0.0.0 partner.googleadservices.com
 0.0.0.0 www.googleadservices.com
 0.0.0.0 imasdk.googleapis.com
@@ -759,7 +752,6 @@
 0.0.0.0 ssp.hybrid.ai
 0.0.0.0 st.hybrid.ai
 0.0.0.0 sf16-static.i18n-pglstatp.com
-0.0.0.0 ia.box
 0.0.0.0 global.ib-ibi.com
 0.0.0.0 sf-tk-sg.ibytedtos.com
 0.0.0.0 id5-sync.com
@@ -797,13 +789,6 @@
 0.0.0.0 sync.ingage.tech
 0.0.0.0 usync.ingage.tech
 0.0.0.0 visit-server.inmobi-choice.io
-0.0.0.0 cmp.inmobi.com
-0.0.0.0 config.inmobi.com
-0.0.0.0 sync.inmobi.com
-0.0.0.0 api.cmp.inmobi.com
-0.0.0.0 mweb.ck.inmobi.com
-0.0.0.0 telemetry.sdk.inmobi.com
-0.0.0.0 unif-id.ssp.inmobi.com
 0.0.0.0 dvrtr.innovid.com
 0.0.0.0 rtr.innovid.com
 0.0.0.0 counter.insales.com
@@ -816,8 +801,6 @@
 0.0.0.0 agent.intentiq.com
 0.0.0.0 api.intentiq.com
 0.0.0.0 sync.intentiq.com
-0.0.0.0 invalid
-0.0.0.0 ipapi.co
 0.0.0.0 sync.ipredictive.com
 0.0.0.0 core.iprom.net
 0.0.0.0 iqm.com
@@ -894,7 +877,6 @@
 0.0.0.0 rt.marphezis.com
 0.0.0.0 pixel.mathtag.com
 0.0.0.0 sync.mathtag.com
-0.0.0.0 trck.maxblue.de
 0.0.0.0 measureadv.com
 0.0.0.0 media.net
 0.0.0.0 c21lg-d.media.net
@@ -1045,10 +1027,8 @@
 0.0.0.0 heartbeats.omtrdc.net
 0.0.0.0 pixel.onaudience.com
 0.0.0.0 impressions.onelink.me
-0.0.0.0 cdn.onesignal.com
 0.0.0.0 onetag-sys.com
 0.0.0.0 pixel.dsp.onetarget.ru
-0.0.0.0 geolocation.onetrust.com
 0.0.0.0 tracker.open-adsyield.com
 0.0.0.0 sync.opendsp.ru
 0.0.0.0 openfpcdn.io
@@ -1084,12 +1064,6 @@
 0.0.0.0 optidigital.com
 0.0.0.0 analytics.optidigital.com
 0.0.0.0 pbs.optidigital.com
-0.0.0.0 optimizely.com
-0.0.0.0 cdn.optimizely.com
-0.0.0.0 cdn3.optimizely.com
-0.0.0.0 logx.optimizely.com
-0.0.0.0 rum.optimizely.com
-0.0.0.0 a4621041136.cdn.optimizely.com
 0.0.0.0 statistics.orbitatech.io
 0.0.0.0 tracker-shr.ortb.net
 0.0.0.0 tracker-zmd.ortb.net
@@ -1139,8 +1113,6 @@
 0.0.0.0 api.permutive.app
 0.0.0.0 cdn.permutive.app
 0.0.0.0 cs.pgammedia.com
-0.0.0.0 buy-eu.piano.io
-0.0.0.0 c2-eu.piano.io
 0.0.0.0 sync.pinklion.io
 0.0.0.0 ct.pinterest.com
 0.0.0.0 pippio.com
@@ -1158,17 +1130,13 @@
 0.0.0.0 polarcdn-terrax.com
 0.0.0.0 static.polarcdn.com
 0.0.0.0 rainbet.post-view.com
-0.0.0.0 trck.postbank.de
 0.0.0.0 jadserve.postrelease.com
-0.0.0.0 service.pravo.ru
 0.0.0.0 presage.io
 0.0.0.0 dsp-2.presage.io
 0.0.0.0 ms-cookie-sync.presage.io
 0.0.0.0 mweb-hb.presage.io
 0.0.0.0 cs.primis-tech.org
 0.0.0.0 live.primis.tech
-0.0.0.0 ats-wrapper.privacymanager.io
-0.0.0.0 geo.privacymanager.io
 0.0.0.0 prmutv.co
 0.0.0.0 fei.pro-market.net
 0.0.0.0 prodmp.ru
@@ -1217,12 +1185,9 @@
 0.0.0.0 exch.quantserve.com
 0.0.0.0 pixel.quantserve.com
 0.0.0.0 secure.quantserve.com
-0.0.0.0 quotiq.ru
 0.0.0.0 cdn-irec.r-99.com
 0.0.0.0 sst-irec.r-99.com
 0.0.0.0 cs.rambler.ru
-0.0.0.0 embeds.rambler.ru
-0.0.0.0 imgserve.rambler.ru
 0.0.0.0 kraken-cls.rambler.ru
 0.0.0.0 kraken-mdt.rambler.ru
 0.0.0.0 kraken.rambler.ru
@@ -1352,10 +1317,6 @@
 0.0.0.0 sonar-blank.script.ac
 0.0.0.0 sonar-xp.script.ac
 0.0.0.0 sonar.script.ac
-0.0.0.0 api4.searchbooster.io
-0.0.0.0 cdn.searchbooster.io
-0.0.0.0 api.searchbooster.net
-0.0.0.0 cdn2.searchbooster.net
 0.0.0.0 securedvisit.com
 0.0.0.0 track2.securedvisit.com
 0.0.0.0 config.seedtag.com
@@ -1383,8 +1344,6 @@
 0.0.0.0 sync.serverbid.com
 0.0.0.0 bs.serving-sys.ru
 0.0.0.0 ds.serving-sys.ru
-0.0.0.0 setka.news
-0.0.0.0 cdn.setka.news
 0.0.0.0 btlr.sharethrough.com
 0.0.0.0 match.sharethrough.com
 0.0.0.0 cdn.rendering.sharethrough.com
@@ -1571,7 +1530,6 @@
 0.0.0.0 cdn.traffaret.com
 0.0.0.0 yahoo2.global.transmit.live
 0.0.0.0 ads.travelaudience.com
-0.0.0.0 www.travelpayouts.com
 0.0.0.0 partners.tremorhub.com
 0.0.0.0 a.tribalfusion.com
 0.0.0.0 s.tribalfusion.com
@@ -1584,9 +1542,6 @@
 0.0.0.0 lg1.hb.trustedstack.com
 0.0.0.0 tsdtocl.com
 0.0.0.0 tt.ttarget.ru
-0.0.0.0 ttwstatic.com
-0.0.0.0 lf16-tiktok-web.ttwstatic.com
-0.0.0.0 neutral.ttwstatic.com
 0.0.0.0 ad.turn.com
 0.0.0.0 d.turn.com
 0.0.0.0 p.tvpixel.com
@@ -1608,7 +1563,6 @@
 0.0.0.0 sync.targeting.unrulymedia.com
 0.0.0.0 upravel.com
 0.0.0.0 sync.upravel.com
-0.0.0.0 flo.uri.sh
 0.0.0.0 a.usbrowserspeed.com
 0.0.0.0 falcon.useinsider.com
 0.0.0.0 image.useinsider.com
@@ -1779,8 +1733,6 @@
 0.0.0.0 asin.ziff.tech
 0.0.0.0 dsar.ziffdavis.com
 0.0.0.0 im.ziffdavisinternational.com
-0.0.0.0 cdn.ziffstatic.com
-0.0.0.0 pg.ziffstatic.com
 0.0.0.0 ksk.t.zucks.net
 0.0.0.0 exchange.cobra-code.ru
 0.0.0.0 cobra-code.ru
