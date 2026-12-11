@@ -83,6 +83,7 @@ _IS_HASH_PATTERNS = [
     re.compile(r"^\d{6,63}"),                                   # Чисто числовые ID от 6 знаков
     re.compile(r"^rr\d+-+sn-[a-zA-Z0-9]+(?:-[a-zA-Z0-9]+)?"),
     re.compile(r"^px[a-zA-Z0-9]+"),                             # telecid.ru
+    re.compile(r"^.*\.darnuid\.imrworldwide\.com"),
 ]
 
 # =============================================================================
@@ -242,7 +243,7 @@ PROTECTED_FAMILIES = [
     "gazeta.ru", "gazeta.press", "gear-hub.ru", "googleapis.com", ".goog",
 
     # === J ===
-    "justwatch.com",
+    "justwatch.com", "js7k.com",
 
     # === H ===
     "hostingkartinok.com", 
