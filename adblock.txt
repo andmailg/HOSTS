@@ -169,7 +169,6 @@
 ||logo.ajaxfeed.com^
 ||text.ajaxfeed.com^
 ||ac.ajur.info^
-||qsearch-a.akamaihd.net^
 ||cdn.al-adtech.com^
 ||ssp.al-adtech.com^
 ||p.alcmpn.com^
@@ -179,6 +178,7 @@
 ||amazon-adsystem.com^
 ||prod.us-east-1.cxm-bcn.publisher-services.amazon.dev^
 ||tracker.exchange.amitydigital.io^
+||hawk.amusedaspen.mobi^
 ||farm.amusingdish.biz^
 ||np1-cs.amx1.net^
 ||a.amxrtb.com^
@@ -204,7 +204,6 @@
 ||cookiesync.axis-marketplace.com^
 ||ay.delivery^
 ||adsdkprod.azureedge.net^
-||z01.azurefd.net^
 ||gogotracker.b-cdn.net^
 ||gotrck.b-cdn.net^
 ||api.b2c.com^
@@ -234,7 +233,6 @@
 ||bidswitch.net^
 ||match.adsby.bidtheatre.com^
 ||bidvol.com^
-||c.bing.com^
 ||cdn.binsiad.com^
 ||line55w.bk6bba-resources.com^
 ||fastviewdata.bk6bba-resources.ru^
@@ -307,6 +305,7 @@
 ||as.cluep.com^
 ||c.clvrads.com^
 ||cnb.cnews.ru^
+||cobra-code.ru^
 ||ssp.qc.coccoc.com^
 ||beacon.lynx.cognitivlabs.com^
 ||gym.colorfulsunset.com^
@@ -359,7 +358,6 @@
 ||d5p.de17a.com^
 ||match.deepintent.com^
 ||demdex.net^
-||trck.deutsche-bank.de^
 ||target.digitalaudience.io^
 ||sync.digitalcaramel.com^
 ||dmg.digitaltarget.ru^
@@ -437,6 +435,9 @@
 ||fireworkanalytics.com^
 ||fireworkapi1.com^
 ||cdn1-api.fireworktv.com^
+||cdn1.fireworktv.com^
+||cdn3.fireworktv.com^
+||cdn5.fireworktv.com^
 ||ad-events.flashtalking.com^
 ||cdn.flashtalking.com^
 ||d9.flashtalking.com^
@@ -460,7 +461,6 @@
 ||asset.fwcdn3.com^
 ||fwmrm.net^
 ||p2.fwpixel.com^
-||trck.fyrst.de^
 ||cm-supply-web.gammaplatform.com^
 ||gamoshi.io^
 ||ids.api.gcprivacy.id^
@@ -470,7 +470,6 @@
 ||ls.hit.gemius.pl^
 ||rumcdn.geoedge.be^
 ||wrappers.geoedge.be^
-||geoip-js.com^
 ||pixel.getads.ru^
 ||usersync.getpublica.com^
 ||metrics.getrockerbox.com^
@@ -505,7 +504,6 @@
 ||meta.hostingradio.ru^
 ||hybrid.ai^
 ||sf16-static.i18n-pglstatp.com^
-||ia.box^
 ||global.ib-ibi.com^
 ||sf-tk-sg.ibytedtos.com^
 ||id5-sync.com^
@@ -514,6 +512,7 @@
 ||telemetry.id5-tech.io^
 ||cs.ifedata.ru^
 ||gurgle.ign.com^
+||s-assets.ign.com^
 ||kraken.ignimgs.com^
 ||assets.ikhnaie.link^
 ||assets.ikhnaie.me^
@@ -525,7 +524,6 @@
 ||nmcsync.imrworldwide.com^
 ||secure-gl.imrworldwide.com^
 ||secure-us.imrworldwide.com^
-||rhsin0hrdyed01z3u5olq987kxrca1796810421.darnuid.imrworldwide.com^
 ||indexww.com^
 ||resources.infolinks.com^
 ||router.infolinks.com^
@@ -539,12 +537,6 @@
 ||sync.ingage.tech^
 ||usync.ingage.tech^
 ||visit-server.inmobi-choice.io^
-||cmp.inmobi.com^
-||config.inmobi.com^
-||sync.inmobi.com^
-||mweb.ck.inmobi.com^
-||telemetry.sdk.inmobi.com^
-||unif-id.ssp.inmobi.com^
 ||dvrtr.innovid.com^
 ||rtr.innovid.com^
 ||counter.insales.com^
@@ -553,8 +545,6 @@
 ||secure.insightexpressai.com^
 ||intent.ai^
 ||intentiq.com^
-||invalid^
-||ipapi.co^
 ||sync.ipredictive.com^
 ||core.iprom.net^
 ||iqm.com^
@@ -562,7 +552,6 @@
 ||sync.iqzonertb.live^
 ||deed.ironrainstorm.me^
 ||journeyswitch.work^
-||cdn.js7k.com^
 ||go-us8.jumptrk.org^
 ||cdn.justpremium.com^
 ||match.justpremium.com^
@@ -619,7 +608,6 @@
 ||rt.marphezis.com^
 ||pixel.mathtag.com^
 ||sync.mathtag.com^
-||trck.maxblue.de^
 ||measureadv.com^
 ||media.net^
 ||www.media01.eu^
@@ -693,6 +681,7 @@
 ||cdn.nexus-network-systems.com^
 ||rtb.nexverse.ai^
 ||fast.nexx360.io^
+||cdn.ngs.ru^
 ||lciapi.ninthdecimal.com^
 ||t.dsp.nitrortb.ru^
 ||nodals.io^
@@ -746,7 +735,6 @@
 ||t.oa.opera.com^
 ||opti-digital.com^
 ||optidigital.com^
-||optimizely.com^
 ||statistics.orbitatech.io^
 ||tracker-shr.ortb.net^
 ||tracker-zmd.ortb.net^
@@ -778,8 +766,6 @@
 ||s3sc.perfluence.net^
 ||permutive.app^
 ||cs.pgammedia.com^
-||buy-eu.piano.io^
-||c2-eu.piano.io^
 ||sync.pinklion.io^
 ||ct.pinterest.com^
 ||pippio.com^
@@ -795,14 +781,10 @@
 ||polarcdn-terrax.com^
 ||static.polarcdn.com^
 ||rainbet.post-view.com^
-||trck.postbank.de^
 ||jadserve.postrelease.com^
-||service.pravo.ru^
 ||presage.io^
 ||cs.primis-tech.org^
 ||live.primis.tech^
-||ats-wrapper.privacymanager.io^
-||geo.privacymanager.io^
 ||prmutv.co^
 ||fei.pro-market.net^
 ||prodmp.ru^
@@ -833,12 +815,9 @@
 ||exch.quantserve.com^
 ||pixel.quantserve.com^
 ||secure.quantserve.com^
-||quotiq.ru^
 ||cdn-irec.r-99.com^
 ||sst-irec.r-99.com^
 ||cs.rambler.ru^
-||embeds.rambler.ru^
-||imgserve.rambler.ru^
 ||kraken-cls.rambler.ru^
 ||kraken-mdt.rambler.ru^
 ||kraken.rambler.ru^
@@ -942,10 +921,6 @@
 ||sonar-blank.script.ac^
 ||sonar-xp.script.ac^
 ||sonar.script.ac^
-||api4.searchbooster.io^
-||cdn.searchbooster.io^
-||api.searchbooster.net^
-||cdn2.searchbooster.net^
 ||securedvisit.com^
 ||config.seedtag.com^
 ||creatives.seedtag.com^
@@ -970,7 +945,6 @@
 ||sync.serverbid.com^
 ||bs.serving-sys.ru^
 ||ds.serving-sys.ru^
-||setka.news^
 ||btlr.sharethrough.com^
 ||match.sharethrough.com^
 ||cdn.rendering.sharethrough.com^
@@ -1049,6 +1023,7 @@
 ||stbid.ru^
 ||t.stellormedia.com^
 ||ads.stickyadstv.com^
+||sdk.streamrail.com^
 ||worker.sttsmntz.ru^
 ||sr.studiostack.com^
 ||vop.sundaysky.com^
@@ -1116,7 +1091,6 @@
 ||traffaret.com^
 ||yahoo2.global.transmit.live^
 ||ads.travelaudience.com^
-||www.travelpayouts.com^
 ||partners.tremorhub.com^
 ||a.tribalfusion.com^
 ||s.tribalfusion.com^
@@ -1127,7 +1101,6 @@
 ||hb.trustedstack.com^
 ||tsdtocl.com^
 ||tt.ttarget.ru^
-||ttwstatic.com^
 ||ad.turn.com^
 ||d.turn.com^
 ||p.tvpixel.com^
@@ -1145,7 +1118,6 @@
 ||farm.uniquebranch.com^
 ||targeting.unrulymedia.com^
 ||upravel.com^
-||flo.uri.sh^
 ||a.usbrowserspeed.com^
 ||falcon.useinsider.com^
 ||image.useinsider.com^
@@ -1263,6 +1235,4 @@
 ||asin.ziff.tech^
 ||dsar.ziffdavis.com^
 ||im.ziffdavisinternational.com^
-||cdn.ziffstatic.com^
-||pg.ziffstatic.com^
 ||ksk.t.zucks.net^
