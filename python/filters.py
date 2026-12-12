@@ -183,7 +183,7 @@ NEVER_BLOCK_DOMAINS = [
     "t-static.ru", "t.me", "t2.ru", "tbank.ru", "telegram.org",
     "telesco.pe", "tiktokcdn-us.com", "tildaapi.com", "tildacdn.com",
     "timepad.ru", "tinypass.com", "travelatacdn.ru", "travelpayouts.com", "trustarc.com",
-    "truste.com", "twimg.com", "twitter.com",
+    "truste.com", "ttwstatic.com", "twimg.com", "twitter.com",
     
     # === U ===
     "u-login.com", "unpkg.com", "uri.sh", "uxfeedback.ru",
@@ -286,7 +286,7 @@ PROTECTED_FAMILIES = [
     # === T ===
     "t-j.ru", "tinkoffjournal.ru", "tbank-online.com", "tchibo.de", "techradar.com",
     "temu.com", "thetruestory.news", "tiktok.com", "tinkoff.ru",
-    "tourdom.ru", "travelata.ru", "ttwstatic.com", "tvc.ru", "twitter.com",
+    "tourdom.ru", "travelata.ru", "tvc.ru", "twitter.com",
 
     # === U ===
     "userapi.com",
@@ -332,7 +332,7 @@ AD_APEX_BLACKLIST = [
     "aidata.io", "alcmpn.com", "alfasense.com", "amazon-adsystem.com",
     "amx1.net", "aniview.com", "apester.com", "appier.net",
     "appsflyer.com", "appsflyersdk.com", "applovin.com", "api-taboola.com", "arcspire.io",
-    "atwola.com", "axis-marketplace.com",
+    "atlas5.co", "atwola.com", "axis-marketplace.com",
 
     # === B ===
     "bannernow.com", "bestdahlia.com", "betweendigital.com", "bidderstack.com",
@@ -439,7 +439,7 @@ AD_APEX_BLACKLIST = [
 
     # === U ===
     "udsp.io", "uncn.jp", "undertone.com", "upravel.com", "usbrowserspeed.com",
-    "useinsider.com", "ussp.io", "utraff.com", "utraff.info",
+    "useinsider.com", "usevi.net", "ussp.io", "utraff.com", "utraff.info",
     "uuidksinc.net",
 
     # === V ===
