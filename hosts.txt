@@ -694,7 +694,6 @@
 0.0.0.0 cm-supply-web.gammaplatform.com
 0.0.0.0 gamoshi.io
 0.0.0.0 rtb.gamoshi.io
-0.0.0.0 static.gazeta.ru
 0.0.0.0 ids.api.gcprivacy.id
 0.0.0.0 s.cdn.gcprivacy.net
 0.0.0.0 adserver.gear-hub.ru
@@ -755,8 +754,6 @@
 0.0.0.0 st.hbrd.io
 0.0.0.0 bin.heronbranch.biz
 0.0.0.0 rtb.hhkld.com
-0.0.0.0 js.hostingradio.ru
-0.0.0.0 meta.hostingradio.ru
 0.0.0.0 hybrid.ai
 0.0.0.0 bobid-ip.hybrid.ai
 0.0.0.0 dm-eu.hybrid.ai
@@ -782,9 +779,6 @@
 0.0.0.0 assets.ikhnaie.me
 0.0.0.0 d.illuma-tech.com
 0.0.0.0 s.imganalytics.com
-0.0.0.0 a.imgria.ru
-0.0.0.0 cdndc.imgria.ru
-0.0.0.0 cdnn21.imgria.ru
 0.0.0.0 media-advcycle.imgsmail.ru
 0.0.0.0 nmcsync.imrworldwide.com
 0.0.0.0 secure-gl.imrworldwide.com
@@ -997,7 +991,6 @@
 0.0.0.0 cdn.nexus-network-systems.com
 0.0.0.0 rtb.nexverse.ai
 0.0.0.0 fast.nexx360.io
-0.0.0.0 cdn.ngs.ru
 0.0.0.0 lciapi.ninthdecimal.com
 0.0.0.0 t.dsp.nitrortb.ru
 0.0.0.0 nodals.io
@@ -1044,11 +1037,9 @@
 0.0.0.0 heartbeats.omtrdc.net
 0.0.0.0 pixel.onaudience.com
 0.0.0.0 impressions.onelink.me
-0.0.0.0 cdn.onesignal.com
 0.0.0.0 onetag-sys.com
 0.0.0.0 cs.onetag-tech.com
 0.0.0.0 pixel.dsp.onetarget.ru
-0.0.0.0 geolocation.onetrust.com
 0.0.0.0 tracker.open-adsyield.com
 0.0.0.0 sync.opendsp.ru
 0.0.0.0 openfpcdn.io
@@ -1751,9 +1742,11 @@
 0.0.0.0 b1sync.zemanta.com
 0.0.0.0 sync.zentotem.net
 0.0.0.0 mwzeom.zeotap.com
-0.0.0.0 www.zeropartyforms.com
+0.0.0.0 zeropartyforms.com
 0.0.0.0 t.zeus.ad
 0.0.0.0 asin.ziff.tech
 0.0.0.0 dsar.ziffdavis.com
 0.0.0.0 im.ziffdavisinternational.com
 0.0.0.0 ksk.t.zucks.net
+0.0.0.0 trace.popin.cc
+0.0.0.0 popin.cc

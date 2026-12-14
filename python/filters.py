@@ -246,10 +246,10 @@ PROTECTED_FAMILIES = [
     "justwatch.com", "js7k.com",
 
     # === H ===
-    "hostingkartinok.com", 
+    "hostingkartinok.com", "hostingradio.ru", 
 
     # === I ===
-    "ia.box", "imageban.ru", "ign.com", "ignimgs.com", "infox.ru",
+    "ia.box", "imageban.ru", "ign.com", "ignimgs.com", "imgria.ru", "infox.ru",
     "insales.com", "insales-shop.ru", "instagram.com", "interfax.ru",
     "ixbt.com", "iz.ru",
 
@@ -407,7 +407,7 @@ AD_APEX_BLACKLIST = [
     # === P ===
     "pangle-b.io", "pathtosuccess.global", "perfluence.net", "permutive.app", "permutive.com",
     "pippio.com", "pix.pub", "playdigo.com", "plusoneads.com", "polarcdn-terrax.com ",
-    "postrelease.com", "presage.io", "primis.tech", "prmutv.co", "pro-market.net",
+    "postrelease.com", "popin.cc", "presage.io", "primis.tech", "prmutv.co", "pro-market.net",
     "prodmp.ru", "profilemkt.com", "programmatica.com", "programmaticx.ai",
     "pubmatic.com", "punchmedia.ru", "push4site.com", "positivecello.com",
 
@@ -443,7 +443,7 @@ AD_APEX_BLACKLIST = [
     "uuidksinc.net",
 
     # === V ===
-    "vdo.ai", "vdsprts.ru", "videohead.tech", "videonow.ru", "viadata.store",
+    "vanilla.tools", "vdo.ai", "vdsprts.ru", "videohead.tech", "videonow.ru", "viadata.store",
     "vidoomy.com", "viisfxlg.com", "vigo.tech", "vindicosuite.com",
     "vistarsagency.com", "visiblemeasures.com", "vk-analytics.ru",
     "voxexchange.io",
@@ -459,7 +459,7 @@ AD_APEX_BLACKLIST = [
     "yandexadexchange.net", "yellowblue.io", "yieldmo.com", "ymmobi.com",
 
     # === Z ===
-    "zdbb.net", "zemanta.com", "zeotap.com", "zeus.ad",
+    "zdbb.net", "zemanta.com", "zeotap.com", "zeropartyforms.com", "zeus.ad",
     "zucks.net",
 ]
 
@@ -512,8 +512,8 @@ STRICT_SUBDOMAINS_BLACKLIST_PATTERNS = [
     r"^impressions\.onelink\.me$",
     r"^t\.adx\.opera\.com$",                           # Рекламный движок встроенной рекламы браузера Opera
     r"^cs\.openwebmp\.com$",                           # Cookie-sync OpenWeb
-    r"^cdn\.onesignal\.com$",
-    r"^geolocation\.onetrust\.com$",
+    #r"^cdn\.onesignal\.com$",
+    #r"^geolocation\.onetrust\.com$",
 
     # === R ===
     (   # rambler.ru
