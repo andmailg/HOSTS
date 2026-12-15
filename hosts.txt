@@ -70,6 +70,7 @@
 0.0.0.0 track.activemetering.com
 0.0.0.0 openx-ums.acuityplatform.com
 0.0.0.0 ums.acuityplatform.com
+0.0.0.0 streaming-cdn.ad-balancer.at
 0.0.0.0 sync.ad-cdek.ru
 0.0.0.0 ad-delivery.net
 0.0.0.0 at.ad-pixel.ru
@@ -293,6 +294,8 @@
 0.0.0.0 a.amxrtb.com
 0.0.0.0 player.aniview.com
 0.0.0.0 sync.aniview.com
+0.0.0.0 fit.antiquesbid.com
+0.0.0.0 0.fit.antiquesbid.com
 0.0.0.0 cm.anyrtb.com
 0.0.0.0 sync.apester.com
 0.0.0.0 api-taboola.com
@@ -604,6 +607,7 @@
 0.0.0.0 cdn.doubleverify.com
 0.0.0.0 pub.doubleverify.com
 0.0.0.0 rtb0.doubleverify.com
+0.0.0.0 tps-dn-ew1.doubleverify.com
 0.0.0.0 tps-dn-ue1.doubleverify.com
 0.0.0.0 tps.doubleverify.com
 0.0.0.0 tpsc-ew1.doubleverify.com
@@ -775,10 +779,12 @@
 0.0.0.0 cs.ifedata.ru
 0.0.0.0 gurgle.ign.com
 0.0.0.0 kraken.ignimgs.com
+0.0.0.0 pg.ignimgs.com
 0.0.0.0 assets.ikhnaie.link
 0.0.0.0 assets.ikhnaie.me
 0.0.0.0 d.illuma-tech.com
 0.0.0.0 s.imganalytics.com
+0.0.0.0 cdnn21.imgria.ru
 0.0.0.0 media-advcycle.imgsmail.ru
 0.0.0.0 nmcsync.imrworldwide.com
 0.0.0.0 secure-gl.imrworldwide.com
@@ -991,6 +997,7 @@
 0.0.0.0 cdn.nexus-network-systems.com
 0.0.0.0 rtb.nexverse.ai
 0.0.0.0 fast.nexx360.io
+0.0.0.0 cdn.ngs.ru
 0.0.0.0 lciapi.ninthdecimal.com
 0.0.0.0 t.dsp.nitrortb.ru
 0.0.0.0 nodals.io
@@ -1140,6 +1147,8 @@
 0.0.0.0 polarcdn-pentos.com
 0.0.0.0 polarcdn-terrax.com
 0.0.0.0 static.polarcdn.com
+0.0.0.0 popin.cc
+0.0.0.0 trace.popin.cc
 0.0.0.0 rainbet.post-view.com
 0.0.0.0 jadserve.postrelease.com
 0.0.0.0 presage.io
@@ -1743,10 +1752,9 @@
 0.0.0.0 sync.zentotem.net
 0.0.0.0 mwzeom.zeotap.com
 0.0.0.0 zeropartyforms.com
+0.0.0.0 www.zeropartyforms.com
 0.0.0.0 t.zeus.ad
 0.0.0.0 asin.ziff.tech
 0.0.0.0 dsar.ziffdavis.com
 0.0.0.0 im.ziffdavisinternational.com
 0.0.0.0 ksk.t.zucks.net
-0.0.0.0 trace.popin.cc
-0.0.0.0 popin.cc
