@@ -227,7 +227,7 @@ PROTECTED_FAMILIES = [
     "bazr.ru", "b-cdn.net", "beeline.ru", "bing.com",
 
     # === C ===
-    "championat.com", "cnews.ru",
+    "championat.com", "cnews.ru", "coub.com",
 
     # === D ===
     "directupload.eu", "disqus.com", "docuchat.io", "dzen.ru",
