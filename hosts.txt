@@ -381,8 +381,10 @@
 0.0.0.0 eads.brame-gamification.com
 0.0.0.0 brame-tracking.com
 0.0.0.0 dmp.brand-display.com
+0.0.0.0 cdn.brandmetrics.com
 0.0.0.0 collector.brandmetrics.com
 0.0.0.0 pbsj.bricks-co.com
+0.0.0.0 sync.sspexchange.bringads.com
 0.0.0.0 a.bringads.ru
 0.0.0.0 segs.btrll.com
 0.0.0.0 bttrack.com
@@ -721,6 +723,7 @@
 0.0.0.0 code.giraff.io
 0.0.0.0 data.giraff.io
 0.0.0.0 cdn.giraff.media
+0.0.0.0 hose.glitterpumps.com
 0.0.0.0 gnezdo.ru
 0.0.0.0 fcgi4.gnezdo.ru
 0.0.0.0 fcgi5.gnezdo.ru
@@ -1006,7 +1009,6 @@
 0.0.0.0 cdn.nexus-network-systems.com
 0.0.0.0 rtb.nexverse.ai
 0.0.0.0 fast.nexx360.io
-0.0.0.0 cdn.ngs.ru
 0.0.0.0 lciapi.ninthdecimal.com
 0.0.0.0 t.dsp.nitrortb.ru
 0.0.0.0 nodals.io
@@ -1100,6 +1102,7 @@
 0.0.0.0 ssp.otm-r.com
 0.0.0.0 sync.dmp.otm-r.com
 0.0.0.0 yhb.p.otm-r.com
+0.0.0.0 sync.ottadvisors.com
 0.0.0.0 outbrain.com
 0.0.0.0 b1sync.outbrain.com
 0.0.0.0 eventlog.outbrain.com
@@ -1515,6 +1518,7 @@
 0.0.0.0 beacon.bidder.taboola.com
 0.0.0.0 display.bidder.taboola.com
 0.0.0.0 tagsrvcs.com
+0.0.0.0 ban.tangooserver.com
 0.0.0.0 tapad.com
 0.0.0.0 pixel.tapad.com
 0.0.0.0 tappx.com
