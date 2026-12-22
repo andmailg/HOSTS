@@ -1,1100 +1,1052 @@
 ============================================================
 ЛОГ АНАЛИЗА URLSCAN (CRAWLER MAP)
 ============================================================
-Всего обработано подстраниц: 83/83 • Сбои: 0/83
+Всего обработано подстраниц: 85/85 • Сбои: 0/85
 
 --- ИДЕНТИФИКАТОРЫ СЕССИЙ URLSCAN (ГРУППИРОВКА) ---
 
 01. [SEED] banki.ru
-    ├── 01. [OK] https://banki.ru/microloans/catalogue/top_zaymov/
-    └── Ссылка: https://urlscan.io/result/01a296d4-1369-7199-babf-077aadbef509/
-    ├── 02. [OK] https://www.banki.ru/products/hypothec/catalogue/ipoteka_molodaya_semya/
-    └── Ссылка: https://urlscan.io/result/01a296d4-150a-748a-8a57-2cac6695e30e/
+    ├── 01. [OK] https://www.banki.ru/card-master/
+    └── Ссылка: https://urlscan.io/result/01a29c4b-4035-749a-b3b8-de68ff3cb91e/
+    ├── 02. [OK] https://www.banki.ru/products/hypothec/catalogue/ipoteka_na_kvartiru_v_novostroyke/
+    └── Ссылка: https://urlscan.io/result/01a29c49-f659-771a-a97f-62b8b11ae3e4/
 
 02. [SEED] bbc.com
-    ├── 01. [OK] https://bbc.com/video/docs/series/10329365
-    └── Ссылка: https://urlscan.io/result/01a296d4-14f7-715b-aa80-1310237f9080/
-    ├── 02. [OK] https://bbc.com/audio/play/p0pv0gwq
-    └── Ссылка: https://urlscan.io/result/01a296d5-0c14-711a-8451-814a275bf4ce/
+    ├── 01. [OK] https://bbc.com/reel/video/p0pmm51h/watch
+    └── Ссылка: https://urlscan.io/result/01a29c49-f5b3-77ec-943a-9c6010650a61/
+    ├── 02. [OK] https://bbc.com/news/articles/c6kggmmjzrkdo
+    └── Ссылка: https://urlscan.io/result/01a29c49-f64c-7609-b555-9bf879770e37/
 
 03. [SEED] cnews.ru
-    ├── 01. [OK] https://zoom.cnews.ru/category/main_item/211
-    └── Ссылка: https://urlscan.io/result/01a296d4-143a-765b-81a1-30b0acd471d8/
-    ├── 02. [OK] https://www.cnews.ru/articles/2026-11-11_konstantin_sarattsevgoodt_insight_ubet
-    └── Ссылка: https://urlscan.io/result/01a296d4-14d9-73cc-a415-7723cfb3cc7d/
+    ├── 01. [OK] https://cnews.ru/reviews/mobilnost_v_biznese/
+    └── Ссылка: https://urlscan.io/result/01a29c49-f65a-764b-bfbc-7026f6579398/
+    ├── 02. [OK] https://www.cnews.ru/articles/2024-11-12_kak_v_rossii_sekonomili_sotni_milliardov
+    └── Ссылка: https://urlscan.io/result/01a29c49-f60a-724c-9ae7-c3a899f42d4f/
 
 04. [SEED] dp.ru
-    ├── 01. [OK] https://dp.ru/a/2026/12/20/sud-v-germanii-vstal-na-storonu
-    └── Ссылка: https://urlscan.io/result/01a296d5-0b14-77f1-8b8d-8ee521833da6/
-    ├── 02. [OK] https://dp.ru/dp_business_press
-    └── Ссылка: https://urlscan.io/result/01a296d5-5d89-7118-9a9e-42fbe2e821c3/
+    ├── 01. [OK] https://dp.ru/a/2026/12/21/druzja-v-kavichkah-o-chjom
+    └── Ссылка: https://urlscan.io/result/01a29c49-f60a-724c-9ae7-c732dd3a01ec/
+    ├── 02. [OK] https://dp.ru/a/2026/12/21/v-peterburge-projasnili-vopros
+    └── Ссылка: https://urlscan.io/result/01a29c4a-4a10-72a5-bdac-016f78dfd8c7/
 
 05. [SEED] e1.ru
-    ├── 01. [OK] https://www.e1.ru/text/health/2026/12/20/76845407/
-    └── Ссылка: https://urlscan.io/result/01a296d4-16e5-77e0-8617-b73300d62a6e/
-    ├── 02. [OK] https://www.e1.ru/text/animals/2026/12/20/76836363/
-    └── Ссылка: https://urlscan.io/result/01a296d4-14f3-7638-9b3c-d87d743b1319/
+    ├── 01. [OK] https://www.e1.ru/text/gorod/2026/12/21/76848557/
+    └── Ссылка: https://urlscan.io/result/01a29c4a-49ce-751f-b99e-1ad06efc3a61/
+    ├── 02. [OK] https://www.e1.ru/text/longread/2026/11/16/76768299/
+    └── Ссылка: https://urlscan.io/result/01a29c4a-9ac0-764b-8a27-92d521d7f18f/
 
 06. [SEED] euronews.com
-    ├── 01. [OK] https://euronews.com/2026/12/20/off-the-record-great-replacement-politics-cannibalise-the-centre-ahead-of-bumper-election-
-    └── Ссылка: https://urlscan.io/result/01a296d4-bee9-73a8-8b35-dea4729a8f83/
-    ├── 02. [OK] https://euronews.com/2026/12/20/france-to-levy-new-107-tax-on-paris-cdg-flights-to-fund-cdg-express-rail-link
-    └── Ссылка: https://urlscan.io/result/01a296d5-6105-746e-91a7-aed74de8e32f/
+    ├── 01. [OK] https://euronews.com/2026/12/21/sigourney-weaver-set-to-become-british-citizen-before-christmas
+    └── Ссылка: https://urlscan.io/result/01a29c49-f632-7773-88e1-b7fe4f1d91ea/
+    ├── 02. [OK] https://euronews.com/video/2026/12/21/latest-news-bulletin-december-21st-2026-evening
+    └── Ссылка: https://urlscan.io/result/01a29c4a-49d0-748c-ad7a-9025b1d8e36c/
 
 07. [SEED] fishki.net
-    ├── 01. [OK] https://fishki.net/4749995-smotri-sozdavaj-zagruzhaj-rutube.html
-    └── Ссылка: https://urlscan.io/result/01a296d5-08b7-7419-9c1e-31bdb7087ee3/
-    ├── 02. [OK] https://fishki.net/profile/542602/
-    └── Ссылка: https://urlscan.io/result/01a296d5-0c03-70ab-be80-494ff6b514cc/
+    ├── 01. [OK] https://fishki.net/3137394-publikacija-jerotiki-v-soljanke.html
+    └── Ссылка: https://urlscan.io/result/01a29c49-f636-7678-8bdf-ca96e108f7c2/
+    ├── 02. [OK] https://fishki.net/video/5128293-chto-nuzhno-znaty-pered-stroitelystvom-jadernogo-bunkera.html
+    └── Ссылка: https://urlscan.io/result/01a29c4a-492c-772f-96a7-c9d914cd9c24/
 
 08. [SEED] fontanka.ru
-    ├── 01. [OK] https://www.fontanka.ru/zsd_fest/
-    └── Ссылка: https://urlscan.io/result/01a296d4-6a22-7589-8f66-d06ae70c2ee2/
-    ├── 02. [OK] https://fontanka.ru/theme/vysota_peterburga/
-    └── Ссылка: https://urlscan.io/result/01a296d4-b94b-7475-86a4-99b5623a4b3b/
+    ├── 01. [OK] https://www.fontanka.ru/2026/12/21/76847056/
+    └── Ссылка: https://urlscan.io/result/01a29c4a-4bf7-7738-825f-90bc48845fb5/
+    ├── 02. [OK] https://www.fontanka.ru/2026/12/21/76848876/
+    └── Ссылка: https://urlscan.io/result/01a29c4a-ed17-7548-be15-8ccb6b4a0ed1/
 
 09. [SEED] forbes.ru
     ├── 01. [OK] https://forbes.ru
-    └── Ссылка: https://urlscan.io/result/01a296d5-6223-7578-8699-dc7df2de0249/
+    └── Ссылка: https://urlscan.io/result/01a29c4a-f51d-7369-86e8-56956d168060/
 
 10. [SEED] gazeta.ru
-    ├── 01. [OK] https://gazeta.ru/sport/news/2026/12/20/30010843.shtml
-    └── Ссылка: https://urlscan.io/result/01a296d4-6aea-707b-b29e-98acbb861b0b/
-    ├── 02. [OK] https://gazeta.ru/social/2026/12/20/long-24043429.shtml
-    └── Ссылка: https://urlscan.io/result/01a296d5-0ee0-7657-bf9f-9c6697014ab1/
+    ├── 01. [OK] https://gazeta.ru/comments/column/articles/24036643.shtml
+    └── Ссылка: https://urlscan.io/result/01a29c49-f625-73ec-a98e-aa0cdc6348b3/
+    ├── 02. [OK] https://www.gazeta.ru/social/2026/12/09/long-23986393.shtml
+    └── Ссылка: https://urlscan.io/result/01a29c4a-f167-7186-a482-23c205bbde52/
 
 11. [SEED] gazeta.press
-    ├── 01. [OK] https://gazeta.press/sport/news/2026/12/20/30010855.shtml
-    └── Ссылка: https://urlscan.io/result/01a296d4-b888-75dd-bf15-c1f896d1b116/
-    ├── 02. [OK] https://gazeta.press/social/news/2026/12/21/30011521.shtml
-    └── Ссылка: https://urlscan.io/result/01a296d4-bb27-705a-a015-fe1dd91f977e/
+    ├── 01. [OK] https://gazeta.press/social/2026/12/21/long-24049093.shtml
+    └── Ссылка: https://urlscan.io/result/01a29c4b-3c01-7758-a632-f851ea8bb935/
+    ├── 02. [OK] https://www.gazeta.press/credits.shtml
+    └── Ссылка: https://urlscan.io/result/01a29c4b-3cc0-74da-84e7-a970c53d1866/
 
 12. [SEED] ign.com
-    ├── 01. [OK] https://ign.com/wikis/gta-6/Walkthrough
-    └── Ссылка: https://urlscan.io/result/01a296d4-b815-75a9-8f65-0d2111274a6f/
-    ├── 02. [OK] https://ign.com/articles/dune-part-3-ending-explained
-    └── Ссылка: https://urlscan.io/result/01a296d5-1100-70b8-aeaa-4919f0c00d9a/
+    ├── 01. [OK] https://ign.com/articles/avengers-doomsday-who-died-every-death
+    └── Ссылка: https://urlscan.io/result/01a29c49-f56e-7777-b95e-5cf60103b87d/
+    ├── 02. [OK] https://ign.com/articles/the-murder-of-jonbenet-ramsey-review
+    └── Ссылка: https://urlscan.io/result/01a29c4a-eec9-712e-9672-5b3ce58277b3/
 
 13. [SEED] infox.ru
-    ├── 01. [OK] https://infox.ru/news/299/395538-19-dekabra-pravoslavnye-ctat-nikolaa-cudotvorca-v-post-razresena-ryba
-    └── Ссылка: https://urlscan.io/result/01a296d4-6a71-716e-8e28-fdc865fd5ab4/
-    ├── 02. [OK] https://infox.ru/news/251/395444-premer-singapura-sravnil-obstanovku-v-mire-s-igroj-prestolov
-    └── Ссылка: https://urlscan.io/result/01a296d4-6ae9-7168-bb50-27253e63b125/
+    ├── 01. [OK] https://infox.ru/news/251/395618-artemij-lebedev-rasskazal-sobcak-pocemu-resil-podderzat-sardarova
+    └── Ссылка: https://urlscan.io/result/01a29c49-f5b3-77ec-943a-9a926ecffe57/
+    ├── 02. [OK] https://infox.ru/news/299/395663-v-cindao-centr-snimal-27-dnevnogo-mladenca-na-moroze-pri-5-c
+    └── Ссылка: https://urlscan.io/result/01a29c49-f622-7219-9451-6ee3921021a0/
 
 14. [SEED] interfax.ru
-    ├── 01. [OK] https://interfax.ru/russia/1137810
-    └── Ссылка: https://urlscan.io/result/01a296d4-1491-72db-9b72-ef4f64313de1/
-    ├── 02. [OK] https://interfax.ru/pressreleases/1135024
-    └── Ссылка: https://urlscan.io/result/01a296d4-152d-770e-9dcc-a8865bb17b00/
+    ├── 01. [OK] https://interfax.ru/russia/1138041
+    └── Ссылка: https://urlscan.io/result/01a29c4b-3e38-755e-ba94-4ffed20b6989/
+    ├── 02. [OK] https://interfax.ru/world/1138056
+    └── Ссылка: https://urlscan.io/result/01a29c4a-49f4-7679-8c53-c815f2ab3923/
 
 15. [SEED] irecommend.ru
-    ├── 01. [OK] https://irecommend.ru/content/konfety-glazirovannye-kommunarka-misteriya-vkusa-so-vkusom-vishni
-    └── Ссылка: https://urlscan.io/result/01a296d4-14e4-73bb-b80e-6e542302048e/
-    ├── 02. [OK] https://irecommend.ru/content/sekstafag-dvoistvennyi-opyt-primeneniya-i-nyuansy-naznacheniya-bakteriofagov
-    └── Ссылка: https://urlscan.io/result/01a296d4-14fa-72d2-abe8-f3a69931b7d0/
+    ├── 01. [OK] https://irecommend.ru/catalog/list/3768
+    └── Ссылка: https://urlscan.io/result/01a29c4a-e9aa-759a-91bc-1c506322ac20/
+    ├── 02. [OK] https://irecommend.ru/content/konfety-nevskii-konditer-mon-ami-so-sbivnym-korpusom-v-glazuri-so-vkusom-mangovyi-chizkeik-s
+    └── Ссылка: https://urlscan.io/result/01a29c4a-ec8c-73a9-8dc8-8d25622222a5/
 
 16. [SEED] ixbt.com
-    ├── 01. [OK] https://www.ixbt.com/home/dreame-x60-pro-ultra-matrix-review.html
-    └── Ссылка: https://urlscan.io/result/01a296d4-6914-714f-81cf-f4014642dbcb/
-    ├── 02. [OK] https://www.ixbt.com/news/2026/12/20/malo-v-rossii-kitaicev-leapmotor-konkurent-byd-i-geely-gotovitsia-k-vyxodu-v-rf-planiruetsia-otkrytie-bolee-50-centrov-v-raznyx-gorodax.html
-    └── Ссылка: https://urlscan.io/result/01a296d4-6a71-716e-8e29-03f35524dbaa/
+    ├── 01. [OK] https://www.ixbt.com/news/2026/12/22/vy-rodilis-v-lucsee-vremia-v-istorii-mask-nacal-razdavat-akcii-spacex-na-106-mlrd-v-god-vsem-detiam-v-ssa.html
+    └── Ссылка: https://urlscan.io/result/01a29c4a-99b1-769a-88fc-b213d22d482e/
+    ├── 02. [OK] https://www.ixbt.com/mobile/huawei-pura-90s-pro-max-preview.html
+    └── Ссылка: https://urlscan.io/result/01a29c49-f427-718d-a14c-ce5345546785/
 
 17. [SEED] iz.ru
-    ├── 01. [OK] https://iz.ru/908759/2019-08-12/3d-model-samoleta-ilia-murometc
-    └── Ссылка: https://urlscan.io/result/01a296d4-14bb-753e-b7d7-800e68c6757a/
-    ├── 02. [OK] https://iz.ru/857033/2019-03-16/3d-model-krymskogo-mosta
-    └── Ссылка: https://urlscan.io/result/01a296d4-6a5d-7369-92ec-63cca3663e6c/
+    ├── 01. [OK] https://iz.ru/2223373/anastasiia-gastin/kultovyj-roman-leru-soedinili-s-sumerkami
+    └── Ссылка: https://urlscan.io/result/01a29c49-f635-7688-87ee-f566bc3cf431/
+    ├── 02. [OK] https://iz.ru/2223292/kirill-fenin/otstavka-zaluzhnogo-mozhet-priblizit-vybory-na-ukraine
+    └── Ссылка: https://urlscan.io/result/01a29c49-f514-77e0-add7-b359b7f5a122/
 
 18. [SEED] kommersant.ru
-    ├── 01. [OK] https://kommersant.ru/doc/9204017
-    └── Ссылка: https://urlscan.io/result/01a296d4-1494-721d-8b3b-1c8e588e902d/
-    ├── 02. [OK] https://kommersant.ru/doc/9186005
-    └── Ссылка: https://urlscan.io/result/01a296d4-6814-7541-ae0f-4c5416f03971/
+    ├── 01. [OK] https://kommersant.ru/doc/9202992
+    └── Ссылка: https://urlscan.io/result/01a29c49-f527-75a1-a92e-61a55e22f071/
+    ├── 02. [OK] https://kommersant.ru/doc/9184400
+    └── Ссылка: https://urlscan.io/result/01a29c4a-990f-7606-8a56-cbd91b2dbd81/
 
 19. [SEED] kp.ru
-    ├── 01. [OK] https://kp.ru
-    └── Ссылка: https://urlscan.io/result/01a296d5-5aaf-7695-81b3-2d222231ba94/
+    ├── 01. [OK] https://kp.ru/online/news/7336889/
+    └── Ссылка: https://urlscan.io/result/01a29c4a-a05b-76ac-9ee5-471812fa3e00/
+    ├── 02. [OK] https://kp.ru/online/news/7336904/
+    └── Ссылка: https://urlscan.io/result/01a29c49-f528-7453-9c33-11c957794987/
 
 20. [SEED] lenta.ru
-    ├── 01. [OK] https://lenta.ru/news/2026/12/21/nayden-novyy-sposob-effektivnoy-borby-s-rakom-pecheni/
-    └── Ссылка: https://urlscan.io/result/01a296d4-14dd-71ba-9fec-e3e540eafc53/
-    ├── 02. [OK] https://lenta.ru/news/2026/12/21/v-rossii-vstrevozhilis-iz-za-kontsentratsii-vsu-u-odnogo-regiona/
-    └── Ссылка: https://urlscan.io/result/01a296d4-6864-7726-ae0d-eb6f34a14856/
+    ├── 01. [OK] https://lenta.ru/articles/2026/12/19/bubny/
+    └── Ссылка: https://urlscan.io/result/01a29c49-f582-742d-ae18-216c56d87554/
+    ├── 02. [OK] https://lenta.ru/articles/2026/12/18/ai/
+    └── Ссылка: https://urlscan.io/result/01a29c4a-4cac-762e-8a18-1abdd43c4bd0/
 
 21. [SEED] finance.mail.ru
-    ├── 01. [OK] https://finance.mail.ru/article/rosgvardiya-trebuet-s-vladelca-restorana-butler-bolee-790-tysyach-rublej-69243444/
-    └── Ссылка: https://urlscan.io/result/01a296d4-b84c-7624-8629-dd138b92bc7e/
-    ├── 02. [OK] https://finance.mail.ru/article/pereletnoe-zadanie-rf-i-venesuela-vedut-peregovoryi-o-vozobnovlenii-pryamyih-rejsov-69243523/
-    └── Ссылка: https://urlscan.io/result/01a296d4-bea8-7717-8e4d-52054785c977/
+    ├── 01. [OK] https://finance.mail.ru/article/rossiyanam-obyasnili-kak-oplachivaetsya-sverhurochnaya-rabota-posle-120-chasov-69243735/
+    └── Ссылка: https://urlscan.io/result/01a29c4a-4a74-759d-bfca-94d0071a806c/
+    ├── 02. [OK] https://news.mail.ru/society/73564516/
+    └── Ссылка: https://urlscan.io/result/01a29c4a-eabe-72a7-a582-94112b0c3694/
 
 22. [SEED] news.mail.ru
-    ├── 01. [OK] https://finance.mail.ru/article/rosgvardiya-trebuet-s-vladelca-restorana-butler-bolee-790-tysyach-rublej-69243444/
-    └── Ссылка: https://urlscan.io/result/01a296d4-b84c-7624-8629-dd138b92bc7e/
-    ├── 02. [OK] https://finance.mail.ru/article/pereletnoe-zadanie-rf-i-venesuela-vedut-peregovoryi-o-vozobnovlenii-pryamyih-rejsov-69243523/
-    └── Ссылка: https://urlscan.io/result/01a296d4-bea8-7717-8e4d-52054785c977/
+    ├── 01. [OK] https://finance.mail.ru/article/rossiyanam-obyasnili-kak-oplachivaetsya-sverhurochnaya-rabota-posle-120-chasov-69243735/
+    └── Ссылка: https://urlscan.io/result/01a29c4a-4a74-759d-bfca-94d0071a806c/
+    ├── 02. [OK] https://news.mail.ru/society/73564516/
+    └── Ссылка: https://urlscan.io/result/01a29c4a-eabe-72a7-a582-94112b0c3694/
 
 23. [SEED] mirtesen.ru
-    ├── 01. [OK] https://medvejiyugol.mirtesen.ru/blog/43699731613/V-Erevane-protestuyut-protiv-rossiyskoy-voennoy-bazyi-v-Gyumri-E
-    └── Ссылка: https://urlscan.io/result/01a296d4-bd84-7026-941e-f80eed14709f/
-    ├── 02. [OK] https://temydnya.mirtesen.ru/blog/43991705231/S-migrantov-deneg-ne-beru
-    └── Ссылка: https://urlscan.io/result/01a296d5-5c0b-71ec-8fd7-48586d05b1e2/
+    ├── 01. [OK] https://medvejiyugol.mirtesen.ru/blog/43426536747/Tolknula-devochku-na-relsyi-v-metro-i-ushla-politsiya-vyichislil
+    └── Ссылка: https://urlscan.io/result/01a29c4b-4117-76c6-9b26-12e51938b35b/
+    ├── 02. [OK] https://prostopollitik.mirtesen.ru/blog/43272894297/Ukrayina-veroyatno-dobyot-Kryimskiy-most-Genshtab-VSU-vyipustil-
+    └── Ссылка: https://urlscan.io/result/01a29c4a-9751-767b-9734-9381540ea6b3/
 
 24. [SEED] mk.ru
-    ├── 01. [OK] https://mk.ru
-    └── Ссылка: https://urlscan.io/result/01a296d5-5c0b-71ec-8fd7-45d295ec7d62/
+    ├── 01. [OK] https://www.mk.ru/authors/ekaterina-pichugina/
+    └── Ссылка: https://urlscan.io/result/01a29c4a-9ab0-737b-bb0f-7ca60fae8cf9/
+    ├── 02. [OK] https://www.mk.ru/economics/2026/12/21/rossiyane-stali-menshe-est.html
+    └── Ссылка: https://urlscan.io/result/01a29c4a-e799-71b5-8b2a-93488823607d/
 
 25. [SEED] ngs.ru
-    ├── 01. [OK] https://ngs.ru/videos/kak-zhivet-8-letnyaya-devochka-poteryavshaya-zrenie-iz-za-polomki-gena-i-zachem-ee-mama-zavela-blog-id76842150/
-    └── Ссылка: https://urlscan.io/result/01a296d4-15d3-778a-9aa5-b42b91ac8220/
-    ├── 02. [OK] https://ngs.ru/reklama-v-novosibirske/
-    └── Ссылка: https://urlscan.io/result/01a296d4-6b11-70b3-8e97-6b114147a32f/
+    ├── 01. [OK] https://ngs.ru/text/criminal/2026/12/21/76846634/
+    └── Ссылка: https://urlscan.io/result/01a29c49-f6d9-740a-8d98-8673f8b28861/
+    ├── 02. [OK] https://ngs.ru/text/health/2026/12/21/76848625/
+    └── Ссылка: https://urlscan.io/result/01a29c49-f633-778e-903c-c99b9d5c5181/
 
 26. [SEED] otzovik.com
-    ├── 01. [OK] https://otzovik.com/policy.php
-    └── Ссылка: https://urlscan.io/result/01a296d4-14f9-7577-b1df-3964c99b4c70/
-    ├── 02. [OK] https://otzovik.com/faq.php
-    └── Ссылка: https://urlscan.io/result/01a296d5-0e10-759c-85f6-a77eacca16e6/
+    ├── 01. [OK] https://otzovik.com/review_18900762.html
+    └── Ссылка: https://urlscan.io/result/01a29c49-f636-7678-8bdf-ccdb864afae5/
+    ├── 02. [OK] https://otzovik.com/profile/lenok-sos
+    └── Ссылка: https://urlscan.io/result/01a29c4b-3e89-776d-901f-c65e4ad90b0e/
 
 27. [SEED] pikabu.ru
-    ├── 01. [OK] https://pikabu.ru/community/molodye_biznesmeny
-    └── Ссылка: https://urlscan.io/result/01a296d4-6800-77fb-8e02-94ffaaac06d7/
-    ├── 02. [OK] https://pikabu.ru/story/otvet_na_post_mama_poprosila_menya_ne_rasskazyivat_mladshey_sestre_kakim_byilo_moe_detstv_14639879
-    └── Ссылка: https://urlscan.io/result/01a296d5-0d8e-70dd-9479-eeb6566e5cdc/
+    ├── 01. [OK] https://pikabu.ru/story/luchshiy_boevik_90kh_tretiy_otborochnyiy_krug_golosovaniya_14650448
+    └── Ссылка: https://urlscan.io/result/01a29c4b-3f97-71a9-ae3f-5881e5c7a892/
+    ├── 02. [OK] https://pikabu.ru/community/liga_znakomstv
+    └── Ссылка: https://urlscan.io/result/01a29c4a-4be9-748d-9972-6fefa47aaa4a/
 
 28. [SEED] pravo.ru
-    ├── 01. [OK] https://300.pravo.ru/heroes-300/267059/
-    └── Ссылка: https://urlscan.io/result/01a296d4-142f-75fd-86f9-6053efa1cdd0/
-    ├── 02. [OK] https://pravo.ru/company_news/267235/
-    └── Ссылка: https://urlscan.io/result/01a296d4-ba91-71d8-906f-99de1a6d3d54/
+    ├── 01. [OK] https://pravo.ru/story/266518/
+    └── Ссылка: https://urlscan.io/result/01a29c4a-ee9e-71e9-95eb-0f3c6a912780/
+    ├── 02. [OK] https://pravo.ru/news/267260/
+    └── Ссылка: https://urlscan.io/result/01a29c49-f530-70e7-b2a5-f155100cb4d6/
 
 29. [SEED] rambler.ru
-    ├── 01. [OK] https://news.rambler.ru/politics/57636651-zaharova-nazvala-chushyu-popytki-oprovergnut-razgovor-makrona-i-bernema/
-    └── Ссылка: https://urlscan.io/result/01a296d4-b84d-76d9-9a93-5c3cb26737d9/
-    ├── 02. [OK] https://news.rambler.ru/world/57637433-posol-kazahstana-rasskazal-ob-odnoy-initsiative-tokaeva-po-russkomu-yazyku/
-    └── Ссылка: https://urlscan.io/result/01a296d5-09c8-7029-98d3-872b3952c030/
+    ├── 01. [OK] https://finance.rambler.ru/karty-i-platezhi/57628495-skolko-nalichnyh-snyat-pered-novym-godom/
+    └── Ссылка: https://urlscan.io/result/01a29c49-f582-742d-ae18-1ff9b427bd65/
+    ├── 02. [OK] https://news.rambler.ru/world/57644007-uchenye-vyyavili-novuyu-ugrozu-zdorovyu-lyudey-v-zone-ukrainskogo-konflikta/
+    └── Ссылка: https://urlscan.io/result/01a29c4a-9db3-7565-a2c8-851629fc3d85/
 
 30. [SEED] rbc.ru
-    ├── 01. [OK] https://www.rbc.ru/base/05/06/2026/6a1457659a794781eba2a4ac
-    └── Ссылка: https://urlscan.io/result/01a296d5-60d9-7639-bee1-9fc3f8fa1d59/
-    ├── 02. [OK] https://www.rbc.ru/rec-technologies
-    └── Ссылка: https://urlscan.io/result/01a296d5-0dab-77bf-92e4-fc320d1c026b/
+    ├── 01. [OK] https://rbc.ru/rbcfreenews/6b2a08d18fe52d8837aa9425
+    └── Ссылка: https://urlscan.io/result/01a29c4a-e9c6-71ed-b5cf-fe652f1881c4/
+    ├── 02. [OK] https://www.rbc.ru/education/17/08/2026/6a7db3fb9a7947646b958eb6
+    └── Ссылка: https://urlscan.io/result/01a29c4a-ee9c-7476-a56f-98e79397a436/
 
 31. [SEED] retail.ru
-    ├── 01. [OK] https://retail.ru/rbc/pressreleases/novyy-podkhod-k-segmentatsii-pokupateley/
-    └── Ссылка: https://urlscan.io/result/01a296d4-14e4-73bb-b80e-7307d2baab4d/
-    ├── 02. [OK] https://retail.ru/rbc/pressreleases/gk-talina-nachala-prodazhi-produktsii-zhivisto-v-seti-perekrestok/
-    └── Ссылка: https://urlscan.io/result/01a296d4-6931-72fa-a290-8f9f299e75a4/
+    ├── 01. [OK] https://retail.ru/rbc/company/nhood_rossiya/
+    └── Ссылка: https://urlscan.io/result/01a29c4a-4868-73a1-a090-e2039b87c0f7/
+    ├── 02. [OK] https://retail.ru/news/blagoustroystvo-stanovitsya-instrumentom-privlecheniya-trafika-v-tts-21-dekabrya-2026-285878/
+    └── Ссылка: https://urlscan.io/result/01a29c4a-ecbf-7372-84cc-cb1a307a24b4/
 
 32. [SEED] ria.ru
-    ├── 01. [OK] https://ria.ru/20261220/degtyarev--2139848350.html
-    └── Ссылка: https://urlscan.io/result/01a296d4-1379-7614-b629-5902978a3398/
-    ├── 02. [OK] https://ria.ru/20261221/sanktsii-2139935100.html
-    └── Ссылка: https://urlscan.io/result/01a296d4-bcf2-70f3-8bec-ac76d1e748be/
+    ├── 01. [OK] https://ria.ru/20261222/baza-2140238207.html
+    └── Ссылка: https://urlscan.io/result/01a29c49-f625-73ec-a98e-a49ca07cbb70/
+    ├── 02. [OK] https://ria.ru/posobiya-i-lgoty/semejnaya-ipoteka/
+    └── Ссылка: https://urlscan.io/result/01a29c4b-3a63-735c-81ba-fa4e6d6767d1/
 
 33. [SEED] rosbalt.ru
-    ├── 01. [OK] https://www.rosbalt.ru/news/2026-12-21/stali-izvestny-podrobnosti-sostoyaniya-zdorovya-eks-prezidenta-armenii-kocharyana-5763530
-    └── Ссылка: https://urlscan.io/result/01a296d5-0d77-716c-8112-5af2ca99fcb9/
-    ├── 02. [OK] https://www.rosbalt.ru/news/2026-12-20/prazdnik-s-vygodoy-na-chem-peterburzhtsy-mogut-zarabotat-pered-novym-godom-5761396
-    └── Ссылка: https://urlscan.io/result/01a296d5-12de-71cb-b229-283fdb5caa71/
+    ├── 01. [OK] https://www.rosbalt.ru/news/2026-12-22/bpla-atakovali-most-v-genicheske-na-arabatskuyu-strelku-5764594
+    └── Ссылка: https://urlscan.io/result/01a29c4a-4c3c-7789-973e-4fb88a85534b/
+    ├── 02. [OK] https://www.rosbalt.ru/news/2026-12-22/v-pattaye-sudyat-ubiyts-brata-i-sestry-nazimovyh-iz-rossii-5764582
+    └── Ссылка: https://urlscan.io/result/01a29c4b-3c2e-74d1-b961-2b630180bc49/
 
 34. [SEED] rozetked.me
-    ├── 01. [OK] https://rozetked.me/user/9
-    └── Ссылка: https://urlscan.io/result/01a296d5-0f77-75af-8497-a497fb7520f5/
-    ├── 02. [OK] https://rozetked.me/reviews/49959-obzor-iqoo-16-moschnyy-universal-na-vse-den-gi
-    └── Ссылка: https://urlscan.io/result/01a296d4-1369-7199-babe-ff6c4672f484/
+    ├── 01. [OK] https://rozetked.me/posts/50143
+    └── Ссылка: https://urlscan.io/result/01a29c4b-39a8-77ef-815c-e6c02082accc/
+    ├── 02. [OK] https://rozetked.me/posts/50181-apple-vypustila-ios-27-3-1
+    └── Ссылка: https://urlscan.io/result/01a29c49-f632-7773-88e1-b19cdfbe04ff/
 
 35. [SEED] smi2.ru
-    ├── 01. [OK] https://smi2.ru/publisher/3148
-    └── Ссылка: https://urlscan.io/result/01a296d5-5f5a-723f-ba44-ce60c6fc8f4b/
-    ├── 02. [OK] https://smi2.ru/article/193961719/full
-    └── Ссылка: https://urlscan.io/result/01a296d5-5f41-71fa-b8a2-9b82785bcf01/
+    ├── 01. [OK] https://smi2.ru/article/194072163/full
+    └── Ссылка: https://urlscan.io/result/01a29c4a-9b9b-7459-963c-d128f00c725d/
+    ├── 02. [OK] https://smi2.ru/article/194245589/full
+    └── Ссылка: https://urlscan.io/result/01a29c4a-4658-766a-a985-f2a81770f9b9/
 
 36. [SEED] sports.ru
-    ├── 01. [OK] https://sports.ru/hockey/tournament/iihf-world-cup/
-    └── Ссылка: https://urlscan.io/result/01a296d4-15b1-74db-9bde-7df8064ef42c/
-    ├── 02. [OK] https://sports.ru/basketball/club/oklahoma-city-thunder/
-    └── Ссылка: https://urlscan.io/result/01a296d4-15b1-74db-9bde-8006d4630a75/
+    ├── 01. [OK] https://sports.ru/fantasy/basketball/tournament/492.html
+    └── Ссылка: https://urlscan.io/result/01a29c4a-98cc-715d-bfa6-9d79126b64db/
+    ├── 02. [OK] https://sports.ru/football/tournament/fnl-2-division-b/
+    └── Ссылка: https://urlscan.io/result/01a29c4a-eedf-7714-a927-51296b36cf53/
 
 37. [SEED] t-j.ru
-    ├── 01. [OK] https://t-j.ru/samolet-fails-again/
-    └── Ссылка: https://urlscan.io/result/01a296d4-1379-7614-b629-543e3c69b25d/
-    ├── 02. [OK] https://t-j.ru/podruga-babuli/
-    └── Ссылка: https://urlscan.io/result/01a296d4-16f6-7323-92f6-006b5e934df8/
+    ├── 01. [OK] https://t-j.ru/short/winter-train-tours/
+    └── Ссылка: https://urlscan.io/result/01a29c49-f62c-737b-a50a-21816146cdf0/
+    ├── 02. [OK] https://t-j.ru/mafia-movies/
+    └── Ссылка: https://urlscan.io/result/01a29c4a-97bb-7492-8a94-8ceea04fa15e/
 
 38. [SEED] techradar.com
-    ├── 01. [OK] https://www.techradar.com/cameras/drones/best-drone
-    └── Ссылка: https://urlscan.io/result/01a296d4-1787-73de-94b4-b34538c54332/
-    ├── 02. [OK] https://www.techradar.com/author/mark-wilson
-    └── Ссылка: https://urlscan.io/result/01a296d4-b899-742b-98c2-52d30deefddf/
+    ├── 01. [OK] https://www.techradar.com/ai-platforms-assistants/meta-muse-video-2-goes-viral-with-clips-that-are-indistinguishable-from-reality-including-one-that-simulates-8-human-micro-expressions
+    └── Ссылка: https://urlscan.io/result/01a29c49-f634-71df-b313-2490348083e3/
+    ├── 02. [OK] https://www.techradar.com/home/small-appliances/air-quality
+    └── Ссылка: https://urlscan.io/result/01a29c4b-3dff-778c-bf6a-4e29051fd14c/
 
 39. [SEED] tourdom.ru
-    ├── 01. [OK] https://tourdom.ru/topic/noviy-god-2027/
-    └── Ссылка: https://urlscan.io/result/01a296d4-14da-7704-80d9-97bf5d97e02a/
-    ├── 02. [OK] https://tourdom.ru/news/snezhnye-gory-novyy-snoupark-i-kanikuly-vsey-semey-roza-hutor-otkryl-katanie.html
-    └── Ссылка: https://urlscan.io/result/01a296d5-12f0-721d-9cde-0d314c779741/
+    ├── 01. [OK] https://tourdom.ru/news/novyy-god-na-maldivah-ne-prazdnik-a-sostoyanie.html
+    └── Ссылка: https://urlscan.io/result/01a29c49-f528-7453-9c33-1664fd94946c/
+    ├── 02. [OK] https://tourdom.ru/news/passazhirov-poezdov-v-krym-perezhivayut-na-katera.html
+    └── Ссылка: https://urlscan.io/result/01a29c49-f6da-76d9-bf1c-06e7476ac20a/
 
 40. [SEED] tourprom.ru
-    ├── 01. [OK] https://tourprom.ru/news/news-russia/news-moscow/
-    └── Ссылка: https://urlscan.io/result/01a296d4-18ed-7188-93ad-9768f2e7bcf1/
-    ├── 02. [OK] https://tourprom.ru/news/87230/
-    └── Ссылка: https://urlscan.io/result/01a296d5-0f05-7171-92d4-054da16ab88a/
+    ├── 01. [OK] https://tourprom.ru/news/news-thailand/news-pattaya/
+    └── Ссылка: https://urlscan.io/result/01a29c4a-48ff-714a-8570-8b28ed9dabde/
+    ├── 02. [OK] https://tourprom.ru/news/news-russia/
+    └── Ссылка: https://urlscan.io/result/01a29c4b-40a8-776e-88c4-ced44a286a6f/
 
 41. [SEED] vedomosti.ru
-    ├── 01. [OK] https://vedomosti.ru/health/story/personal_resource
-    └── Ссылка: https://urlscan.io/result/01a296d4-153b-7765-b794-b4d92eb839ed/
-    ├── 02. [OK] https://vedomosti.ru/economics/articles/2026/12/21/1422431-tsenovoe-preimuschestvo-kitaiskih-tovarov
-    └── Ссылка: https://urlscan.io/result/01a296d4-6690-7026-b63f-8f5079547225/
+    ├── 01. [OK] https://vedomosti.ru/global-ideas/columns/2026/10/13/1236479-tsena-bespereboinosti
+    └── Ссылка: https://urlscan.io/result/01a29c4b-3ab1-73e9-89a0-744c3352d4b4/
+    ├── 02. [OK] https://vedomosti.ru/kp/life/article/2026/11/20/1413834-kak-sostoyatelnomu-cheloveku-delegirovat-povsednevnie-zadachi
+    └── Ссылка: https://urlscan.io/result/01a29c49-f654-727e-89c9-bd05ccd9e1d5/
 
 42. [SEED] yahoo.com
-    ├── 01. [OK] https://yahoo.com/news/politics/articles/trump-celebrates-political-defeats-gop-231331791.html
-    └── Ссылка: https://urlscan.io/result/01a296d4-ba82-73ae-8403-ec9019a44c1f/
-    ├── 02. [OK] https://yahoo.com/news/us/articles/georgia-woman-gave-20-elderly-230000776.html
-    └── Ссылка: https://urlscan.io/result/01a296d4-1369-7199-babf-03662956d598/
+    ├── 01. [OK] https://yahoo.com/news/politics/articles/red-cross-surprised-trump-administration-011132765.html
+    └── Ссылка: https://urlscan.io/result/01a29c4b-3deb-746d-a057-b076120cc2d0/
+    ├── 02. [OK] https://yahoo.com/news/politics/articles/b-21-raider-medium-range-181501082.html
+    └── Ссылка: https://urlscan.io/result/01a29c4b-4033-7278-b94e-fc586705d835/
 
 43. [SEED] yaplakal.com
-    ├── 01. [OK] https://www.yaplakal.com/forum3/topic3154647.html
-    └── Ссылка: https://urlscan.io/result/01a296d4-685f-715e-a7a1-68a5335bded5/
-    ├── 02. [OK] https://www.yaplakal.com/forum2/
-    └── Ссылка: https://urlscan.io/result/01a296d4-c0ad-777f-8b0a-fd2011c28420/
+    ├── 01. [OK] https://www.yaplakal.com/forum28/topic3154677.html
+    └── Ссылка: https://urlscan.io/result/01a29c4a-4adc-7738-a404-3996648bbf69/
+    ├── 02. [OK] https://www.yaplakal.com/members/member883404.html
+    └── Ссылка: https://urlscan.io/result/01a29c4a-9b52-722a-a393-11e70d5e6799/
 
 44. [SEED] yuga.ru
-    ├── 01. [OK] https://www.yuga.ru/articles/society/10609.html
-    └── Ссылка: https://urlscan.io/result/01a296d4-14da-7704-80d9-93201fc6b756/
-    ├── 02. [OK] https://www.yuga.ru/articles/society/10624.html
-    └── Ссылка: https://urlscan.io/result/01a296d5-6011-742f-8453-34174643720b/
+    ├── 01. [OK] https://www.yuga.ru/tags/3099.html
+    └── Ссылка: https://urlscan.io/result/01a29c4a-9df9-755a-bd8c-02a40830349a/
+    ├── 02. [OK] https://www.yuga.ru/news/485208-lyubov-odinochestvo-i-chelovecheskie-slabosti-v-krasnodare-sostoitsya-premera-spektaklya-ekaterina-ivanovna/
+    └── Ссылка: https://urlscan.io/result/01a29c4b-3b1a-74b5-9f38-606e5886d971/
 
 ============================================================
 --- ЗАБЛОКИРОВАНО В ЭТОМ ЗАПУСКЕ (hosts.txt / adblock.txt) ---
-01. [AD] 1070--82868cc8-1da8-4740-a9c9-91a9443ca5b1.stbid.ru (clean: 0, ad: 12, pages: 1)
-02. [AD] 2002--slt.stbid.ru                       (clean: 5, ad: 6, pages: 1)
-03. [AD] 2ac60e84a81bdc85af3aec39589463bc.safeframe.googlesyndication.com (clean: 0, ad: 12, pages: 1)
-04. [AD] 2d3313d209460194c61c0cf0275d84a5.safeframe.googlesyndication.com (clean: 0, ad: 60, pages: 1)
-05. [AD] 4--0000002a6b28a93a73bf911c00042401--r.stableid.online (clean: 5, ad: 6, pages: 1)
-06. [AD] 4--000022d46b28a91333340001eb37a703--r.stableid.online (clean: 5, ad: 6, pages: 1)
-07. [AD] 4--000022d46b28a928f94f00013be3a003--r.stableid.online (clean: 0, ad: 6, pages: 1)
-08. [AD] 4--000022d46b28a92adf2800011fb7c003--r.stableid.online (clean: 0, ad: 6, pages: 1)
-09. [AD] 4--000022d46b28a92adf2800011fb7c003--r.stbid.ru (clean: 0, ad: 6, pages: 1)
-10. [AD] 4--000022d46b28a93ddf7b0001539f8803--r.stableid.online (clean: 5, ad: 6, pages: 1)
-11. [AD] 4--3fb78111-6c38-424a-b5a1-5f688b36523a--a.stableid.online (clean: 5, ad: 6, pages: 1)
-12. [AD] 4--3ff8c0fd-719b-48ad-8323-00ede827e22a--a.stableid.online (clean: 5, ad: 6, pages: 1)
-13. [AD] 4--ad3cb2f0-3f95-4212-b0c2-34d46ec088a4--a.stableid.online (clean: 5, ad: 6, pages: 1)
-14. [AD] 4--afcd069d-a2bf-4217-aee3-fe87db52a717--a.stableid.online (clean: 0, ad: 6, pages: 1)
-15. [AD] 4--e67b9e1c-873e-4ade-99ac-31bb7d9d4107--a.stableid.online (clean: 5, ad: 6, pages: 1)
-16. [AD] 5106811071797826814276.cm.a.mts.ru       (clean: 5, ad: 36, pages: 1, name-hint)
-17. [AD] 77cf560af558573b421239a3eb01dc30.safeframe.googlesyndication.com (clean: 0, ad: 12, pages: 1)
-18. [AD] 932211.log.rutube.ru                     (clean: 5, ad: 24, pages: 2, группа x2)
-19. [AD] 942211.log.rutube.ru                     (clean: 5, ad: 24, pages: 2, группа x2)
-20. [AD] a.adiam.tech                             (clean: 10, ad: 24, pages: 2)
-21. [AD] a.adspector.io                           (clean: 15, ad: 18, pages: 2)
-22. [AD] a.amxrtb.com                             (clean: 0, ad: 51, pages: 1, name-hint)
-23. [AD] a.giraff.io                              (clean: 5, ad: 46, pages: 1, strong: 1)
-24. [AD] a.lotus-dsp.ru                           (clean: 20, ad: 54, pages: 2, name-hint)
-25. [AD] a.ussp.io                                (clean: 25, ad: 60, pages: 9)
-26. [AD] a.utraff.com                             (clean: 10, ad: 12, pages: 2)
-27. [AD] a.videohead.tech                         (clean: 10, ad: 12, pages: 2)
-28. [AD] aax-eu.amazon-adsystem.com               (clean: 10, ad: 12, pages: 2)
-29. [AD] aax.amazon-adsystem.com                  (clean: 0, ad: 67, pages: 1, strong: 1)
-30. [AD] acint.net                                (clean: 60, ad: 99, pages: 6)
-31. [AD] ad-delivery.net                          (clean: 0, ad: 54, pages: 2, name-hint)
-32. [AD] ad.adriver.ru                            (clean: 55, ad: 1506, pages: 9, name-hint)
-33. [AD] ad.doubleclick.net                       (clean: 0, ad: 135, pages: 3, name-hint)
-34. [AD] ad.mail.ru                               (clean: 336, ad: 8261, pages: 32, strong: 77, name-hint)
-35. [AD] ad.yieldlab.net                          (clean: 5, ad: 76, pages: 1, strong: 1, name-hint)
-36. [AD] ade.googlesyndication.com                (clean: 0, ad: 6, pages: 1)
-37. [AD] adfox-hb-bidder.rutarget.ru              (clean: 0, ad: 156, pages: 1, name-hint)
-38. [AD] adobe.adhaven.com                        (clean: 5, ad: 12, pages: 2)
-39. [AD] ads-media.wildberries.ru                 (clean: 45, ad: 42, pages: 2, name-hint)
-40. [AD] ads.betweendigital.com                   (clean: 50, ad: 1904, pages: 17, strong: 2, name-hint)
-41. [AD] ads.eu.criteo.com                        (clean: 5, ad: 60, pages: 2, name-hint)
-42. [AD] ads.pubmatic.com                         (clean: 5, ad: 180, pages: 2, strong: 3, name-hint)
-43. [AD] ads.servebom.com                         (clean: 0, ad: 42, pages: 1, name-hint)
-44. [AD] ads.tds.bid                              (clean: 5, ad: 36, pages: 1, name-hint)
-45. [AD] adserver.gear-hub.ru                     (clean: 5, ad: 76, pages: 1, strong: 1, name-hint)
-46. [AD] adx.bid                                  (clean: 5, ad: 36, pages: 1, name-hint)
-47. [AD] adx.com.ru                               (clean: 25, ad: 36, pages: 1, name-hint)
-48. [AD] adx.videonow.ru                          (clean: 0, ad: 66, pages: 2, name-hint)
-49. [AD] an.yandex.ru                             (clean: 2015, ad: 1178, pages: 19)
-50. [AD] analytics-455007615.collector.yahoo.net  (clean: 0, ad: 198, pages: 2, name-hint)
-51. [AD] analytics-ipv6.tiktokw.us                (clean: 0, ad: 114, pages: 2, name-hint)
-52. [AD] analytics.mediadash.ru                   (clean: 0, ad: 498, pages: 2, name-hint)
-53. [AD] analytics.tiktok.com                     (clean: 0, ad: 642, pages: 2, strong: 6, name-hint)
-54. [AD] api.a.mts.ru                             (clean: 0, ad: 18, pages: 1)
-55. [AD] api.rlcdn.com                            (clean: 0, ad: 12, pages: 1)
-56. [AD] api.vigo.tech                            (clean: 0, ad: 234, pages: 2)
-57. [AD] api.vp.rambler.ru                        (clean: 0, ad: 336, pages: 4)
-58. [AD] asr.openssp.ru                           (clean: 0, ad: 198, pages: 2, name-hint)
-59. [AD] b.trueanthem.com                         (clean: 0, ad: 104, pages: 2, strong: 2)
-60. [AD] b2b7e7667079b32fa704ee1dbc8f2bd5.safeframe.googlesyndication.com (clean: 0, ad: 48, pages: 1)
-61. [AD] banners.adfox.ru                         (clean: 15, ad: 906, pages: 7)
-62. [AD] bats.video.yahoo.com                     (clean: 1280, ad: 240, pages: 1)
-63. [AD] bcp.crwdcntrl.net                        (clean: 0, ad: 12, pages: 1)
-64. [AD] beacon.tru.am                            (clean: 0, ad: 82, pages: 1, strong: 1, name-hint)
-65. [AD] beacon.viafoura.io                       (clean: 0, ad: 134, pages: 2, strong: 2, name-hint)
-66. [AD] bh.contextweb.com                        (clean: 5, ad: 46, pages: 1, strong: 1)
-67. [AD] bid.adx.com.ru                           (clean: 220, ad: 162, pages: 1, name-hint)
-68. [AD] bid.sspnet.tech                          (clean: 15, ad: 60, pages: 2, name-hint)
-69. [AD] bs.serving-sys.ru                        (clean: 15, ad: 290, pages: 6, strong: 6)
-70. [AD] c.amazon-adsystem.com                    (clean: 0, ad: 66, pages: 2)
-71. [AD] c.aps.amazon-adsystem.com                (clean: 0, ad: 45, pages: 1)
-72. [AD] cache.betweendigital.com                 (clean: 0, ad: 81, pages: 1)
-73. [AD] cache.pythia.futureplc.com               (clean: 0, ad: 36, pages: 2)
-74. [AD] capi.connatix.com                        (clean: 5, ad: 46, pages: 1, strong: 1)
-75. [AD] cat.nl3.eu.criteo.com                    (clean: 15, ad: 18, pages: 2)
-76. [AD] cdn-c.skcrtxr.com                        (clean: 0, ad: 896, pages: 4, strong: 11)
-77. [AD] cdn-ima.33across.com                     (clean: 0, ad: 27, pages: 1)
-78. [AD] cdn-rtb.sape.ru                          (clean: 10, ad: 105, pages: 5, name-hint)
-79. [AD] cdn-v.skcrtxr.com                        (clean: 0, ad: 572, pages: 1, strong: 11)
-80. [AD] cdn.advideo.ru                           (clean: 0, ad: 48, pages: 1)
-81. [AD] cdn.al-adtech.com                        (clean: 20, ad: 75, pages: 5, name-hint)
-82. [AD] cdn.confiant-integrations.net            (clean: 0, ad: 376, pages: 2, strong: 4)
-83. [AD] cdn.cxense.com                           (clean: 0, ad: 108, pages: 2)
-84. [AD] cdn.dsp-rambler.ru                       (clean: 5, ad: 103, pages: 1, strong: 1, name-hint)
-85. [AD] cdn.id5-sync.com                         (clean: 0, ad: 109, pages: 2, strong: 1, name-hint)
-86. [AD] cdn.p-n.io                               (clean: 0, ad: 54, pages: 2)
-87. [AD] cdn.pbxai.com                            (clean: 0, ad: 12, pages: 1)
-88. [AD] cdn.prod.euid.eu                         (clean: 0, ad: 27, pages: 1)
-89. [AD] cdn.skcrtxr.com                          (clean: 55, ad: 713, pages: 7, strong: 11)
-90. [AD] cdn.static.zdbb.net                      (clean: 10, ad: 12, pages: 2)
-91. [AD] cdn.trust-id.ru                          (clean: 10, ad: 75, pages: 5)
-92. [AD] cdn.vigo.tech                            (clean: 0, ad: 24, pages: 2)
-93. [AD] cdn1.moe.video                           (clean: 220, ad: 918, pages: 1)
-94. [AD] cdnjs.smi2.ru                            (clean: 12, ad: 126, pages: 5)
-95. [AD] cdnn21.imgria.ru                         (clean: 440, ad: 3313, pages: 2, strong: 4)
-96. [AD] ce.lijit.com                             (clean: 5, ad: 6, pages: 1)
-97. [AD] census-web.scorecardresearch.com         (clean: 140, ad: 42, pages: 1)
-98. [AD] cfa77d9d33ca648b790083afc4ee955b.safeframe.googlesyndication.com (clean: 0, ad: 12, pages: 1)
-99. [AD] ck.silvermob.com                         (clean: 75, ad: 24, pages: 4)
-100. [AD] client-side-metrics.nl3.eu.criteo.net    (clean: 0, ad: 102, pages: 2, name-hint)
-101. [AD] client.aps.amazon-adsystem.com           (clean: 0, ad: 66, pages: 3)
-102. [AD] cm-ssp.voxexchange.io                    (clean: 5, ad: 36, pages: 1, name-hint)
-103. [AD] cm.a.mts.ru                              (clean: 15, ad: 288, pages: 6, name-hint)
-104. [AD] cm.adform.net                            (clean: 5, ad: 66, pages: 1, name-hint)
-105. [AD] cm.g.doubleclick.net                     (clean: 150, ad: 2052, pages: 5, strong: 39, name-hint)
-106. [AD] cm.imgria.ru                             (clean: 0, ad: 114, pages: 2, name-hint)
-107. [AD] cm.pxltag.com                            (clean: 10, ad: 102, pages: 1, name-hint)
-108. [AD] cm.tns-counter.ru                        (clean: 0, ad: 66, pages: 1, name-hint)
-109. [AD] cmr.bidderstack.com                      (clean: 60, ad: 240, pages: 12)
-110. [AD] cnb.cnews.ru                             (clean: 631, ad: 18, pages: 2)
-111. [AD] collector.brandmetrics.com               (clean: 0, ad: 24, pages: 2)
-112. [AD] comcluster.cxense.com                    (clean: 5, ad: 12, pages: 2)
-113. [AD] config.aps.amazon-adsystem.com           (clean: 0, ad: 108, pages: 4)
-114. [AD] content.adriver.ru                       (clean: 15, ad: 366, pages: 5)
-115. [AD] cpm.chocolateplatform.com                (clean: 5, ad: 46, pages: 1, strong: 1)
-116. [AD] cr-frontend.weborama-tech.ru             (clean: 15, ad: 18, pages: 2)
-117. [AD] creativecdn.com                          (clean: 10, ad: 52, pages: 1, strong: 1)
-118. [AD] cs-server-s2s.yellowblue.io              (clean: 0, ad: 281, pages: 1, strong: 2)
-119. [AD] cs.admanmedia.com                        (clean: 5, ad: 46, pages: 1, strong: 1)
-120. [AD] cs.agency2.ru                            (clean: 5, ad: 6, pages: 1)
-121. [AD] cs.alfasense.com                         (clean: 15, ad: 58, pages: 2, strong: 1)
-122. [AD] cs.rambler.ru                            (clean: 576, ad: 3536, pages: 5)
-123. [AD] cs.seedtag.com                           (clean: 5, ad: 46, pages: 1, strong: 1)
-124. [AD] cstatic-ru-cv.weborama-tech.ru           (clean: 0, ad: 162, pages: 2)
-125. [AD] csync.copper6.com                        (clean: 5, ad: 46, pages: 1, strong: 1)
-126. [AD] csync.loopme.me                          (clean: 5, ad: 46, pages: 1, strong: 1)
-127. [AD] csync.skcrtxr.com                        (clean: 10, ad: 346, pages: 3, strong: 7)
-128. [AD] ctx.weborama-tech.ru                     (clean: 0, ad: 12, pages: 1)
-129. [AD] data.24smi.net                           (clean: 10, ad: 435, pages: 7)
-130. [AD] data.mediaintelligence.de                (clean: 25, ad: 51, pages: 2)
-131. [AD] dc.xoalt.com                             (clean: 20, ad: 24, pages: 4)
-132. [AD] dclk-match.dotomi.com                    (clean: 5, ad: 36, pages: 1, name-hint)
-133. [AD] dm-eu.hybrid.ai                          (clean: 10, ad: 12, pages: 1)
-134. [AD] dm.hybrid.ai                             (clean: 45, ad: 142, pages: 5, strong: 1)
-135. [AD] dmg.digitaltarget.ru                     (clean: 30, ad: 154, pages: 8)
-136. [AD] dmp.sbermarketing.ru                     (clean: 0, ad: 50, pages: 1, name-hint)
-137. [AD] dpm.demdex.net                           (clean: 90, ad: 328, pages: 7, strong: 4)
-138. [AD] ds-frontend.weborama-tech.ru             (clean: 0, ad: 42, pages: 2)
-139. [AD] dsp.mpartner.digital                     (clean: 15, ad: 60, pages: 5, name-hint)
-140. [AD] dsp.yadro.network                        (clean: 5, ad: 36, pages: 1, name-hint)
-141. [AD] dsum-sec.casalemedia.com                 (clean: 150, ad: 820, pages: 6, strong: 16)
-142. [AD] dt.adsafeprotected.com                   (clean: 95, ad: 138, pages: 1)
-143. [AD] dx-frontend.weborama-tech.ru             (clean: 0, ad: 72, pages: 2)
-144. [AD] e34261f0bc5dd80815e3d4951374596f.safeframe.googlesyndication.com (clean: 0, ad: 36, pages: 1)
-145. [AD] e3630a5a-fcf5-11f1-8eba-002590c82436.n3.sync.bumlam.com (clean: 5, ad: 36, pages: 1, name-hint)
-146. [AD] eb2.3lift.com                            (clean: 10, ad: 92, pages: 1, strong: 2)
-147. [AD] ef833949-ee8c-4dbc-8f5d-82b8a06b9247.dsp.mts.ru (clean: 5, ad: 36, pages: 1, name-hint)
-148. [AD] engage.vanilla.tools                     (clean: 0, ad: 39, pages: 1)
-149. [AD] ep1.adtrafficquality.google              (clean: 30, ad: 1378, pages: 7, strong: 10, группа x2)
-150. [AD] ep2.adtrafficquality.google              (clean: 30, ad: 1378, pages: 7, strong: 10, группа x2)
-151. [AD] euronewsfr.api.useinsider.com            (clean: 0, ad: 108, pages: 2)
-152. [AD] euronewsgroup.demdex.net                 (clean: 0, ad: 24, pages: 2)
-153. [AD] eus.rubiconproject.com                   (clean: 25, ad: 82, pages: 2, strong: 1)
-154. [AD] euw-ice.360yield.com                     (clean: 90, ad: 24, pages: 4)
-155. [AD] ev.adriver.ru                            (clean: 10, ad: 72, pages: 1)
-156. [AD] events.myweb3id.io                       (clean: 15, ad: 230, pages: 5, strong: 5)
-157. [AD] events.newsroom.bi                       (clean: 0, ad: 240, pages: 2)
-158. [AD] exad.smi2.ru                             (clean: 24, ad: 294, pages: 7)
+01. [AD] 0.tomb.rabbitplant.com                   (clean: 0, ad: 108, pages: 2)
+02. [AD] 1070--bf944de0-0153-4860-9195-cb81fc1514e9.stbid.ru (clean: 0, ad: 12, pages: 1)
+03. [AD] 1070--ff92a6f2-86c4-4f70-ac80-58ed0eae18aa.stbid.ru (clean: 0, ad: 12, pages: 1)
+04. [AD] 2653296921797918424693.cm.a.mts.ru       (clean: 20, ad: 54, pages: 1, группа x4, name-hint)
+05. [AD] 27d7e125b20ace7ef61b103b6eb1d0aa.safeframe.googlesyndication.com (clean: 0, ad: 12, pages: 1)
+06. [AD] 4--000000006b2a0eeea90c0596114ffa01--r.stableid.online (clean: 0, ad: 6, pages: 1)
+07. [AD] 4--0000002a6b2a0f019c6fe17600016201--r.stableid.online (clean: 5, ad: 6, pages: 1)
+08. [AD] 4--000022d46b2a0f1996b200013f4bcf03--r.stableid.online (clean: 0, ad: 6, pages: 1)
+09. [AD] 4--2fe6c426-97e5-42dc-be8d-c45e41089ec1--a.stableid.online (clean: 5, ad: 6, pages: 1)
+10. [AD] 4--392f3eef-8f81-43e4-b65b-a9ba7a78b772--a.stableid.online (clean: 0, ad: 6, pages: 1)
+11. [AD] 4--a7c448ad-725b-4592-ac70-9051cc1d974a--a.stableid.online (clean: 0, ad: 6, pages: 1)
+12. [AD] 4216936621797918489319.cm.a.mts.ru       (clean: 20, ad: 54, pages: 1, группа x4, name-hint)
+13. [AD] 738fd0399cae210174235dd39b2a5397.safeframe.googlesyndication.com (clean: 0, ad: 24, pages: 1)
+14. [AD] 7646947591797918424811.cm.a.mts.ru       (clean: 20, ad: 54, pages: 1, группа x4, name-hint)
+15. [AD] 932212.log.rutube.ru                     (clean: 10, ad: 12, pages: 1, группа x2)
+16. [AD] 952211.log.rutube.ru                     (clean: 10, ad: 12, pages: 1, группа x2)
+17. [AD] 9544501981797918446819.cm.a.mts.ru       (clean: 20, ad: 54, pages: 1, группа x4, name-hint)
+18. [AD] 9fea265ae0bbe7e430f905b42e41d1ae.safeframe.googlesyndication.com (clean: 0, ad: 36, pages: 1)
+19. [AD] a.adiam.tech                             (clean: 30, ad: 60, pages: 4)
+20. [AD] a.adspector.io                           (clean: 40, ad: 48, pages: 4)
+21. [AD] a.giraff.io                              (clean: 15, ad: 138, pages: 3, strong: 3)
+22. [AD] a.lotus-dsp.ru                           (clean: 30, ad: 66, pages: 3, name-hint)
+23. [AD] a.rutube.ru                              (clean: 0, ad: 12, pages: 1)
+24. [AD] a.ussp.io                                (clean: 60, ad: 96, pages: 7)
+25. [AD] a.utraff.com                             (clean: 15, ad: 18, pages: 3)
+26. [AD] a.utraff.info                            (clean: 5, ad: 6, pages: 1)
+27. [AD] a.videohead.tech                         (clean: 15, ad: 18, pages: 3)
+28. [AD] a6844788f5b1871f668d2f83f44c7c89.safeframe.googlesyndication.com (clean: 0, ad: 48, pages: 1)
+29. [AD] aa.agkn.com                              (clean: 5, ad: 6, pages: 1)
+30. [AD] aax-eu.amazon-adsystem.com               (clean: 10, ad: 92, pages: 1, strong: 2)
+31. [AD] aax.amazon-adsystem.com                  (clean: 0, ad: 67, pages: 1, strong: 1)
+32. [AD] acint.net                                (clean: 35, ad: 158, pages: 7)
+33. [AD] ad-delivery.net                          (clean: 0, ad: 54, pages: 2, name-hint)
+34. [AD] ad.360yield.com                          (clean: 0, ad: 82, pages: 1, strong: 1, name-hint)
+35. [AD] ad.adriver.ru                            (clean: 65, ad: 3384, pages: 12, name-hint)
+36. [AD] ad.doubleclick.net                       (clean: 15, ad: 90, pages: 1, name-hint)
+37. [AD] ad.mail.ru                               (clean: 452, ad: 18855, pages: 26, strong: 189, name-hint)
+38. [AD] ad2.mpsuadv.ru                           (clean: 0, ad: 126, pages: 1, name-hint)
+39. [AD] ade.googlesyndication.com                (clean: 0, ad: 6, pages: 1)
+40. [AD] adfox-hb-bidder.rutarget.ru              (clean: 0, ad: 156, pages: 1, name-hint)
+41. [AD] adobe.adhaven.com                        (clean: 5, ad: 6, pages: 1)
+42. [AD] ads.adtec.ru                             (clean: 10, ad: 42, pages: 2, name-hint)
+43. [AD] ads.betweendigital.com                   (clean: 10, ad: 2348, pages: 13, strong: 8, name-hint)
+44. [AD] ads.eu.criteo.com                        (clean: 0, ad: 42, pages: 1, name-hint)
+45. [AD] ads.gpm-ssp.ru                           (clean: 0, ad: 156, pages: 1, name-hint)
+46. [AD] ads.pubmatic.com                         (clean: 15, ad: 272, pages: 1, strong: 5, name-hint)
+47. [AD] ads.servebom.com                         (clean: 0, ad: 54, pages: 2, name-hint)
+48. [AD] ads.tds.bid                              (clean: 15, ad: 48, pages: 3, name-hint)
+49. [AD] ads.undertone.com                        (clean: 0, ad: 42, pages: 1, name-hint)
+50. [AD] ads.yieldmo.com                          (clean: 15, ad: 88, pages: 2, strong: 1, name-hint)
+51. [AD] adserver.gear-hub.ru                     (clean: 15, ad: 168, pages: 3, strong: 3, name-hint)
+52. [AD] adx.bid                                  (clean: 15, ad: 48, pages: 3, name-hint)
+53. [AD] adx.com.ru                               (clean: 95, ad: 60, pages: 3, name-hint)
+54. [AD] adx.videonow.ru                          (clean: 0, ad: 66, pages: 2, name-hint)
+55. [AD] an.yandex.ru                             (clean: 1635, ad: 1078, pages: 18)
+56. [AD] analytics-455007615.collector.yahoo.net  (clean: 0, ad: 198, pages: 2, name-hint)
+57. [AD] analytics.id5-tech.io                    (clean: 0, ad: 72, pages: 1, name-hint)
+58. [AD] analytics.mediadash.ru                   (clean: 0, ad: 498, pages: 3, name-hint)
+59. [AD] api.a.mts.ru                             (clean: 0, ad: 36, pages: 2)
+60. [AD] api.permutive.app                        (clean: 0, ad: 54, pages: 1)
+61. [AD] api.vigo.tech                            (clean: 0, ad: 159, pages: 1)
+62. [AD] asr.openssp.ru                           (clean: 0, ad: 318, pages: 4, name-hint)
+63. [AD] b.trueanthem.com                         (clean: 0, ad: 104, pages: 2, strong: 2)
+64. [AD] banners.adfox.ru                         (clean: 35, ad: 1170, pages: 8)
+65. [AD] be472fb3c169e483ea9cde2a1f1f5c3f.safeframe.googlesyndication.com (clean: 0, ad: 12, pages: 1)
+66. [AD] beacon.lynx.cognitivlabs.com             (clean: 0, ad: 90, pages: 1, strong: 1, name-hint)
+67. [AD] beacon.tru.am                            (clean: 0, ad: 134, pages: 2, strong: 2, name-hint)
+68. [AD] beacon.viafoura.io                       (clean: 0, ad: 134, pages: 2, strong: 2, name-hint)
+69. [AD] bid.adx.com.ru                           (clean: 560, ad: 366, pages: 3, name-hint)
+70. [AD] bid.sspnet.tech                          (clean: 20, ad: 114, pages: 5, name-hint)
+71. [AD] bobid-ip.hybrid.ai                       (clean: 0, ad: 12, pages: 1)
+72. [AD] bs.serving-sys.ru                        (clean: 0, ad: 187, pages: 3, strong: 3)
+73. [AD] c.amazon-adsystem.com                    (clean: 0, ad: 108, pages: 3)
+74. [AD] c1.adform.net                            (clean: 0, ad: 60, pages: 1, strong: 1)
+75. [AD] c11e3699393552dadc182bef4b71b0e0.safeframe.googlesyndication.com (clean: 0, ad: 24, pages: 1)
+76. [AD] cache.pythia.futureplc.com               (clean: 0, ad: 36, pages: 2)
+77. [AD] catsnetwork.ru                           (clean: 0, ad: 12, pages: 1)
+78. [AD] cdn-c.skcrtxr.com                        (clean: 0, ad: 2011, pages: 5, strong: 28)
+79. [AD] cdn-irec.r-99.com                        (clean: 175, ad: 210, pages: 1)
+80. [AD] cdn-rtb.sape.ru                          (clean: 0, ad: 145, pages: 4, strong: 1, name-hint)
+81. [AD] cdn-v.skcrtxr.com                        (clean: 0, ad: 1456, pages: 3, strong: 28)
+82. [AD] cdn.adplay.ru                            (clean: 0, ad: 108, pages: 1)
+83. [AD] cdn.advertronic.io                       (clean: 0, ad: 99, pages: 1)
+84. [AD] cdn.advideo.ru                           (clean: 0, ad: 48, pages: 1)
+85. [AD] cdn.al-adtech.com                        (clean: 0, ad: 93, pages: 3, name-hint)
+86. [AD] cdn.confiant-integrations.net            (clean: 0, ad: 376, pages: 2, strong: 4)
+87. [AD] cdn.cxense.com                           (clean: 0, ad: 93, pages: 2)
+88. [AD] cdn.doubleverify.com                     (clean: 0, ad: 162, pages: 1)
+89. [AD] cdn.dsp-rambler.ru                       (clean: 10, ad: 176, pages: 1, strong: 2, name-hint)
+90. [AD] cdn.id5-sync.com                         (clean: 0, ad: 57, pages: 1, name-hint)
+91. [AD] cdn.permutive.app                        (clean: 0, ad: 27, pages: 1)
+92. [AD] cdn.skcrtxr.com                          (clean: 125, ad: 1552, pages: 7, strong: 28)
+93. [AD] cdn.speedcurve.com                       (clean: 0, ad: 27, pages: 1)
+94. [AD] cdn.static.zdbb.net                      (clean: 10, ad: 12, pages: 2)
+95. [AD] cdn.trust-id.ru                          (clean: 5, ad: 48, pages: 3)
+96. [AD] cdn.undertone.com                        (clean: 0, ad: 79, pages: 1, strong: 1)
+97. [AD] cdn.vigo.tech                            (clean: 0, ad: 12, pages: 1)
+98. [AD] cdn1.moe.video                           (clean: 780, ad: 3240, pages: 3)
+99. [AD] cdnjs.smi2.ru                            (clean: 0, ad: 174, pages: 7)
+100. [AD] cdnn21.imgria.ru                         (clean: 400, ad: 3253, pages: 2, strong: 4)
+101. [AD] cdnrtbsape.ru                            (clean: 0, ad: 52, pages: 1, strong: 1)
+102. [AD] ce.lijit.com                             (clean: 5, ad: 46, pages: 1, strong: 1)
+103. [AD] ced-ns.sascdn.com                        (clean: 0, ad: 21, pages: 1)
+104. [AD] check.analytics.rlcdn.com                (clean: 0, ad: 72, pages: 1, name-hint)
+105. [AD] ck.silvermob.com                         (clean: 20, ad: 24, pages: 4)
+106. [AD] client.aps.amazon-adsystem.com           (clean: 0, ad: 54, pages: 2)
+107. [AD] cm-ssp.voxexchange.io                    (clean: 15, ad: 48, pages: 3, name-hint)
+108. [AD] cm.a.mts.ru                              (clean: 15, ad: 222, pages: 2, name-hint)
+109. [AD] cm.bluevoox.com                          (clean: 5, ad: 76, pages: 1, strong: 1, name-hint)
+110. [AD] cm.g.doubleclick.net                     (clean: 150, ad: 1744, pages: 6, strong: 34, name-hint)
+111. [AD] cm.imgria.ru                             (clean: 0, ad: 114, pages: 2, name-hint)
+112. [AD] cm.pxltag.com                            (clean: 30, ad: 246, pages: 3, name-hint)
+113. [AD] cmr.bidderstack.com                      (clean: 65, ad: 174, pages: 6)
+114. [AD] cnb.cnews.ru                             (clean: 284, ad: 6, pages: 2)
+115. [AD] comcluster.cxense.com                    (clean: 0, ad: 6, pages: 1)
+116. [AD] config.aps.amazon-adsystem.com           (clean: 0, ad: 81, pages: 3)
+117. [AD] content.adriver.ru                       (clean: 5, ad: 465, pages: 6)
+118. [AD] count.schwab.com                         (clean: 15, ad: 138, pages: 1, strong: 3)
+119. [AD] cr-frontend.weborama-tech.ru             (clean: 35, ad: 42, pages: 4)
+120. [AD] cs.ad-tech.ru                            (clean: 0, ad: 50, pages: 1, name-hint)
+121. [AD] cs.agency2.ru                            (clean: 15, ad: 18, pages: 3)
+122. [AD] cs.alfasense.com                         (clean: 20, ad: 211, pages: 3, strong: 4)
+123. [AD] cs.rambler.ru                            (clean: 660, ad: 2870, pages: 3)
+124. [AD] cs.seedtag.com                           (clean: 5, ad: 46, pages: 1, strong: 1)
+125. [AD] cs.yellowblue.io                         (clean: 0, ad: 994, pages: 1, strong: 10)
+126. [AD] cstatic-ru-cv.weborama-tech.ru           (clean: 0, ad: 81, pages: 1)
+127. [AD] csync.skcrtxr.com                        (clean: 25, ad: 542, pages: 5, strong: 11)
+128. [AD] csync.smartadserver.com                  (clean: 0, ad: 174, pages: 1, strong: 3)
+129. [AD] ctx.weborama-tech.ru                     (clean: 0, ad: 12, pages: 1)
+130. [AD] d11141f9515bed7278f00a6097b22bfb.safeframe.googlesyndication.com (clean: 0, ad: 12, pages: 1)
+131. [AD] data.24smi.net                           (clean: 0, ad: 555, pages: 8)
+132. [AD] data.dianomi.com                         (clean: 0, ad: 119, pages: 1, strong: 2)
+133. [AD] dc.xoalt.com                             (clean: 20, ad: 24, pages: 4)
+134. [AD] dis.criteo.com                           (clean: 5, ad: 46, pages: 1, strong: 1)
+135. [AD] dm-eu.hybrid.ai                          (clean: 20, ad: 24, pages: 2)
+136. [AD] dm.hybrid.ai                             (clean: 40, ad: 94, pages: 5, strong: 1)
+137. [AD] dmg.digitaltarget.ru                     (clean: 35, ad: 66, pages: 8)
+138. [AD] dmp.mpsuadv.ru                           (clean: 10, ad: 84, pages: 1, name-hint)
+139. [AD] dmp.sbermarketing.ru                     (clean: 0, ad: 70, pages: 2, name-hint)
+140. [AD] dpm.demdex.net                           (clean: 60, ad: 164, pages: 2, strong: 2)
+141. [AD] ds-frontend.weborama-tech.ru             (clean: 0, ad: 12, pages: 1)
+142. [AD] ds.serving-sys.ru                        (clean: 0, ad: 12, pages: 1)
+143. [AD] dsp.yadro.network                        (clean: 15, ad: 48, pages: 3, name-hint)
+144. [AD] dsum-sec.casalemedia.com                 (clean: 40, ad: 328, pages: 3, strong: 7)
+145. [AD] e488cdb0-e7cb-4d91-9648-60d437d8e491.prmutv.co (clean: 0, ad: 12, pages: 1)
+146. [AD] eb2.3lift.com                            (clean: 20, ad: 196, pages: 1, strong: 4)
+147. [AD] edigitalsurvey.com                       (clean: 0, ad: 12, pages: 1)
+148. [AD] elb.the-ozone-project.com                (clean: 15, ad: 916, pages: 1, strong: 19)
+149. [AD] engage.vanilla.tools                     (clean: 0, ad: 78, pages: 2)
+150. [AD] ep1.adtrafficquality.google              (clean: 45, ad: 1247, pages: 8, strong: 11, группа x2)
+151. [AD] ep2.adtrafficquality.google              (clean: 45, ad: 1247, pages: 7, strong: 11, группа x2)
+152. [AD] euronewsfr.api.useinsider.com            (clean: 0, ad: 27, pages: 1)
+153. [AD] euronewsgroup.demdex.net                 (clean: 0, ad: 12, pages: 1)
+154. [AD] eus.rubiconproject.com                   (clean: 50, ad: 132, pages: 1)
+155. [AD] ev.adriver.ru                            (clean: 30, ad: 258, pages: 4)
+156. [AD] events.newsroom.bi                       (clean: 0, ad: 24, pages: 2)
+157. [AD] evt.undertone.com                        (clean: 20, ad: 184, pages: 1, strong: 4)
+158. [AD] exad.smi2.ru                             (clean: 0, ad: 228, pages: 9)
 159. [AD] exchange.24smi.info                      (clean: 5, ad: 6, pages: 1)
-160. [AD] exchange.buzzoola.com                    (clean: 80, ad: 2602, pages: 23, strong: 19)
+160. [AD] exchange.buzzoola.com                    (clean: 150, ad: 4410, pages: 16, strong: 48)
 161. [AD] ext.clickstream.sbrf.ru                  (clean: 0, ad: 234, pages: 2, name-hint)
 162. [AD] eye.targetads.io                         (clean: 0, ad: 190, pages: 1, strong: 2)
-163. [AD] f50cc6bfff1a8d0880cae09aeb16f9ce.safeframe.googlesyndication.com (clean: 0, ad: 12, pages: 1)
-164. [AD] falcon.useinsider.com                    (clean: 0, ad: 36, pages: 2)
-165. [AD] faststat.advideo.ru                      (clean: 5, ad: 54, pages: 1)
-166. [AD] fcf8403bba544903b1f4975ee99874e4.safeframe.googlesyndication.com (clean: 0, ad: 12, pages: 1)
-167. [AD] fcgi4.gnezdo.ru                          (clean: 5, ad: 204, pages: 3, группа x2)
-168. [AD] fcgi5.gnezdo.ru                          (clean: 5, ad: 204, pages: 1, группа x2)
-169. [AD] floor.pbxai.com                          (clean: 0, ad: 24, pages: 1)
-170. [AD] fonts.24smi.net                          (clean: 495, ad: 198, pages: 5)
-171. [AD] functions.adnami.io                      (clean: 0, ad: 27, pages: 1)
-172. [AD] fundingchoicesmessages.google.com        (clean: 0, ad: 1581, pages: 5)
-173. [AD] geoip.xoalt.com                          (clean: 0, ad: 48, pages: 4)
-174. [AD] googleads.g.doubleclick.net              (clean: 0, ad: 473, pages: 3, strong: 6, группа x2)
-175. [AD] googleads4.g.doubleclick.net             (clean: 0, ad: 473, pages: 2, strong: 6, группа x2)
-176. [AD] goya.rutube.ru                           (clean: 655, ad: 426, pages: 2)
-177. [AD] gtrace.mediago.io                        (clean: 5, ad: 6, pages: 1)
-178. [AD] gum.criteo.com                           (clean: 0, ad: 98, pages: 1, strong: 2)
-179. [AD] gurgle.zdbb.net                          (clean: 0, ad: 6, pages: 1)
-180. [AD] hawk.techradar.com                       (clean: 521, ad: 150, pages: 2)
-181. [AD] hb-bidder.skcrtxr.com                    (clean: 0, ad: 270, pages: 6, name-hint)
-182. [AD] hb.bumlam.com                            (clean: 0, ad: 468, pages: 14)
-183. [AD] hb.viadata.store                         (clean: 0, ad: 84, pages: 2)
-184. [AD] i.clean.gg                               (clean: 0, ad: 36, pages: 2)
-185. [AD] i.liadm.com                              (clean: 5, ad: 46, pages: 1, strong: 1)
-186. [AD] ib.adnxs.com                             (clean: 5, ad: 30, pages: 3)
-187. [AD] ib.mookie1.com                           (clean: 5, ad: 12, pages: 2)
-188. [AD] icu.newsroom.bi                          (clean: 0, ad: 24, pages: 2)
-189. [AD] id.adx.bid                               (clean: 10, ad: 42, pages: 2, name-hint)
-190. [AD] id.cxense.com                            (clean: 0, ad: 54, pages: 2)
-191. [AD] id.rlcdn.com                             (clean: 10, ad: 12, pages: 1)
-192. [AD] id.trust-id.ru                           (clean: 0, ad: 18, pages: 1)
-193. [AD] id5-sync.com                             (clean: 0, ad: 106, pages: 2, strong: 1, name-hint)
-194. [AD] idsync.rlcdn.com                         (clean: 5, ad: 76, pages: 1, strong: 1, name-hint)
-195. [AD] idx.liadm.com                            (clean: 0, ad: 52, pages: 1, strong: 1)
-196. [AD] image2.pubmatic.com                      (clean: 5, ad: 46, pages: 1, strong: 1)
-197. [AD] imageproxy.eu.criteo.net                 (clean: 55, ad: 66, pages: 2)
-198. [AD] imasdk.googleapis.com                    (clean: 60, ad: 457, pages: 5, strong: 7)
-199. [AD] img.smi2.net                             (clean: 10, ad: 12, pages: 1)
-200. [AD] in.ml314.com                             (clean: 0, ad: 54, pages: 2)
-201. [AD] ipdsrv.de                                (clean: 5, ad: 46, pages: 1, strong: 1)
-202. [AD] ittpx.eskimi.com                         (clean: 5, ad: 46, pages: 1, strong: 1)
-203. [AD] iz.push4site.com                         (clean: 0, ad: 21, pages: 1)
-204. [AD] jadserve.postrelease.com                 (clean: 5, ad: 46, pages: 1, strong: 1)
-205. [AD] jogger.zdbb.net                          (clean: 0, ad: 12, pages: 1)
-206. [AD] jsconfig.adsafeprotected.com             (clean: 0, ad: 54, pages: 1)
-207. [AD] jsdata.do.am                             (clean: 0, ad: 48, pages: 1)
-208. [AD] jsn.24smi.net                            (clean: 10, ad: 309, pages: 7)
-209. [AD] k.p-n.io                                 (clean: 0, ad: 24, pages: 1)
-210. [AD] kimberlite.io                            (clean: 40, ad: 1270, pages: 8, strong: 25)
-211. [AD] kraken-mdt.rambler.ru                    (clean: 48, ad: 304, pages: 7)
-212. [AD] kraken.ignimgs.com                       (clean: 205, ad: 4530, pages: 2)
-213. [AD] kraken.rambler.ru                        (clean: 426, ad: 1954, pages: 7)
-214. [AD] l.euronews.com                           (clean: 48, ad: 24, pages: 2)
-215. [AD] lb.eu-1-id5-sync.com                     (clean: 0, ad: 42, pages: 1, name-hint)
-216. [AD] lbs-eu1.ads.betweendigital.com           (clean: 0, ad: 91, pages: 1, strong: 1, name-hint)
-217. [AD] lbs.eu-1-id5-sync.com                    (clean: 0, ad: 42, pages: 1, name-hint)
-218. [AD] lexicon.33across.com                     (clean: 0, ad: 52, pages: 1, strong: 1)
-219. [AD] lobe.scv.public.sse-prod-eks-euw1.futureplc.engineering (clean: 0, ad: 54, pages: 2)
-220. [AD] log.rutube.ru                            (clean: 145, ad: 222, pages: 2)
-221. [AD] log.strm.yandex.ru                       (clean: 160, ad: 96, pages: 8)
-222. [AD] luxcdn.com                               (clean: 0, ad: 633, pages: 2)
-223. [AD] m.kombinat.digital                       (clean: 5, ad: 6, pages: 1)
-224. [AD] mab.chartbeat.com                        (clean: 0, ad: 48, pages: 4)
-225. [AD] macro.adnami.io                          (clean: 0, ad: 27, pages: 1)
-226. [AD] match.360yield.com                       (clean: 0, ad: 36, pages: 1, name-hint)
-227. [AD] match.adsrvr.org                         (clean: 0, ad: 66, pages: 2, name-hint)
-228. [AD] match.new-programmatic.com               (clean: 10, ad: 78, pages: 5, name-hint)
-229. [AD] match.ohmy.bid                           (clean: 0, ad: 138, pages: 3, name-hint)
-230. [AD] match.prod.bidr.io                       (clean: 10, ad: 122, pages: 2, strong: 2, name-hint)
-231. [AD] match.qtarget.tech                       (clean: 5, ad: 36, pages: 1, name-hint)
-232. [AD] match.sharethrough.com                   (clean: 0, ad: 42, pages: 1, name-hint)
-233. [AD] match.targetrtb.com                      (clean: 5, ad: 42, pages: 2, name-hint)
-234. [AD] mc.acint.net                             (clean: 225, ad: 294, pages: 2)
-235. [AD] mc.webvisor.org                          (clean: 35, ad: 246, pages: 4)
-236. [AD] mc.yandex.com                            (clean: 3930, ad: 43766, pages: 51)
-237. [AD] mc.yandex.ru                             (clean: 650, ad: 11091, pages: 56)
-238. [AD] mdd.yandex.net                           (clean: 120, ad: 72, pages: 4)
-239. [AD] media-advcycle.imgsmail.ru               (clean: 0, ad: 24, pages: 2)
-240. [AD] media-sensor.mail.ru                     (clean: 24, ad: 12, pages: 1)
-241. [AD] media-stat.mail.ru                       (clean: 60, ad: 54, pages: 1, name-hint)
-242. [AD] mediaintelligence.de                     (clean: 0, ad: 262, pages: 2, strong: 1)
-243. [AD] mediatoday.ru                            (clean: 0, ad: 52, pages: 1, strong: 1)
-244. [AD] mitdmp.whiteboxdigital.ru                (clean: 15, ad: 230, pages: 5, strong: 5)
-245. [AD] ml314.com                                (clean: 10, ad: 266, pages: 2, strong: 2)
-246. [AD] mn-tz.com                                (clean: 0, ad: 972, pages: 2)
-247. [AD] mpx.rambler.ru                           (clean: 51, ad: 80, pages: 1, strong: 2, группа x2)
-248. [AD] mpx2.rambler.ru                          (clean: 51, ad: 80, pages: 1, strong: 2, группа x2)
-249. [AD] ms-cookie-sync.presage.io                (clean: 55, ad: 588, pages: 1, strong: 12, name-hint)
-250. [AD] n2n5o3nlb661.cloud.run                   (clean: 0, ad: 12, pages: 1)
-251. [AD] news.gnezdo.ru                           (clean: 20, ad: 237, pages: 5)
-252. [AD] nowaymail.com                            (clean: 0, ad: 75, pages: 1)
-253. [AD] nr.bidderstack.com                       (clean: 15, ad: 30, pages: 5)
-254. [AD] nrr.bidderstack.com                      (clean: 0, ad: 126, pages: 1)
-255. [AD] onetag-sys.com                           (clean: 5, ad: 46, pages: 1, strong: 1)
-256. [AD] openfpcdn.io                             (clean: 0, ad: 54, pages: 2)
-257. [AD] openrtb.skcrtxr.com                      (clean: 0, ad: 186, pages: 1, strong: 3, name-hint)
-258. [AD] optiyield-data.opti-digital.com          (clean: 0, ad: 24, pages: 2)
-259. [AD] otclick-adv.ru                           (clean: 5, ad: 376, pages: 3, strong: 4, name-hint)
-260. [AD] p.cpx.to                                 (clean: 0, ad: 54, pages: 2)
-261. [AD] pagead2.googlesyndication.com            (clean: 30, ad: 7394, pages: 15, strong: 115)
-262. [AD] pb.adriver.ru                            (clean: 0, ad: 1386, pages: 14)
-263. [AD] pbd.yahoo.com                            (clean: 12, ad: 36, pages: 1)
-264. [AD] pbs.alfasense.com                        (clean: 0, ad: 156, pages: 3)
-265. [AD] pbs.optidigital.com                      (clean: 15, ad: 290, pages: 2, strong: 5)
-266. [AD] pbs.yahoo.com                            (clean: 5, ad: 46, pages: 1, strong: 1)
-267. [AD] phx.bmtrcs.com                           (clean: 0, ad: 66, pages: 2)
-268. [AD] ping.chartbeat.net                       (clean: 100, ad: 66, pages: 8)
-269. [AD] pix.bumlam.com                           (clean: 15, ad: 18, pages: 2)
-270. [AD] pixel.dsp.onetarget.ru                   (clean: 25, ad: 112, pages: 6, strong: 1, name-hint)
-271. [AD] pixel.rambler.ru                         (clean: 17, ad: 30, pages: 1, name-hint)
-272. [AD] pixel.rubiconproject.com                 (clean: 20, ad: 94, pages: 2, strong: 1, name-hint)
-273. [AD] pixel.servebom.com                       (clean: 10, ad: 106, pages: 1, name-hint)
-274. [AD] pixel.tapad.com                          (clean: 5, ad: 76, pages: 1, strong: 1, name-hint)
-275. [AD] pr.smi2.net                              (clean: 10, ad: 12, pages: 1)
-276. [AD] prebid-match.dotomi.com                  (clean: 5, ad: 76, pages: 1, strong: 1, name-hint)
-277. [AD] prebid.admatic.com.tr                    (clean: 5, ad: 168, pages: 3, strong: 3, name-hint)
-278. [AD] privacy-cs.mail.ru                       (clean: 1940, ad: 2733, pages: 33)
-279. [AD] profile.ad-tech.ru                       (clean: 0, ad: 90, pages: 5, name-hint)
-280. [AD] ps.eyeota.net                            (clean: 5, ad: 52, pages: 2, strong: 1)
-281. [AD] pub.doubleverify.com                     (clean: 0, ad: 51, pages: 1)
-282. [AD] pubads.g.doubleclick.net                 (clean: 15, ad: 230, pages: 3, strong: 5)
-283. [AD] px.adhigh.net                            (clean: 100, ad: 948, pages: 13, strong: 18, name-hint)
-284. [AD] px.ads.linkedin.com                      (clean: 5, ad: 76, pages: 1, strong: 1, name-hint)
-285. [AD] px.arcspire.io                           (clean: 15, ad: 60, pages: 5, name-hint)
-286. [AD] px2.admon.pro                            (clean: 5, ad: 54, pages: 1, группа x2, name-hint)
-287. [AD] px316236d5a37a5c320.telecid.ru           (clean: 5, ad: 6, pages: 1)
-288. [AD] px31649edb15e14c415.telecid.ru           (clean: 0, ad: 6, pages: 1)
-289. [AD] px31659eb96f08c00b6.telecid.ru           (clean: 0, ad: 6, pages: 1)
-290. [AD] px3169e23a2b072c2f8.telecid.ru           (clean: 0, ad: 6, pages: 1)
-291. [AD] px316f7914b978a7658.telecid.ru           (clean: 5, ad: 6, pages: 1)
-292. [AD] px4.admon.pro                            (clean: 5, ad: 54, pages: 2, группа x2, name-hint)
-293. [AD] r.skimresources.com                      (clean: 0, ad: 12, pages: 1)
-294. [AD] r.ussp.io                                (clean: 0, ad: 144, pages: 2)
-295. [AD] rap.skcrtxr.com                          (clean: 0, ad: 60, pages: 3)
-296. [AD] rb.infox.ru                              (clean: 1017, ad: 705, pages: 5, strong: 3)
-297. [AD] rb.infox.sg                              (clean: 0, ad: 27, pages: 1)
-298. [AD] rcm-tr.rambler.ru                        (clean: 72, ad: 228, pages: 5)
-299. [AD] rcm.rambler.ru                           (clean: 36, ad: 60, pages: 5)
-300. [AD] redirect-frontend.weborama-tech.ru       (clean: 45, ad: 12, pages: 2)
-301. [AD] region1.google-analytics.com             (clean: 0, ad: 1172, pages: 7, strong: 5, name-hint)
-302. [AD] relap.io                                 (clean: 0, ad: 84, pages: 2)
-303. [AD] rm-script.dotmetrics.net                 (clean: 5, ad: 12, pages: 2)
-304. [AD] rp.liadm.com                             (clean: 0, ad: 46, pages: 1, strong: 1)
-305. [AD] rs.mail.ru                               (clean: 683, ad: 1600, pages: 2, strong: 40)
-306. [AD] rtb-adevents.tbank-online.com            (clean: 0, ad: 42, pages: 1, name-hint)
-307. [AD] rtb-csync.smartadserver.com              (clean: 20, ad: 214, pages: 1, strong: 4, name-hint)
-308. [AD] rtb-dsp.gnezdo.ru                        (clean: 20, ad: 174, pages: 2, name-hint)
-309. [AD] rtb-eu-warsaw.intent.ai                  (clean: 15, ad: 60, pages: 5, name-hint)
-310. [AD] rtb.adbustr.com                          (clean: 10, ad: 42, pages: 2, name-hint)
-311. [AD] rtb.adentifi.com                         (clean: 5, ad: 36, pages: 1, name-hint)
-312. [AD] rtb.dynotech.io                          (clean: 55, ad: 138, pages: 14, name-hint)
-313. [AD] rtb.fr3.eu.criteo.com                    (clean: 0, ad: 54, pages: 2, name-hint)
-314. [AD] rtb.gumgum.com                           (clean: 5, ad: 76, pages: 1, strong: 1, name-hint)
-315. [AD] rtb.moe.video                            (clean: 150, ad: 210, pages: 1, name-hint)
-316. [AD] rtb.openx.net                            (clean: 10, ad: 82, pages: 2, strong: 1, name-hint)
-317. [AD] rumcdn.geoedge.be                        (clean: 0, ad: 108, pages: 2)
-318. [AD] rutarget.ru                              (clean: 10, ad: 12, pages: 2)
-319. [AD] s.a-traffic.net                          (clean: 10, ad: 12, pages: 1)
-320. [AD] s.amazon-adsystem.com                    (clean: 10, ad: 12, pages: 1)
-321. [AD] s.cpx.to                                 (clean: 15, ad: 42, pages: 2)
-322. [AD] s.luxcdn.com                             (clean: 0, ad: 42, pages: 2)
-323. [AD] s.seedtag.com                            (clean: 5, ad: 58, pages: 1, strong: 1)
-324. [AD] s.suprion.ru                             (clean: 0, ad: 108, pages: 3)
-325. [AD] s.uuidksinc.net                          (clean: 15, ad: 24, pages: 3)
-326. [AD] s0.2mdn.net                              (clean: 25, ad: 177, pages: 6)
-327. [AD] s3.wi-fi.ru                              (clean: 0, ad: 176, pages: 2, strong: 2)
-328. [AD] s3sc.perfluence.net                      (clean: 5, ad: 6, pages: 1)
-329. [AD] sb.scorecardresearch.com                 (clean: 10, ad: 201, pages: 3, strong: 3)
-330. [AD] scripts.clarity.ms                       (clean: 0, ad: 27, pages: 1)
-331. [AD] scripts.opti-digital.com                 (clean: 0, ad: 108, pages: 2)
-332. [AD] scripts.webcontentassessor.com           (clean: 0, ad: 27, pages: 1)
-333. [AD] sdk.mrf.io                               (clean: 0, ad: 54, pages: 2)
-334. [AD] securedvisit.com                         (clean: 5, ad: 12, pages: 2)
-335. [AD] securepubads.g.doubleclick.net           (clean: 55, ad: 4196, pages: 12, strong: 70)
-336. [AD] shopnetic.com                            (clean: 15, ad: 230, pages: 5, strong: 5)
-337. [AD] sku.mediaintelligence.de                 (clean: 0, ad: 204, pages: 2)
-338. [AD] sm.rtb.mts.ru                            (clean: 5, ad: 42, pages: 2, name-hint)
-339. [AD] smi2.net                                 (clean: 15, ad: 30, pages: 5)
-340. [AD] smi2.ru                                  (clean: 3102, ad: 3246, pages: 12)
-341. [AD] snofje0za8n8.cloud.run                   (clean: 0, ad: 12, pages: 1)
-342. [AD] sommelier.futurehybrid.tech              (clean: 0, ad: 12, pages: 1)
-343. [AD] sp.linkssp.ru                            (clean: 110, ad: 297, pages: 7, name-hint)
-344. [AD] sp.ohmy.bid                              (clean: 0, ad: 168, pages: 4)
-345. [AD] sp.q-bid.ru                              (clean: 10, ad: 42, pages: 1, name-hint)
-346. [AD] sr.studiostack.com                       (clean: 0, ad: 27, pages: 1)
-347. [AD] ssbsync-global.smartadserver.com         (clean: 5, ad: 46, pages: 1, strong: 1)
-348. [AD] ssbsync.smartadserver.com                (clean: 5, ad: 92, pages: 2, strong: 2)
-349. [AD] ssp-rtb.sape.ru                          (clean: 5, ad: 1191, pages: 11, name-hint)
-350. [AD] ssp-statistics.dsp.nt.technology         (clean: 5, ad: 122, pages: 2, strong: 2, name-hint)
-351. [AD] ssp-statistics.ntsistema.ru              (clean: 5, ad: 76, pages: 1, strong: 1, name-hint)
-352. [AD] ssp-sync.criteo.com                      (clean: 5, ad: 128, pages: 2, strong: 2, name-hint)
-353. [AD] ssp.24smi.net                            (clean: 0, ad: 42, pages: 1, name-hint)
-354. [AD] ssp.adriver.ru                           (clean: 50, ad: 534, pages: 9, name-hint)
-355. [AD] ssp.advertronic.io                       (clean: 0, ad: 534, pages: 2, name-hint)
-356. [AD] ssp.al-adtech.com                        (clean: 40, ad: 1884, pages: 12, strong: 18, name-hint)
-357. [AD] ssp.bestssp.com                          (clean: 5, ad: 36, pages: 1, name-hint)
-358. [AD] ssp.bidster.net                          (clean: 5, ad: 36, pages: 1, name-hint)
-359. [AD] ssp.bidvol.com                           (clean: 0, ad: 758, pages: 4, strong: 14, name-hint)
-360. [AD] ssp.hybrid.ai                            (clean: 0, ad: 912, pages: 7, name-hint)
-361. [AD] ssp.rambler.ru                           (clean: 77, ad: 1548, pages: 5, группа x2, name-hint)
-362. [AD] ssp01.rambler.ru                         (clean: 77, ad: 1548, pages: 5, группа x2, name-hint)
-363. [AD] ssum-sec.casalemedia.com                 (clean: 0, ad: 116, pages: 3, strong: 2)
-364. [AD] st.top100.ru                             (clean: 0, ad: 810, pages: 7)
-365. [AD] stat-sputnik.ru                          (clean: 0, ad: 42, pages: 1, name-hint)
-366. [AD] stat.advideo.ru                          (clean: 5, ad: 60, pages: 1, name-hint)
-367. [AD] stat.media                               (clean: 0, ad: 150, pages: 5, name-hint)
-368. [AD] stat.tech.euronews.com                   (clean: 48, ad: 54, pages: 2, name-hint)
-369. [AD] static.a.mts.ru                          (clean: 0, ad: 27, pages: 1)
-370. [AD] static.adsafeprotected.com               (clean: 0, ad: 150, pages: 3)
-371. [AD] static.bumlam.com                        (clean: 0, ad: 93, pages: 4)
-372. [AD] static.chartbeat.com                     (clean: 0, ad: 270, pages: 6)
-373. [AD] static.criteo.net                        (clean: 85, ad: 344, pages: 5, strong: 2)
-374. [AD] static.kimberlite.io                     (clean: 0, ad: 54, pages: 1)
-375. [AD] static.olanola.com                       (clean: 75, ad: 102, pages: 1, группа x8)
-376. [AD] static.smi2.net                          (clean: 390, ad: 762, pages: 5, группа x8)
-377. [AD] static.terratraf.com                     (clean: 15, ad: 114, pages: 7)
-378. [AD] static1.olanola.com                      (clean: 75, ad: 102, pages: 1, группа x8)
-379. [AD] static1.smi2.net                         (clean: 390, ad: 762, pages: 4, группа x8)
-380. [AD] static2.olanola.com                      (clean: 75, ad: 102, pages: 1, группа x8)
-381. [AD] static2.smi2.net                         (clean: 390, ad: 762, pages: 5, группа x8)
-382. [AD] static2.tinkoffjournal.ru                (clean: 45, ad: 531, pages: 2)
-383. [AD] static3.olanola.com                      (clean: 75, ad: 102, pages: 1, группа x8)
-384. [AD] static4.olanola.com                      (clean: 75, ad: 102, pages: 1, группа x8)
-385. [AD] static4.smi2.net                         (clean: 390, ad: 762, pages: 4, группа x8)
-386. [AD] static5.olanola.com                      (clean: 75, ad: 102, pages: 1, группа x8)
-387. [AD] static5.smi2.net                         (clean: 390, ad: 762, pages: 5, группа x8)
-388. [AD] static6.olanola.com                      (clean: 75, ad: 102, pages: 1, группа x8)
-389. [AD] static6.smi2.net                         (clean: 390, ad: 762, pages: 2, группа x8)
-390. [AD] static7.smi2.net                         (clean: 390, ad: 762, pages: 5, группа x8)
-391. [AD] static8.olanola.com                      (clean: 75, ad: 102, pages: 1, группа x8)
-392. [AD] static8.smi2.net                         (clean: 390, ad: 762, pages: 1, группа x8)
-393. [AD] staticjs.adsafeprotected.com             (clean: 0, ad: 42, pages: 1)
-394. [AD] statistics.adsource.pro                  (clean: 10, ad: 12, pages: 1)
-395. [AD] statistics.orbitatech.io                 (clean: 5, ad: 6, pages: 1)
-396. [AD] statmedia.ru                             (clean: 10, ad: 216, pages: 4)
-397. [AD] stats.g.doubleclick.net                  (clean: 0, ad: 366, pages: 8, name-hint)
-398. [AD] stats.vk-portal.net                      (clean: 0, ad: 54, pages: 1, name-hint)
-399. [AD] sync.1dmp.io                             (clean: 20, ad: 260, pages: 5, strong: 5, name-hint)
-400. [AD] sync.1rx.io                              (clean: 5, ad: 76, pages: 1, strong: 1, name-hint)
-401. [AD] sync.a-mo.net                            (clean: 5, ad: 88, pages: 1, strong: 1, name-hint)
-402. [AD] sync.adsp.io                             (clean: 40, ad: 102, pages: 6, name-hint)
-403. [AD] sync.adspend.space                       (clean: 5, ad: 36, pages: 1, name-hint)
-404. [AD] sync.bumlam.com                          (clean: 25, ad: 150, pages: 6, name-hint)
-405. [AD] sync.dmp.otm-r.com                       (clean: 25, ad: 78, pages: 7, name-hint)
-406. [AD] sync.dvgroup.com                         (clean: 5, ad: 36, pages: 1, name-hint)
-407. [AD] sync.go.sonobi.com                       (clean: 5, ad: 76, pages: 1, strong: 1, name-hint)
-408. [AD] sync.gonet-ads.com                       (clean: 20, ad: 66, pages: 6, name-hint)
-409. [AD] sync.odsp.net                            (clean: 5, ad: 36, pages: 1, name-hint)
-410. [AD] sync.openssp.net                         (clean: 10, ad: 42, pages: 2, name-hint)
-411. [AD] sync.programmatica.com                   (clean: 0, ad: 42, pages: 1, name-hint)
-412. [AD] sync.rambler.ru                          (clean: 300, ad: 282, pages: 11, name-hint)
-413. [AD] sync.rmdsp.ru                            (clean: 5, ad: 36, pages: 1, name-hint)
-414. [AD] sync.selfclick.pro                       (clean: 5, ad: 36, pages: 1, name-hint)
-415. [AD] sync.springserve.com                     (clean: 5, ad: 76, pages: 1, strong: 1, name-hint)
-416. [AD] sync.techdsp.ru                          (clean: 10, ad: 42, pages: 1, name-hint)
-417. [AD] sync.upravel.com                         (clean: 15, ad: 66, pages: 4, name-hint)
-418. [AD] sync.zentotem.net                        (clean: 10, ad: 42, pages: 2, name-hint)
-419. [AD] sync1.adlook.online                      (clean: 5, ad: 48, pages: 3, name-hint)
-420. [AD] sys.punchmedia.ru                        (clean: 0, ad: 12, pages: 1)
-421. [AD] t.adx.opera.com                          (clean: 10, ad: 60, pages: 5, name-hint)
-422. [AD] t.dsp.abdm.ru                            (clean: 5, ad: 36, pages: 1, name-hint)
-423. [AD] t.rtbwave.com                            (clean: 5, ad: 18, pages: 3)
-424. [AD] t.zeus.ad                                (clean: 10, ad: 12, pages: 1)
-425. [AD] tag.digitaltarget.ru                     (clean: 0, ad: 93, pages: 4)
-426. [AD] tags.crwdcntrl.net                       (clean: 0, ad: 27, pages: 1)
-427. [AD] target.smi2.net                          (clean: 5, ad: 33, pages: 1)
-428. [AD] tb.pbs.yahoo.com                         (clean: 12, ad: 46, pages: 1, strong: 1)
-429. [AD] tms.dmp.wi-fi.ru                         (clean: 15, ad: 60, pages: 5, name-hint)
-430. [AD] tns-counter.ru                           (clean: 55, ad: 1167, pages: 11, name-hint)
-431. [AD] token.rubiconproject.com                 (clean: 0, ad: 116, pages: 2, strong: 2)
-432. [AD] tpc.googlesyndication.com                (clean: 0, ad: 1636, pages: 3, strong: 22)
-433. [AD] tracker.smartcallback.ru                 (clean: 5, ad: 138, pages: 3, name-hint)
-434. [AD] traffaret.com                            (clean: 5, ad: 6, pages: 1)
-435. [AD] trk.olnl.net                             (clean: 0, ad: 204, pages: 4)
-436. [AD] tru.am                                   (clean: 0, ad: 54, pages: 1)
-437. [AD] tt.ttarget.ru                            (clean: 5, ad: 92, pages: 2, strong: 2)
-438. [AD] tuba.famousazalea.com                    (clean: 0, ad: 42, pages: 2)
-439. [AD] tube.buzzoola.com                        (clean: 0, ad: 39, pages: 2)
-440. [AD] u.clarity.ms                             (clean: 0, ad: 84, pages: 1)
-441. [AD] u.openx.net                              (clean: 5, ad: 46, pages: 1, strong: 1)
-442. [AD] uid.bumlam.com                           (clean: 0, ad: 36, pages: 3)
-443. [AD] uid.ssp.bidvol.com                       (clean: 10, ad: 114, pages: 4, name-hint)
-444. [AD] uk-script.dotmetrics.net                 (clean: 5, ad: 174, pages: 2)
-445. [AD] ups.analytics.yahoo.com                  (clean: 10, ad: 112, pages: 1, strong: 1, name-hint)
-446. [AD] ut.pubmatic.com                          (clean: 0, ad: 24, pages: 1)
-447. [AD] vi.ml314.com                             (clean: 0, ad: 54, pages: 2)
-448. [AD] visitor.omnitagjs.com                    (clean: 0, ad: 12, pages: 1)
-449. [AD] vp.rambler.ru                            (clean: 0, ad: 2508, pages: 4)
-450. [AD] web-image.useinsider.com                 (clean: 25, ad: 60, pages: 2)
-451. [AD] wf-ru-frontend.weborama-tech.ru          (clean: 5, ad: 12, pages: 2)
-452. [AD] widget.sparrow.ru                        (clean: 30, ad: 204, pages: 2)
-453. [AD] widget.svk-native.ru                     (clean: 15, ad: 18, pages: 1)
-454. [AD] worker.sttsmntz.ru                       (clean: 0, ad: 36, pages: 1)
-455. [AD] www.acint.net                            (clean: 35, ad: 114, pages: 4)
-456. [AD] www.clarity.ms                           (clean: 0, ad: 27, pages: 1)
-457. [AD] www.google-analytics.com                 (clean: 0, ad: 693, pages: 7, name-hint)
-458. [AD] www.tns-counter.ru                       (clean: 245, ad: 2202, pages: 15, name-hint)
-459. [AD] www.zeropartyforms.com                   (clean: 0, ad: 27, pages: 1)
-460. [AD] x01.aidata.io                            (clean: 15, ad: 90, pages: 6)
-461. [AD] yandex-dmp-sync.rutarget.ru              (clean: 15, ad: 60, pages: 5, name-hint)
-462. [AD] yandex-sync.rutarget.ru                  (clean: 15, ad: 60, pages: 5, name-hint)
-463. [AD] yhb.p.otm-r.com                          (clean: 0, ad: 204, pages: 5)
-464. [AD] zd.rqtrk.eu                              (clean: 0, ad: 12, pages: 1)
-465. [AD] zdbb.net                                 (clean: 0, ad: 12, pages: 1)
-466. [AD] zm.rqtrk.eu                              (clean: 5, ad: 6, pages: 1)
+163. [AD] falcon.useinsider.com                    (clean: 0, ad: 18, pages: 1)
+164. [AD] faststat.advideo.ru                      (clean: 5, ad: 6, pages: 1)
+165. [AD] fcgi4.gnezdo.ru                          (clean: 160, ad: 1698, pages: 6, группа x3)
+166. [AD] fcgi5.gnezdo.ru                          (clean: 160, ad: 1698, pages: 2, группа x3)
+167. [AD] fcgi7.gnezdo.ru                          (clean: 160, ad: 1698, pages: 2, группа x3)
+168. [AD] fonts.24smi.net                          (clean: 630, ad: 288, pages: 7)
+169. [AD] fp.hybrid.ai                             (clean: 0, ad: 27, pages: 1)
+170. [AD] fpf.hybrid.ai                            (clean: 0, ad: 12, pages: 1)
+171. [AD] fundingchoicesmessages.google.com        (clean: 0, ad: 2845, pages: 8, strong: 1)
+172. [AD] geoip.xoalt.com                          (clean: 0, ad: 48, pages: 4)
+173. [AD] googleads.g.doubleclick.net              (clean: 0, ad: 631, pages: 4, strong: 8, группа x2)
+174. [AD] googleads4.g.doubleclick.net             (clean: 0, ad: 631, pages: 3, strong: 8, группа x2)
+175. [AD] goya.rutube.ru                           (clean: 120, ad: 522, pages: 1)
+176. [AD] grid.skcrtxr.com                         (clean: 0, ad: 36, pages: 2)
+177. [AD] gtracenep.admaster.cc                    (clean: 5, ad: 6, pages: 1)
+178. [AD] gum.criteo.com                           (clean: 0, ad: 36, pages: 2)
+179. [AD] gurgle.ign.com                           (clean: 48, ad: 24, pages: 1)
+180. [AD] gurgle.zdbb.net                          (clean: 10, ad: 12, pages: 2)
+181. [AD] hawk.techradar.com                       (clean: 196, ad: 30, pages: 2)
+182. [AD] hb-bidder.skcrtxr.com                    (clean: 0, ad: 486, pages: 8, name-hint)
+183. [AD] hb.bumlam.com                            (clean: 0, ad: 552, pages: 13)
+184. [AD] hb.viadata.store                         (clean: 0, ad: 42, pages: 1)
+185. [AD] i.clean.gg                               (clean: 0, ad: 36, pages: 2)
+186. [AD] i.liadm.com                              (clean: 15, ad: 58, pages: 1, strong: 1, группа x2)
+187. [AD] i6.liadm.com                             (clean: 15, ad: 58, pages: 1, strong: 1, группа x2)
+188. [AD] ib.adnxs.com                             (clean: 35, ad: 374, pages: 2, strong: 8)
+189. [AD] ib.mookie1.com                           (clean: 5, ad: 6, pages: 1)
+190. [AD] id.adx.bid                               (clean: 15, ad: 48, pages: 3, name-hint)
+191. [AD] id.cxense.com                            (clean: 0, ad: 27, pages: 1)
+192. [AD] id.trust-id.ru                           (clean: 0, ad: 36, pages: 2)
+193. [AD] id5-sync.com                             (clean: 5, ad: 146, pages: 1, strong: 2, name-hint)
+194. [AD] identity.mparticle.com                   (clean: 0, ad: 18, pages: 1)
+195. [AD] idsync.rlcdn.com                         (clean: 10, ad: 122, pages: 1, strong: 2, name-hint)
+196. [AD] image2.pubmatic.com                      (clean: 20, ad: 796, pages: 1, strong: 15, группа x4)
+197. [AD] image4.pubmatic.com                      (clean: 20, ad: 796, pages: 1, strong: 15, группа x4)
+198. [AD] image6.pubmatic.com                      (clean: 20, ad: 796, pages: 1, strong: 15, группа x4)
+199. [AD] image8.pubmatic.com                      (clean: 20, ad: 796, pages: 1, strong: 15, группа x4)
+200. [AD] imagesnep.admaster.cc                    (clean: 5, ad: 6, pages: 1)
+201. [AD] imasdk.googleapis.com                    (clean: 0, ad: 296, pages: 4, strong: 5)
+202. [AD] iz.push4site.com                         (clean: 0, ad: 24, pages: 2)
+203. [AD] jadserve.postrelease.com                 (clean: 5, ad: 46, pages: 1, strong: 1)
+204. [AD] jogger.zdbb.net                          (clean: 0, ad: 24, pages: 2)
+205. [AD] jsn.24smi.net                            (clean: 15, ad: 483, pages: 10)
+206. [AD] jssdkcdns.mparticle.com                  (clean: 0, ad: 12, pages: 1)
+207. [AD] jssdks.mparticle.com                     (clean: 0, ad: 24, pages: 1)
+208. [AD] kimberlite.io                            (clean: 35, ad: 1952, pages: 5, strong: 38)
+209. [AD] kraken-mdt.rambler.ru                    (clean: 48, ad: 108, pages: 4)
+210. [AD] kraken.ignimgs.com                       (clean: 170, ad: 4185, pages: 2)
+211. [AD] kraken.rambler.ru                        (clean: 430, ad: 1162, pages: 4)
+212. [AD] l.euronews.com                           (clean: 36, ad: 18, pages: 2)
+213. [AD] lb.eu-1-id5-sync.com                     (clean: 0, ad: 42, pages: 1, name-hint)
+214. [AD] lbs.eu-1-id5-sync.com                    (clean: 0, ad: 42, pages: 1, name-hint)
+215. [AD] lobe.scv.public.sse-prod-eks-euw1.futureplc.engineering (clean: 0, ad: 36, pages: 2)
+216. [AD] log.rutube.ru                            (clean: 115, ad: 318, pages: 1)
+217. [AD] log.strm.yandex.ru                       (clean: 120, ad: 72, pages: 5)
+218. [AD] logs.adplay.ru                           (clean: 0, ad: 24, pages: 1)
+219. [AD] m.kombinat.digital                       (clean: 15, ad: 18, pages: 3)
+220. [AD] mab.chartbeat.com                        (clean: 0, ad: 48, pages: 4)
+221. [AD] maestro-ue1.tps.dv.tech                  (clean: 0, ad: 364, pages: 1, strong: 7)
+222. [AD] match.adsrvr.org                         (clean: 0, ad: 76, pages: 1, strong: 1, name-hint)
+223. [AD] match.deepintent.com                     (clean: 5, ad: 76, pages: 1, strong: 1, name-hint)
+224. [AD] match.new-programmatic.com               (clean: 25, ad: 96, pages: 7, name-hint)
+225. [AD] match.ohmy.bid                           (clean: 15, ad: 48, pages: 2, name-hint)
+226. [AD] match.prod.bidr.io                       (clean: 5, ad: 76, pages: 1, strong: 1, name-hint)
+227. [AD] match.qtarget.tech                       (clean: 15, ad: 48, pages: 3, name-hint)
+228. [AD] match.sharethrough.com                   (clean: 0, ad: 82, pages: 1, strong: 1, name-hint)
+229. [AD] match.targetrtb.com                      (clean: 10, ad: 42, pages: 2, name-hint)
+230. [AD] mc.acint.net                             (clean: 30, ad: 72, pages: 3)
+231. [AD] mc.webvisor.org                          (clean: 15, ad: 303, pages: 3)
+232. [AD] mc.yandex.com                            (clean: 3670, ad: 43051, pages: 49)
+233. [AD] mc.yandex.ru                             (clean: 655, ad: 9019, pages: 54)
+234. [AD] mdd.yandex.net                           (clean: 160, ad: 96, pages: 7)
+235. [AD] media-advcycle.imgsmail.ru               (clean: 0, ad: 24, pages: 2)
+236. [AD] media-sensor.mail.ru                     (clean: 48, ad: 24, pages: 2)
+237. [AD] media-stat.mail.ru                       (clean: 192, ad: 114, pages: 2, name-hint)
+238. [AD] mfx.mobilefuse.com                       (clean: 0, ad: 60, pages: 1, strong: 1)
+239. [AD] mn-tz.com                                (clean: 0, ad: 972, pages: 2)
+240. [AD] mpx.rambler.ru                           (clean: 92, ad: 160, pages: 1, strong: 4, группа x2)
+241. [AD] mpx2.rambler.ru                          (clean: 92, ad: 160, pages: 1, strong: 4, группа x2)
+242. [AD] mug.criteo.com                           (clean: 5, ad: 6, pages: 1)
+243. [AD] news.2xclick.ru                          (clean: 0, ad: 12, pages: 1)
+244. [AD] news.2xclock.com                         (clean: 0, ad: 24, pages: 2)
+245. [AD] news.gnezdo.ru                           (clean: 5, ad: 336, pages: 3)
+246. [AD] nrr.bidderstack.com                      (clean: 0, ad: 126, pages: 1)
+247. [AD] onetag-sys.com                           (clean: 195, ad: 1606, pages: 1, strong: 34)
+248. [AD] openfpcdn.io                             (clean: 0, ad: 81, pages: 3)
+249. [AD] openrtb.skcrtxr.com                      (clean: 0, ad: 498, pages: 3, strong: 9, name-hint)
+250. [AD] openrtb.tds.bid                          (clean: 5, ad: 76, pages: 1, strong: 1, name-hint)
+251. [AD] optiyield-data.opti-digital.com          (clean: 0, ad: 12, pages: 1)
+252. [AD] otclick-adv.ru                           (clean: 20, ad: 720, pages: 5, strong: 6, name-hint)
+253. [AD] pagead2.googlesyndication.com            (clean: 15, ad: 5673, pages: 16, strong: 89)
+254. [AD] pb.adriver.ru                            (clean: 0, ad: 2688, pages: 17)
+255. [AD] pbs-cs.yellowblue.io                     (clean: 0, ad: 52, pages: 1, strong: 1)
+256. [AD] pbs.alfasense.com                        (clean: 0, ad: 432, pages: 4)
+257. [AD] pbs.optidigital.com                      (clean: 5, ad: 122, pages: 1, strong: 2)
+258. [AD] pbs.yahoo.com                            (clean: 5, ad: 46, pages: 1, strong: 1)
+259. [AD] ping.chartbeat.net                       (clean: 70, ad: 60, pages: 7)
+260. [AD] pix.bumlam.com                           (clean: 15, ad: 18, pages: 3)
+261. [AD] pixel-sync.sitescout.com                 (clean: 0, ad: 82, pages: 1, strong: 1, name-hint)
+262. [AD] pixel.dsp.onetarget.ru                   (clean: 15, ad: 168, pages: 3, strong: 3, name-hint)
+263. [AD] pixel.rambler.ru                         (clean: 34, ad: 30, pages: 1, name-hint)
+264. [AD] pixel.rubiconproject.com                 (clean: 35, ad: 312, pages: 2, strong: 5, name-hint)
+265. [AD] pixel.tapad.com                          (clean: 15, ad: 168, pages: 1, strong: 3, name-hint)
+266. [AD] pmp.mxptint.net                          (clean: 0, ad: 20, pages: 1)
+267. [AD] pr.smi2.net                              (clean: 20, ad: 24, pages: 2)
+268. [AD] prebid.the-ozone-project.com             (clean: 0, ad: 298, pages: 1, strong: 4, name-hint)
+269. [AD] privacy-cs.mail.ru                       (clean: 1868, ad: 2400, pages: 30)
+270. [AD] prodmp.ru                                (clean: 5, ad: 6, pages: 1)
+271. [AD] profile.ad-tech.ru                       (clean: 0, ad: 66, pages: 3, name-hint)
+272. [AD] pub.doubleverify.com                     (clean: 0, ad: 75, pages: 1)
+273. [AD] pubads.g.doubleclick.net                 (clean: 5, ad: 46, pages: 1, strong: 1)
+274. [AD] px.adhigh.net                            (clean: 150, ad: 1488, pages: 10, strong: 30, name-hint)
+275. [AD] px.ads.linkedin.com                      (clean: 15, ad: 128, pages: 2, strong: 2, name-hint)
+276. [AD] px2.admon.pro                            (clean: 0, ad: 54, pages: 2, name-hint)
+277. [AD] r.clarity.ms                             (clean: 0, ad: 84, pages: 1)
+278. [AD] r.skimresources.com                      (clean: 20, ad: 12, pages: 1)
+279. [AD] r.ussp.io                                (clean: 0, ad: 348, pages: 3)
+280. [AD] rap.skcrtxr.com                          (clean: 0, ad: 40, pages: 2)
+281. [AD] rb.infox.ru                              (clean: 356, ad: 109, pages: 2, strong: 1)
+282. [AD] rcm-tr.rambler.ru                        (clean: 60, ad: 138, pages: 3)
+283. [AD] rcm.rambler.ru                           (clean: 24, ad: 18, pages: 2)
+284. [AD] redirect.frontend.weborama.fr            (clean: 5, ad: 6, pages: 1)
+285. [AD] region1.google-analytics.com             (clean: 0, ad: 994, pages: 5, strong: 4, name-hint)
+286. [AD] relap.io                                 (clean: 0, ad: 84, pages: 2)
+287. [AD] rm-script.dotmetrics.net                 (clean: 5, ad: 12, pages: 2)
+288. [AD] rr5---sn-aj5goc-5j.c.2mdn.net            (clean: 5, ad: 36, pages: 1)
+289. [AD] rs.mail.ru                               (clean: 1192, ad: 2360, pages: 2, strong: 59)
+290. [AD] rtb-adevents.tbank-online.com            (clean: 0, ad: 42, pages: 1, name-hint)
+291. [AD] rtb-dsp.gnezdo.ru                        (clean: 30, ad: 246, pages: 3, name-hint)
+292. [AD] rtb.adbustr.com                          (clean: 15, ad: 48, pages: 3, name-hint)
+293. [AD] rtb.adentifi.com                         (clean: 0, ad: 82, pages: 1, strong: 1, name-hint)
+294. [AD] rtb.adplay.ru                            (clean: 0, ad: 88, pages: 1, strong: 1, name-hint)
+295. [AD] rtb.dynotech.io                          (clean: 20, ad: 66, pages: 5, name-hint)
+296. [AD] rtb.fr3.eu.criteo.com                    (clean: 0, ad: 48, pages: 1, name-hint)
+297. [AD] rtb.gumgum.com                           (clean: 10, ad: 174, pages: 1, strong: 3, name-hint)
+298. [AD] rtb.mfadsrvr.com                         (clean: 20, ad: 214, pages: 1, strong: 4, name-hint)
+299. [AD] rtb.moe.video                            (clean: 415, ad: 528, pages: 3, name-hint)
+300. [AD] rtd-tm.everesttech.net                   (clean: 5, ad: 46, pages: 1, strong: 1)
+301. [AD] ru.viadata.store                         (clean: 0, ad: 12, pages: 1)
+302. [AD] rumcdn.geoedge.be                        (clean: 0, ad: 54, pages: 1)
+303. [AD] rutarget.ru                              (clean: 20, ad: 24, pages: 4)
+304. [AD] s.a-traffic.net                          (clean: 30, ad: 36, pages: 3)
+305. [AD] s.amazon-adsystem.com                    (clean: 60, ad: 464, pages: 1, strong: 9)
+306. [AD] s.seedtag.com                            (clean: 100, ad: 1348, pages: 1, strong: 28)
+307. [AD] s.suprion.ru                             (clean: 15, ad: 48, pages: 3)
+308. [AD] s.uuidksinc.net                          (clean: 60, ad: 72, pages: 3)
+309. [AD] s0.2mdn.net                              (clean: 75, ad: 248, pages: 4, strong: 2)
+310. [AD] s3.wi-fi.ru                              (clean: 5, ad: 182, pages: 3, strong: 2)
+311. [AD] s3sc.perfluence.net                      (clean: 5, ad: 6, pages: 1)
+312. [AD] sb.scorecardresearch.com                 (clean: 0, ad: 329, pages: 5, strong: 5)
+313. [AD] scripts.clarity.ms                       (clean: 0, ad: 27, pages: 1)
+314. [AD] scripts.opti-digital.com                 (clean: 0, ad: 93, pages: 2)
+315. [AD] scripts.webcontentassessor.com           (clean: 0, ad: 54, pages: 1)
+316. [AD] sdk.mrf.io                               (clean: 0, ad: 135, pages: 2)
+317. [AD] secretivesponge.com                      (clean: 0, ad: 51, pages: 1)
+318. [AD] secure-us.imrworldwide.com               (clean: 0, ad: 6, pages: 1)
+319. [AD] securepubads.g.doubleclick.net           (clean: 65, ad: 4084, pages: 14, strong: 70)
+320. [AD] simage2.pubmatic.com                     (clean: 5, ad: 718, pages: 1, strong: 13, группа x2)
+321. [AD] simage4.pubmatic.com                     (clean: 5, ad: 718, pages: 1, strong: 13, группа x2)
+322. [AD] sm.rtb.mts.ru                            (clean: 15, ad: 48, pages: 3, name-hint)
+323. [AD] smi2.net                                 (clean: 35, ad: 48, pages: 8)
+324. [AD] smi2.ru                                  (clean: 2712, ad: 4167, pages: 15)
+325. [AD] sommelier.futurehybrid.tech              (clean: 0, ad: 24, pages: 2)
+326. [AD] sp.linkssp.ru                            (clean: 105, ad: 558, pages: 5, name-hint)
+327. [AD] sp.ohmy.bid                              (clean: 0, ad: 324, pages: 4)
+328. [AD] sp.q-bid.ru                              (clean: 30, ad: 66, pages: 3, name-hint)
+329. [AD] sr.studiostack.com                       (clean: 0, ad: 27, pages: 1)
+330. [AD] ssbsync-global.smartadserver.com         (clean: 10, ad: 92, pages: 2, strong: 2)
+331. [AD] ssbsync.smartadserver.com                (clean: 5, ad: 6, pages: 1)
+332. [AD] ssp-rtb.sape.ru                          (clean: 20, ad: 2696, pages: 15, strong: 8, name-hint)
+333. [AD] ssp-statistics.dsp.nt.technology         (clean: 10, ad: 122, pages: 2, strong: 2, name-hint)
+334. [AD] ssp-statistics.ntsistema.ru              (clean: 15, ad: 168, pages: 3, strong: 3, name-hint)
+335. [AD] ssp.24smi.net                            (clean: 0, ad: 42, pages: 1, name-hint)
+336. [AD] ssp.adriver.ru                           (clean: 45, ad: 354, pages: 6, name-hint)
+337. [AD] ssp.advertronic.io                       (clean: 0, ad: 1206, pages: 3, name-hint)
+338. [AD] ssp.al-adtech.com                        (clean: 70, ad: 3402, pages: 8, strong: 39, name-hint)
+339. [AD] ssp.bestssp.com                          (clean: 15, ad: 48, pages: 3, name-hint)
+340. [AD] ssp.bidster.net                          (clean: 15, ad: 48, pages: 3, name-hint)
+341. [AD] ssp.bidvol.com                           (clean: 0, ad: 1538, pages: 5, strong: 29, name-hint)
+342. [AD] ssp.hbrd.io                              (clean: 0, ad: 42, pages: 1, name-hint)
+343. [AD] ssp.hybrid.ai                            (clean: 0, ad: 2466, pages: 9, strong: 12, name-hint)
+344. [AD] ssp.otm-r.com                            (clean: 0, ad: 3918, pages: 1, name-hint)
+345. [AD] ssp.rambler.ru                           (clean: 77, ad: 1206, pages: 3, группа x2, name-hint)
+346. [AD] ssp.rutube.ru                            (clean: 5, ad: 36, pages: 1, name-hint)
+347. [AD] ssp01.rambler.ru                         (clean: 77, ad: 1206, pages: 3, группа x2, name-hint)
+348. [AD] sst-irec.r-99.com                        (clean: 0, ad: 42, pages: 1)
+349. [AD] st.hbrd.io                               (clean: 0, ad: 148, pages: 1, strong: 1)
+350. [AD] st.top100.ru                             (clean: 0, ad: 756, pages: 4)
+351. [AD] stat.advideo.ru                          (clean: 5, ad: 36, pages: 1, name-hint)
+352. [AD] stat.media                               (clean: 0, ad: 108, pages: 4, name-hint)
+353. [AD] stat.tech.euronews.com                   (clean: 24, ad: 42, pages: 1, name-hint)
+354. [AD] statad.ru                                (clean: 5, ad: 36, pages: 1)
+355. [AD] static.a.mts.ru                          (clean: 0, ad: 54, pages: 2)
+356. [AD] static.admaster.cc                       (clean: 15, ad: 6, pages: 1)
+357. [AD] static.adsafeprotected.com               (clean: 0, ad: 54, pages: 2)
+358. [AD] static.bumlam.com                        (clean: 0, ad: 108, pages: 4)
+359. [AD] static.chartbeat.com                     (clean: 0, ad: 255, pages: 6)
+360. [AD] static.criteo.net                        (clean: 0, ad: 198, pages: 4, strong: 3)
+361. [AD] static.kimberlite.io                     (clean: 0, ad: 78, pages: 2)
+362. [AD] static.smi2.net                          (clean: 555, ad: 906, pages: 9, группа x9)
+363. [AD] static.terratraf.com                     (clean: 0, ad: 117, pages: 5)
+364. [AD] static1.smi2.net                         (clean: 555, ad: 906, pages: 7, группа x9)
+365. [AD] static2.smi2.net                         (clean: 555, ad: 906, pages: 8, группа x9)
+366. [AD] static2.tinkoffjournal.ru                (clean: 45, ad: 510, pages: 2)
+367. [AD] static3.smi2.net                         (clean: 555, ad: 906, pages: 3, группа x9)
+368. [AD] static4.smi2.net                         (clean: 555, ad: 906, pages: 7, группа x9)
+369. [AD] static5.smi2.net                         (clean: 555, ad: 906, pages: 6, группа x9)
+370. [AD] static6.smi2.net                         (clean: 555, ad: 906, pages: 6, группа x9)
+371. [AD] static7.smi2.net                         (clean: 555, ad: 906, pages: 6, группа x9)
+372. [AD] static8.smi2.net                         (clean: 555, ad: 906, pages: 1, группа x9)
+373. [AD] statika.mpsuadv.ru                       (clean: 0, ad: 126, pages: 2)
+374. [AD] statistics.adsource.pro                  (clean: 30, ad: 36, pages: 3)
+375. [AD] statistics.orbitatech.io                 (clean: 15, ad: 18, pages: 3)
+376. [AD] statmedia.ru                             (clean: 35, ad: 432, pages: 6)
+377. [AD] stats-collector.cxense.com               (clean: 0, ad: 170, pages: 1, strong: 1, name-hint)
+378. [AD] stats.g.doubleclick.net                  (clean: 0, ad: 366, pages: 8, name-hint)
+379. [AD] stats.vk-portal.net                      (clean: 0, ad: 114, pages: 2, name-hint)
+380. [AD] sync-amz.ads.yieldmo.com                 (clean: 5, ad: 76, pages: 1, strong: 1, name-hint)
+381. [AD] sync-tm.everesttech.net                  (clean: 10, ad: 182, pages: 1, strong: 3, name-hint)
+382. [AD] sync.1dmp.io                             (clean: 5, ad: 168, pages: 3, strong: 3, name-hint)
+383. [AD] sync.a-mo.net                            (clean: 5, ad: 76, pages: 1, strong: 1, name-hint)
+384. [AD] sync.adrtb.live                          (clean: 5, ad: 36, pages: 1, name-hint)
+385. [AD] sync.adsp.io                             (clean: 25, ad: 60, pages: 3, name-hint)
+386. [AD] sync.adspend.space                       (clean: 15, ad: 48, pages: 3, name-hint)
+387. [AD] sync.bumlam.com                          (clean: 20, ad: 138, pages: 5, name-hint)
+388. [AD] sync.cootlogix.com                       (clean: 50, ad: 42, pages: 1, name-hint)
+389. [AD] sync.crwdcntrl.net                       (clean: 10, ad: 122, pages: 1, strong: 2, name-hint)
+390. [AD] sync.dmp.otm-r.com                       (clean: 30, ad: 66, pages: 3, name-hint)
+391. [AD] sync.dvgroup.com                         (clean: 15, ad: 48, pages: 3, name-hint)
+392. [AD] sync.intentiq.com                        (clean: 5, ad: 36, pages: 1, name-hint)
+393. [AD] sync.ipredictive.com                     (clean: 0, ad: 82, pages: 1, strong: 1, name-hint)
+394. [AD] sync.odsp.net                            (clean: 15, ad: 48, pages: 3, name-hint)
+395. [AD] sync.opendsp.ru                          (clean: 20, ad: 54, pages: 2, name-hint)
+396. [AD] sync.openssp.net                         (clean: 10, ad: 42, pages: 2, name-hint)
+397. [AD] sync.p7cloud.net                         (clean: 5, ad: 36, pages: 1, name-hint)
+398. [AD] sync.programmatica.com                   (clean: 10, ad: 54, pages: 3, name-hint)
+399. [AD] sync.rambler.ru                          (clean: 164, ad: 174, pages: 8, name-hint)
+400. [AD] sync.rmdsp.ru                            (clean: 15, ad: 48, pages: 3, name-hint)
+401. [AD] sync.selfclick.pro                       (clean: 15, ad: 48, pages: 3, name-hint)
+402. [AD] sync.teads.tv                            (clean: 10, ad: 122, pages: 1, strong: 2, name-hint)
+403. [AD] sync.techdsp.ru                          (clean: 30, ad: 66, pages: 3, name-hint)
+404. [AD] sync.upravel.com                         (clean: 15, ad: 54, pages: 4, name-hint)
+405. [AD] sync.zentotem.net                        (clean: 15, ad: 48, pages: 3, name-hint)
+406. [AD] syncingbridge.com                        (clean: 5, ad: 46, pages: 1, strong: 1)
+407. [AD] sys.punchmedia.ru                        (clean: 0, ad: 36, pages: 3)
+408. [AD] t.dsp.abdm.ru                            (clean: 15, ad: 48, pages: 3, name-hint)
+409. [AD] tag.digitaltarget.ru                     (clean: 0, ad: 87, pages: 6)
+410. [AD] target.smi2.net                          (clean: 0, ad: 33, pages: 1)
+411. [AD] thrtle.com                               (clean: 0, ad: 6, pages: 1)
+412. [AD] tms.dmp.wi-fi.ru                         (clean: 5, ad: 48, pages: 3, name-hint)
+413. [AD] tns-counter.ru                           (clean: 40, ad: 1032, pages: 13, name-hint)
+414. [AD] token.rubiconproject.com                 (clean: 5, ad: 422, pages: 1, strong: 8)
+415. [AD] tomb.rabbitplant.com                     (clean: 5, ad: 150, pages: 2)
+416. [AD] tpc.googlesyndication.com                (clean: 15, ad: 938, pages: 4, strong: 14)
+417. [AD] tps-dn-ue1.doubleverify.com              (clean: 0, ad: 12, pages: 1)
+418. [AD] tps.doubleverify.com                     (clean: 0, ad: 201, pages: 1, strong: 3)
+419. [AD] tr.blismedia.com                         (clean: 0, ad: 52, pages: 1, strong: 1)
+420. [AD] tracenep-eu.admaster.cc                  (clean: 5, ad: 18, pages: 1)
+421. [AD] traffaret.com                            (clean: 15, ad: 18, pages: 3)
+422. [AD] trk.olnl.net                             (clean: 0, ad: 132, pages: 2)
+423. [AD] tru.am                                   (clean: 0, ad: 108, pages: 2)
+424. [AD] tube.buzzoola.com                        (clean: 0, ad: 66, pages: 3)
+425. [AD] u.openx.net                              (clean: 0, ad: 52, pages: 1, strong: 1)
+426. [AD] uid.bumlam.com                           (clean: 5, ad: 42, pages: 4)
+427. [AD] uid.ssp.bidvol.com                       (clean: 20, ad: 54, pages: 4, name-hint)
+428. [AD] uk-script.dotmetrics.net                 (clean: 5, ad: 120, pages: 2)
+429. [AD] ups.analytics.yahoo.com                  (clean: 5, ad: 76, pages: 1, strong: 1, name-hint)
+430. [AD] us-u.openx.net                           (clean: 25, ad: 230, pages: 3, strong: 5)
+431. [AD] user-sync.fwmrm.net                      (clean: 5, ad: 76, pages: 1, strong: 1, name-hint)
+432. [AD] usersync.gumgum.com                      (clean: 140, ad: 1378, pages: 1, strong: 29, name-hint)
+433. [AD] usr.undertone.com                        (clean: 10, ad: 12, pages: 1)
+434. [AD] ut.pubmatic.com                          (clean: 0, ad: 48, pages: 1)
+435. [AD] v7.mpsuadv.ru                            (clean: 5, ad: 32, pages: 1)
+436. [AD] vp.rambler.ru                            (clean: 0, ad: 75, pages: 2)
+437. [AD] vtrk.dv.tech                             (clean: 0, ad: 12, pages: 1)
+438. [AD] web-banner.ads.aps.amazon-adsystem.com   (clean: 0, ad: 54, pages: 1, name-hint)
+439. [AD] wf-ru-frontend.weborama-tech.ru          (clean: 0, ad: 12, pages: 1)
+440. [AD] widget.adplay.ru                         (clean: 0, ad: 27, pages: 1)
+441. [AD] widget.sparrow.ru                        (clean: 15, ad: 195, pages: 4)
+442. [AD] widget.svk-native.ru                     (clean: 20, ad: 24, pages: 1)
+443. [AD] worker.sttsmntz.ru                       (clean: 0, ad: 108, pages: 3)
+444. [AD] www.acint.net                            (clean: 35, ad: 42, pages: 2)
+445. [AD] www.clarity.ms                           (clean: 0, ad: 27, pages: 1)
+446. [AD] www.dianomi.com                          (clean: 30, ad: 257, pages: 1, strong: 2)
+447. [AD] www.google-analytics.com                 (clean: 0, ad: 1002, pages: 12, name-hint)
+448. [AD] www.googleadservices.com                 (clean: 0, ad: 112, pages: 1, strong: 2)
+449. [AD] www.tns-counter.ru                       (clean: 175, ad: 1659, pages: 14, name-hint)
+450. [AD] www.zeropartyforms.com                   (clean: 0, ad: 54, pages: 2)
+451. [AD] x.bidswitch.net                          (clean: 5, ad: 46, pages: 1, strong: 1)
+452. [AD] x01.aidata.io                            (clean: 30, ad: 156, pages: 5)
+453. [AD] yhb.p.otm-r.com                          (clean: 0, ad: 348, pages: 5)
+454. [AD] zdbb.net                                 (clean: 0, ad: 48, pages: 2)
 
-Итого в hosts.txt: 1790 доменов (с учётом прежних записей и схлопнутых хэш-поддоменов)
+Итого в hosts.txt: 1798 доменов (с учётом прежних записей и схлопнутых хэш-поддоменов)
 
 --- НА РУЧНОЙ РАЗБОР (НЕ заблокированы: похоже на рекламу, но блок может сломать сайт/плеер) ---
 Решение: реклама -> добавить в AD_APEX_BLACKLIST / EXTRA_BLACKLIST_PATTERNS (filters.py); легитимный -> оставить.
-01. [REVIEW] a.imgria.ru                              (clean: 10, ad: 198, pages: 2)
-02. [REVIEW] connect.facebook.net                     (clean: 0, ad: 162, pages: 2)
-03. [REVIEW] guce.yahoo.com                           (clean: 88, ad: 104, pages: 2, strong: 2)
-04. [REVIEW] r00.yaplakal.ru                          (clean: 75, ad: 90, pages: 1)
-05. [REVIEW] www.lampenwelt.de                        (clean: 10, ad: 12, pages: 1)
+01. [REVIEW] a.imgria.ru                              (clean: 15, ad: 198, pages: 2)
+02. [REVIEW] guce.yahoo.com                           (clean: 88, ad: 104, pages: 2, strong: 2)
+03. [REVIEW] r00.yaplakal.ru                          (clean: 80, ad: 96, pages: 1)
 
 --- НЕ ЗАБЛОКИРОВАНО В ЭТОМ ЗАПУСКЕ (недостаточно признаков рекламы; это не гарантия легитимности) ---
-01. [OK] 0.stg.html-load.com                      (clean: 0, ad: 12, pages: 1)
-02. [OK] 300.pravo.ru                             (clean: 286, ad: 46, pages: 1, strong: 1)
-03. [OK] 33432.ms.vk.ru                           (clean: 0, ad: 12, pages: 1)
-04. [OK] a-69243444-51-585-1d000d-000.pms.mail.ru (clean: 17, ad: 0, pages: 1)
-05. [OK] a.mt.ru                                  (clean: 0, ad: 24, pages: 1)
-06. [OK] a1.api.bbc.com                           (clean: 24, ad: 12, pages: 2)
-07. [OK] a4621041136.cdn.optimizely.com           (clean: 0, ad: 24, pages: 2)
-08. [OK] abt.s3.yandex.net                        (clean: 60, ad: 81, pages: 3)
-09. [OK] acapi.yahoo.com                          (clean: 128, ad: 12, pages: 2)
-10. [OK] aflt.market.yandex.ru                    (clean: 80, ad: 66, pages: 2)
-11. [OK] airedale.futurecdn.net                   (clean: 0, ad: 12, pages: 1)
-12. [OK] ajax.googleapis.com                      (clean: 80, ad: 84, pages: 4)
-13. [OK] alpha.mirtesen.ru                        (clean: 3458, ad: 216, pages: 2)
-14. [OK] analytics.google.com                     (clean: 0, ad: 660, pages: 8, name-hint)
-15. [OK] analytics.iportal.ru                     (clean: 0, ad: 3096, pages: 3, name-hint)
-16. [OK] api-common.tbank-online.com              (clean: 0, ad: 30, pages: 1)
-17. [OK] api.mindbox.ru                           (clean: 0, ad: 156, pages: 2)
-18. [OK] api.okcdn.ru                             (clean: 0, ad: 60, pages: 1)
-19. [OK] api.onesignal.com                        (clean: 120, ad: 60, pages: 2)
-20. [OK] api.retail.ru                            (clean: 204, ad: 54, pages: 2)
-21. [OK] api.t-j.ru                               (clean: 120, ad: 94, pages: 1, strong: 1)
-22. [OK] api.vedomosti.ru                         (clean: 168, ad: 48, pages: 1)
-23. [OK] api.vk.ru                                (clean: 0, ad: 12, pages: 1)
-24. [OK] api.vkvideo.ru                           (clean: 0, ad: 36, pages: 1)
-25. [OK] app.rbc.ru                               (clean: 12, ad: 6, pages: 1)
-26. [OK] apps.ign.com                             (clean: 34, ad: 0, pages: 2)
-27. [OK] assets-jpcust.jwpsrv.com                 (clean: 55, ad: 66, pages: 1)
-28. [OK] assets-prd.ignimgs.com                   (clean: 30, ad: 42, pages: 2)
-29. [OK] assets.adobedtm.com                      (clean: 0, ad: 162, pages: 2)
-30. [OK] assets.ign.com                           (clean: 132, ad: 66, pages: 1)
-31. [OK] assets1.ignimgs.com                      (clean: 30, ad: 12, pages: 1)
-32. [OK] atlas.rambler.ru                         (clean: 72, ad: 36, pages: 2)
-33. [OK] ats-wrapper.privacymanager.io            (clean: 0, ad: 27, pages: 1)
-34. [OK] auth.rambler.ru                          (clean: 82, ad: 18, pages: 1)
-35. [OK] autofill.yandex.ru                       (clean: 160, ad: 96, pages: 4)
-36. [OK] avatars.mds.yandex.net                   (clean: 1160, ad: 2286, pages: 24)
-37. [OK] back.tourdom.ru                          (clean: 34, ad: 0, pages: 1)
-38. [OK] banki.ru                                 (clean: 24, ad: 0, pages: 1)
-39. [OK] bazr.ru                                  (clean: 0, ad: 24, pages: 1)
-40. [OK] bl.rutube.ru                             (clean: 0, ad: 24, pages: 2)
-41. [OK] bordeaux.futurecdn.net                   (clean: 0, ad: 405, pages: 1)
-42. [OK] buy-eu.piano.io                          (clean: 0, ad: 24, pages: 2)
-43. [OK] c.pravo.ru                               (clean: 99, ad: 24, pages: 2)
-44. [OK] c2-eu.piano.io                           (clean: 0, ad: 24, pages: 2)
-45. [OK] cdn-s01.rambler.ru                       (clean: 24, ad: 120, pages: 5)
-46. [OK] cdn-store.rambler.ru                     (clean: 17, ad: 0, pages: 1)
-47. [OK] cdn.banki.ru                             (clean: 4559, ad: 1332, pages: 2)
-48. [OK] cdn.bazr.ru                              (clean: 5, ad: 135, pages: 1)
-49. [OK] cdn.cookielaw.org                        (clean: 0, ad: 84, pages: 2)
-50. [OK] cdn.dp.ru                                (clean: 17, ad: 0, pages: 1)
-51. [OK] cdn.fishki.net                           (clean: 63, ad: 0, pages: 2)
-52. [OK] cdn.forbes.ru                            (clean: 1432, ad: 648, pages: 1)
-53. [OK] cdn.hsmedia.ru                           (clean: 18090, ad: 13284, pages: 5)
-54. [OK] cdn.iportal.ru                           (clean: 225, ad: 54, pages: 3)
-55. [OK] cdn.iz.ru                                (clean: 1520, ad: 72, pages: 1)
-56. [OK] cdn.jsdelivr.net                         (clean: 0, ad: 39, pages: 2)
-57. [OK] cdn.jwplayer.com                         (clean: 0, ad: 120, pages: 1)
-58. [OK] cdn.mos.cms.futurecdn.net                (clean: 905, ad: 1086, pages: 2)
-59. [OK] cdn.onesignal.com                        (clean: 80, ad: 108, pages: 2)
-60. [OK] cdn.optimizely.com                       (clean: 0, ad: 78, pages: 2)
-61. [OK] cdn.privacy-mgmt.com                     (clean: 0, ad: 324, pages: 2)
-62. [OK] cdn.t-static.ru                          (clean: 5, ad: 186, pages: 2)
-63. [OK] cdn.tinypass.com                         (clean: 0, ad: 42, pages: 2)
-64. [OK] cdn.tourprom.ru                          (clean: 240, ad: 0, pages: 1)
-65. [OK] cdn.uxfeedback.ru                        (clean: 0, ad: 24, pages: 2)
-66. [OK] cdn.viafoura.net                         (clean: 0, ad: 132, pages: 2)
-67. [OK] cdn.viqeo.tv                             (clean: 15, ad: 60, pages: 5)
-68. [OK] cdn.ziffstatic.com                       (clean: 50, ad: 425, pages: 2, strong: 2)
-69. [OK] cdn10.vedomosti.ru                       (clean: 2530, ad: 660, pages: 1, группа x3)
-70. [OK] cdn20.vedomosti.ru                       (clean: 2530, ad: 660, pages: 1, группа x3)
-71. [OK] cdn5.vedomosti.ru                        (clean: 2530, ad: 660, pages: 1, группа x3)
-72. [OK] cdnjs.cloudflare.com                     (clean: 0, ad: 69, pages: 3)
-73. [OK] cfg.tbank-online.com                     (clean: 0, ad: 18, pages: 1)
-74. [OK] champagne.futurecdn.net                  (clean: 0, ad: 27, pages: 1)
-75. [OK] code.createjs.com                        (clean: 0, ad: 21, pages: 1)
-76. [OK] code.jquery.com                          (clean: 0, ad: 42, pages: 2)
-77. [OK] comm.cnews.ru                            (clean: 58, ad: 12, pages: 1)
-78. [OK] connect.ok.ru                            (clean: 0, ad: 24, pages: 2)
-79. [OK] consent.cmp.oath.com                     (clean: 0, ad: 42, pages: 2)
-80. [OK] content.jwplatform.com                   (clean: 0, ad: 54, pages: 1)
-81. [OK] counter.yadro.ru                         (clean: 225, ad: 1758, pages: 35, name-hint)
-82. [OK] cp.mt.ru                                 (clean: 0, ad: 39, pages: 2)
-83. [OK] cs.pikabu.ru                             (clean: 1924, ad: 372, pages: 2, группа x10)
-84. [OK] cs13.pikabu.ru                           (clean: 1924, ad: 372, pages: 2, группа x10)
-85. [OK] cs15.pikabu.ru                           (clean: 1924, ad: 372, pages: 1, группа x10)
-86. [OK] cs16.pikabu.ru                           (clean: 1924, ad: 372, pages: 2, группа x10)
-87. [OK] cs17.pikabu.ru                           (clean: 1924, ad: 372, pages: 2, группа x10)
-88. [OK] cs18.pikabu.ru                           (clean: 1924, ad: 372, pages: 1, группа x10)
-89. [OK] cs19.pikabu.ru                           (clean: 1924, ad: 372, pages: 1, группа x10)
-90. [OK] cs3.pikabu.ru                            (clean: 1924, ad: 372, pages: 2, группа x10)
-91. [OK] cs45.pikabu.ru                           (clean: 1924, ad: 372, pages: 2, группа x10)
-92. [OK] cs8.pikabu.ru                            (clean: 1924, ad: 372, pages: 1, группа x10)
-93. [OK] css.yuga.ru                              (clean: 218, ad: 0, pages: 2)
-94. [OK] developers.rambler.ru                    (clean: 12, ad: 6, pages: 1)
-95. [OK] did.tech.euronews.com                    (clean: 120, ad: 60, pages: 2)
-96. [OK] dumpster.cdn.sports.ru                   (clean: 296, ad: 24, pages: 2)
-97. [OK] ec.yimg.com                              (clean: 0, ad: 270, pages: 2)
-98. [OK] edge-upvideo.rbc.ru                      (clean: 12, ad: 0, pages: 1)
-99. [OK] edge.api.brightcove.com                  (clean: 0, ad: 12, pages: 1)
-100. [OK] embeds.rambler.ru                        (clean: 94, ad: 234, pages: 1)
-101. [OK] emp.bbc.co.uk                            (clean: 20, ad: 27, pages: 1)
-102. [OK] emp.bbci.co.uk                           (clean: 60, ad: 69, pages: 2)
-103. [OK] entitlements.jwplayer.com                (clean: 0, ad: 12, pages: 1)
-104. [OK] fastly-signed-us-east-1-prod.brightcovecdn.com (clean: 0, ad: 204, pages: 1)
-105. [OK] favicon.yandex.net                       (clean: 745, ad: 210, pages: 10)
-106. [OK] fcpe.beeline.ru                          (clean: 25, ad: 30, pages: 5)
-107. [OK] feeds.kommersant.ru                      (clean: 34, ad: 60, pages: 2)
-108. [OK] fh-118116076e9a4c2a96a99fbb70bea2a0.ecs.us-west-2.on.aws (clean: 0, ad: 48, pages: 2)
-109. [OK] filearchive.cnews.ru                     (clean: 879, ad: 0, pages: 2)
-110. [OK] files.1mi.media                          (clean: 175, ad: 702, pages: 1)
-111. [OK] finance.mail.ru                          (clean: 338, ad: 78, pages: 2)
-112. [OK] firebaseinstallations.googleapis.com     (clean: 80, ad: 36, pages: 2)
-113. [OK] fishki.net                               (clean: 759, ad: 30, pages: 2)
-114. [OK] fonts.googleapis.com                     (clean: 750, ad: 132, pages: 10)
-115. [OK] fonts.gstatic.com                        (clean: 240, ad: 96, pages: 6)
-116. [OK] forms.ign.com                            (clean: 60, ad: 24, pages: 1)
-117. [OK] freyr.futurecdn.net                      (clean: 0, ad: 42, pages: 2)
-118. [OK] g.ign.com                                (clean: 24, ad: 12, pages: 2)
-119. [OK] geo.privacymanager.io                    (clean: 0, ad: 36, pages: 1)
-120. [OK] geo.yahoo.com                            (clean: 120, ad: 360, pages: 2)
-121. [OK] geolocation.onetrust.com                 (clean: 0, ad: 12, pages: 1)
-122. [OK] gn-web-assets.api.bbc.com                (clean: 34, ad: 0, pages: 2)
-123. [OK] hlsvod.rambler.eaglecdn.com              (clean: 0, ad: 744, pages: 4)
-124. [OK] ia.box                                   (clean: 5, ad: 6, pages: 1)
-125. [OK] ichef.bbci.co.uk                         (clean: 100, ad: 24, pages: 2)
-126. [OK] id.sber.ru                               (clean: 0, ad: 162, pages: 3)
-127. [OK] id.tbank.ru                              (clean: 0, ad: 30, pages: 1)
-128. [OK] im2.kommersant.ru                        (clean: 2889, ad: 1324, pages: 2, strong: 4)
-129. [OK] image.sendsay.ru                         (clean: 0, ad: 27, pages: 1)
-130. [OK] images.euronews.com                      (clean: 272, ad: 0, pages: 2)
-131. [OK] images.fie.futurecdn.net                 (clean: 10, ad: 12, pages: 1)
-132. [OK] img.gazeta.press                         (clean: 170, ad: 0, pages: 2)
-133. [OK] img.gazeta.ru                            (clean: 170, ad: 0, pages: 2)
-134. [OK] img.imgsmail.ru                          (clean: 0, ad: 27, pages: 1)
-135. [OK] img.yuga.ru                              (clean: 58, ad: 0, pages: 2)
-136. [OK] imgredirect.rambler.ru                   (clean: 12, ad: 6, pages: 1)
-137. [OK] imgs2.imgsmail.ru                        (clean: 200, ad: 96, pages: 2)
-138. [OK] imgserve.rambler.ru                      (clean: 24, ad: 168, pages: 5)
-139. [OK] imgstats.rambler.ru                      (clean: 34, ad: 0, pages: 1)
-140. [OK] informer.yandex.ru                       (clean: 100, ad: 24, pages: 4)
-141. [OK] irecommend.ru                            (clean: 24, ad: 0, pages: 2)
-142. [OK] iv.okcdn.ru                              (clean: 0, ad: 12, pages: 1)
-143. [OK] iz.ru                                    (clean: 235, ad: 12, pages: 2)
-144. [OK] jay.vedomosti.ru                         (clean: 48, ad: 12, pages: 1)
-145. [OK] js.hostingradio.ru                       (clean: 0, ad: 27, pages: 1)
-146. [OK] js.yuga.ru                               (clean: 432, ad: 60, pages: 2)
-147. [OK] jsapi.login.yahoo.com                    (clean: 128, ad: 12, pages: 2)
-148. [OK] kp.ru                                    (clean: 24, ad: 0, pages: 1)
-149. [OK] lenta.ru                                 (clean: 36, ad: 0, pages: 2)
-150. [OK] loc.yahoo.com                            (clean: 128, ad: 12, pages: 2)
-151. [OK] login.vk.com                             (clean: 0, ad: 12, pages: 1)
-152. [OK] login.vk.ru                              (clean: 0, ad: 12, pages: 1)
-153. [OK] logx.optimizely.com                      (clean: 0, ad: 24, pages: 2)
-154. [OK] m.media-amazon.com                       (clean: 40, ad: 48, pages: 1)
-155. [OK] mail.rambler.ru                          (clean: 24, ad: 6, pages: 1)
-156. [OK] manifest.prod.boltdns.net                (clean: 0, ad: 120, pages: 1)
-157. [OK] marketingplatform.google.com             (clean: 5, ad: 6, pages: 1)
-158. [OK] mcdn.imgsmail.ru                         (clean: 30, ad: 54, pages: 2)
-159. [OK] media-poll.mail.ru                       (clean: 36, ad: 18, pages: 1)
-160. [OK] media-trend.mail.ru                      (clean: 144, ad: 60, pages: 1)
-161. [OK] media.ixbt.com                           (clean: 541, ad: 40, pages: 2, strong: 1)
-162. [OK] media.ixbt.video                         (clean: 30, ad: 36, pages: 2)
-163. [OK] media.sketchfab.com                      (clean: 15, ad: 18, pages: 1)
-164. [OK] medvejiyugol.mirtesen.ru                 (clean: 101, ad: 30, pages: 1)
-165. [OK] meta.hostingradio.ru                     (clean: 0, ad: 24, pages: 1)
-166. [OK] metrics.brightcove.com                   (clean: 40, ad: 56, pages: 1, name-hint)
-167. [OK] mirtesen.ru                              (clean: 85, ad: 24, pages: 4)
-168. [OK] mollusk.apis.ign.com                     (clean: 108, ad: 30, pages: 2)
-169. [OK] ms.vkvideo.ru                            (clean: 0, ad: 12, pages: 1)
-170. [OK] mtdata.ru                                (clean: 10, ad: 12, pages: 1)
-171. [OK] mybbc-analytics.files.bbci.co.uk         (clean: 0, ad: 396, pages: 2, name-hint)
-172. [OK] n1s1.hsmedia.ru                          (clean: 2225, ad: 758, pages: 5, strong: 5)
-173. [OK] news.google.com                          (clean: 0, ad: 75, pages: 3)
-174. [OK] news.mirtesen.ru                         (clean: 396, ad: 96, pages: 2)
-175. [OK] news.rambler.ru                          (clean: 1952, ad: 66, pages: 2)
-176. [OK] news.store.rambler.ru                    (clean: 68, ad: 0, pages: 1)
-177. [OK] nexus-gateway-prod.media.yahoo.com       (clean: 256, ad: 30, pages: 2)
-178. [OK] ngs.ru                                   (clean: 152, ad: 30, pages: 2)
-179. [OK] notifications.viafoura.co                (clean: 0, ad: 24, pages: 2)
-180. [OK] opis-cdn.tinkoffjournal.ru               (clean: 90, ad: 168, pages: 2)
-181. [OK] ostrich.vedomosti.ru                     (clean: 60, ad: 24, pages: 1)
-182. [OK] otzovik.com                              (clean: 24, ad: 0, pages: 2)
-183. [OK] oyster.ignimgs.com                       (clean: 515, ad: 618, pages: 2)
-184. [OK] photobooth.cdn.sports.ru                 (clean: 442, ad: 0, pages: 2)
-185. [OK] pic.rtbcdn.ru                            (clean: 5, ad: 6, pages: 1)
-186. [OK] pikabu.ru                                (clean: 202, ad: 132, pages: 2)
-187. [OK] platform.twitter.com                     (clean: 0, ad: 177, pages: 4)
-188. [OK] player.mt.ru                             (clean: 0, ad: 105, pages: 4)
-189. [OK] polls-media.t-static.ru                  (clean: 0, ad: 39, pages: 1)
-190. [OK] polls.mirtesen.ru                        (clean: 48, ad: 12, pages: 2)
-191. [OK] polls.tbank.ru                           (clean: 0, ad: 18, pages: 1)
-192. [OK] portal.mail.ru                           (clean: 24, ad: 12, pages: 1)
-193. [OK] pp.userapi.com                           (clean: 25, ad: 6, pages: 1)
-194. [OK] pravo.ru                                 (clean: 359, ad: 40, pages: 2, strong: 1)
-195. [OK] prd.jwpltx.com                           (clean: 170, ad: 42, pages: 1)
-196. [OK] probe.mddc.t-j.ru                        (clean: 24, ad: 12, pages: 2)
-197. [OK] quotiq.ru                                (clean: 60, ad: 129, pages: 2)
-198. [OK] r.mradx.net                              (clean: 130, ad: 489, pages: 3)
-199. [OK] r.mt.ru                                  (clean: 65, ad: 78, pages: 1, группа x5)
-200. [OK] r.mtdata.ru                              (clean: 15, ad: 18, pages: 2)
-201. [OK] r1.mt.ru                                 (clean: 65, ad: 78, pages: 2, группа x5)
-202. [OK] r3.mt.ru                                 (clean: 65, ad: 78, pages: 1, группа x5)
-203. [OK] r4.mt.ru                                 (clean: 65, ad: 78, pages: 1, группа x5)
-204. [OK] r5.mt.ru                                 (clean: 65, ad: 78, pages: 1, группа x5)
-205. [OK] rcmjs.rambler.ru                         (clean: 65, ad: 108, pages: 5)
-206. [OK] region1.analytics.google.com             (clean: 0, ad: 72, pages: 1, name-hint)
-207. [OK] resizer.mail.ru                          (clean: 51, ad: 0, pages: 2)
-208. [OK] ria.ru                                   (clean: 154, ad: 128, pages: 2, strong: 2)
-209. [OK] rozetked.me                              (clean: 1599, ad: 36, pages: 2)
-210. [OK] rutube.ru                                (clean: 0, ad: 84, pages: 2)
-211. [OK] s-cs.rmp.rakuten.com                     (clean: 5, ad: 18, pages: 3)
-212. [OK] s.rbk.ru                                 (clean: 410, ad: 2184, pages: 2, группа x2)
-213. [OK] s.yimg.com                               (clean: 45, ad: 846, pages: 2)
-214. [OK] s0.rbk.ru                                (clean: 410, ad: 2184, pages: 2, группа x2)
-215. [OK] s01.stc.yc.kpcdn.net                     (clean: 100, ad: 338, pages: 1, группа x6)
-216. [OK] s01.yapfiles.ru                          (clean: 40, ad: 48, pages: 2, группа x2)
-217. [OK] s02.api.yc.kpcdn.net                     (clean: 0, ad: 36, pages: 1)
-218. [OK] s02.yapfiles.ru                          (clean: 40, ad: 48, pages: 1, группа x2)
-219. [OK] s09.stc.yc.kpcdn.net                     (clean: 100, ad: 338, pages: 1, группа x6)
-220. [OK] s10.stc.yc.kpcdn.net                     (clean: 100, ad: 338, pages: 1, группа x6)
-221. [OK] s13.stc.yc.kpcdn.net                     (clean: 100, ad: 338, pages: 1, группа x6)
-222. [OK] s15.stc.yc.kpcdn.net                     (clean: 100, ad: 338, pages: 1, группа x6)
-223. [OK] s16.stc.yc.kpcdn.net                     (clean: 100, ad: 338, pages: 1, группа x6)
-224. [OK] s3-cdn.iportal.ru                        (clean: 15, ad: 210, pages: 5)
-225. [OK] salam-de-rasc-87.rtbcdn.ru               (clean: 0, ad: 1152, pages: 2)
-226. [OK] sdk-api.apptracer.ru                     (clean: 0, ad: 54, pages: 1)
-227. [OK] search-api.fie.futurecdn.net             (clean: 20, ad: 12, pages: 2)
-228. [OK] sendsay.ru                               (clean: 0, ad: 12, pages: 1)
-229. [OK] senoval-master.cdn.sports.ru             (clean: 312, ad: 156, pages: 2)
-230. [OK] senoval.cdn.sports.ru                    (clean: 3634, ad: 168, pages: 2)
-231. [OK] sentry-saas.rambler-co.ru                (clean: 0, ad: 72, pages: 5)
-232. [OK] sentry.io                                (clean: 0, ad: 60, pages: 3)
-233. [OK] service.pravo.ru                         (clean: 24, ad: 92, pages: 2, strong: 2)
-234. [OK] sf16-website-login.neutral.ttwstatic.com (clean: 0, ad: 180, pages: 3)
-235. [OK] site.yandex.net                          (clean: 120, ad: 162, pages: 2)
-236. [OK] sketchfab.com                            (clean: 5, ad: 30, pages: 1)
-237. [OK] slice.vanilla.futurecdn.net              (clean: 0, ad: 54, pages: 2)
-238. [OK] smartcaptcha.yandexcloud.net             (clean: 0, ad: 453, pages: 2)
-239. [OK] snippets.1mi.media                       (clean: 20, ad: 24, pages: 1)
-240. [OK] special.interfax.ru                      (clean: 17, ad: 0, pages: 1)
-241. [OK] ssl.p.jwpcdn.com                         (clean: 0, ad: 162, pages: 1)
-242. [OK] sso-forms-prod.t-static.ru               (clean: 0, ad: 27, pages: 1)
-243. [OK] st.vkvideo.ru                            (clean: 30, ad: 201, pages: 1)
-244. [OK] st1-24.vk.ru                             (clean: 135, ad: 684, pages: 1)
-245. [OK] static.bbci.co.uk                        (clean: 40, ad: 42, pages: 2)
-246. [OK] static.cnews.ru                          (clean: 270, ad: 0, pages: 2)
-247. [OK] static.eaglecdn.com                      (clean: 185, ad: 294, pages: 4)
-248. [OK] static.euronews.com                      (clean: 34, ad: 0, pages: 2)
-249. [OK] static.files.bbci.co.uk                  (clean: 1925, ad: 1674, pages: 2)
-250. [OK] static.gazeta.ru                         (clean: 1789, ad: 1009, pages: 4, strong: 4)
-251. [OK] static.mtml.ru                           (clean: 190, ad: 288, pages: 2)
-252. [OK] static.rambler.ru                        (clean: 1302, ad: 192, pages: 5)
-253. [OK] static.rutube.ru                         (clean: 120, ad: 188, pages: 2)
-254. [OK] static.sketchfab.com                     (clean: 50, ad: 630, pages: 1)
-255. [OK] static4.banki.ru                         (clean: 34, ad: 0, pages: 1)
-256. [OK] stats.mos.ru                             (clean: 20, ad: 60, pages: 5, name-hint)
-257. [OK] stg.html-load.com                        (clean: 0, ad: 21, pages: 1)
-258. [OK] storage.pravo.ru                         (clean: 442, ad: 0, pages: 2)
-259. [OK] sun1-19.userapi.com                      (clean: 375, ad: 90, pages: 1, группа x13)
-260. [OK] sun1-20.userapi.com                      (clean: 375, ad: 90, pages: 1, группа x13)
-261. [OK] sun1-23.userapi.com                      (clean: 375, ad: 90, pages: 1, группа x13)
-262. [OK] sun1-24.userapi.com                      (clean: 375, ad: 90, pages: 1, группа x13)
-263. [OK] sun1-26.userapi.com                      (clean: 375, ad: 90, pages: 1, группа x13)
-264. [OK] sun1-27.userapi.com                      (clean: 375, ad: 90, pages: 1, группа x13)
-265. [OK] sun1-29.userapi.com                      (clean: 375, ad: 90, pages: 1, группа x13)
-266. [OK] sun1-30.userapi.com                      (clean: 375, ad: 90, pages: 1, группа x13)
-267. [OK] sun1-57.userapi.com                      (clean: 375, ad: 90, pages: 1, группа x13)
-268. [OK] sun1-83.userapi.com                      (clean: 375, ad: 90, pages: 1, группа x13)
-269. [OK] sun1-86.userapi.com                      (clean: 375, ad: 90, pages: 1, группа x13)
-270. [OK] sun1-87.userapi.com                      (clean: 375, ad: 90, pages: 1, группа x13)
-271. [OK] sun1-96.userapi.com                      (clean: 375, ad: 90, pages: 1, группа x13)
-272. [OK] sun9-54.userapi.com                      (clean: 100, ad: 24, pages: 1, группа x4)
-273. [OK] sun9-6.userapi.com                       (clean: 100, ad: 24, pages: 1, группа x4)
-274. [OK] sun9-65.userapi.com                      (clean: 100, ad: 24, pages: 1, группа x4)
-275. [OK] sun9-8.userapi.com                       (clean: 100, ad: 24, pages: 1, группа x4)
-276. [OK] swft.vedomosti.ru                        (clean: 120, ad: 30, pages: 1)
-277. [OK] sync.inmobi.com                          (clean: 5, ad: 76, pages: 1, strong: 1, name-hint)
-278. [OK] syndication.twitter.com                  (clean: 5, ad: 54, pages: 4)
-279. [OK] t-j.ru                                   (clean: 72, ad: 12, pages: 2)
-280. [OK] t.sports.ru                              (clean: 696, ad: 480, pages: 4)
-281. [OK] templates.cds.yahoo.com                  (clean: 128, ad: 12, pages: 2)
-282. [OK] temydnya.mirtesen.ru                     (clean: 229, ad: 30, pages: 1)
-283. [OK] tivan.video.yahoo.com                    (clean: 512, ad: 60, pages: 1)
-284. [OK] tj-static2-origin.t-static.ru            (clean: 1120, ad: 2946, pages: 2)
-285. [OK] tn.fishki.net                            (clean: 1465, ad: 0, pages: 2)
-286. [OK] top-fwz1.mail.ru                         (clean: 490, ad: 3762, pages: 33)
-287. [OK] tourprom.ru                              (clean: 12, ad: 0, pages: 1)
-288. [OK] trafffgen.rambler.ru                     (clean: 12, ad: 0, pages: 1)
-289. [OK] tyrion.viafoura.co                       (clean: 0, ad: 84, pages: 2)
-290. [OK] uaas.yandex.ru                           (clean: 100, ad: 60, pages: 3)
-291. [OK] udc.yahoo.com                            (clean: 512, ad: 96, pages: 2)
-292. [OK] unpkg.com                                (clean: 0, ad: 21, pages: 1)
-293. [OK] vanilla.futurecdn.net                    (clean: 350, ad: 459, pages: 2)
-294. [OK] vd402.okcdn.ru                           (clean: 20, ad: 24, pages: 1, группа x3)
-295. [OK] vd532.okcdn.ru                           (clean: 20, ad: 24, pages: 1, группа x3)
-296. [OK] vd647.okcdn.ru                           (clean: 20, ad: 24, pages: 1, группа x3)
-297. [OK] vedomosti.ru                             (clean: 12, ad: 0, pages: 1)
-298. [OK] video-api.yql.yahoo.com                  (clean: 352, ad: 66, pages: 1)
-299. [OK] videos-cloudfront-usp.jwpsrv.com         (clean: 0, ad: 24, pages: 1)
-300. [OK] visor.sberbank.ru                        (clean: 10, ad: 72, pages: 5)
-301. [OK] vk.com                                   (clean: 35, ad: 2538, pages: 10)
-302. [OK] vk.ru                                    (clean: 0, ad: 21, pages: 1)
-303. [OK] vkvd640.okcdn.ru                         (clean: 0, ad: 180, pages: 1)
-304. [OK] vkvideo.ru                               (clean: 5, ad: 6, pages: 1)
-305. [OK] weather.rambler.ru                       (clean: 12, ad: 6, pages: 1)
-306. [OK] web-cdn.api.bbci.co.uk                   (clean: 20, ad: 12, pages: 1)
-307. [OK] web-static.mindbox.ru                    (clean: 0, ad: 54, pages: 2)
-308. [OK] webasr.yandex.net                        (clean: 50, ad: 12, pages: 1)
-309. [OK] www.banki.ru                             (clean: 399, ad: 202, pages: 2, strong: 1)
-310. [OK] www.bbc.co.uk                            (clean: 40, ad: 24, pages: 2)
-311. [OK] www.bbc.com                              (clean: 24, ad: 0, pages: 2)
-312. [OK] www.cnews.ru                             (clean: 1211, ad: 24, pages: 2)
-313. [OK] www.dp.ru                                (clean: 1340, ad: 210, pages: 2)
-314. [OK] www.e1.ru                                (clean: 154, ad: 42, pages: 2)
-315. [OK] www.euronews.com                         (clean: 2255, ad: 780, pages: 2)
-316. [OK] www.facebook.com                         (clean: 10, ad: 24, pages: 2)
-317. [OK] www.fontanka.ru                          (clean: 58, ad: 0, pages: 2)
-318. [OK] www.forbes.ru                            (clean: 1443, ad: 684, pages: 1)
-319. [OK] www.gazeta.press                         (clean: 522, ad: 222, pages: 4)
-320. [OK] www.gazeta.ru                            (clean: 606, ad: 240, pages: 2)
-321. [OK] www.google.ca                            (clean: 5, ad: 92, pages: 2, strong: 2)
-322. [OK] www.google.co.il                         (clean: 5, ad: 46, pages: 1, strong: 1)
-323. [OK] www.google.com                           (clean: 10, ad: 642, pages: 8, strong: 9)
-324. [OK] www.google.es                            (clean: 5, ad: 46, pages: 1, strong: 1)
-325. [OK] www.googletagmanager.com                 (clean: 10, ad: 1215, pages: 22)
-326. [OK] www.gstatic.com                          (clean: 0, ad: 216, pages: 4)
-327. [OK] www.ign.com                              (clean: 24, ad: 0, pages: 2)
-328. [OK] www.infox.ru                             (clean: 1442, ad: 0, pages: 2)
-329. [OK] www.instagram.com                        (clean: 0, ad: 21, pages: 1)
-330. [OK] www.interfax.ru                          (clean: 1585, ad: 12, pages: 2)
-331. [OK] www.ixbt.com                             (clean: 1547, ad: 368, pages: 2, strong: 2)
-332. [OK] www.kommersant.ru                        (clean: 94, ad: 18, pages: 2)
-333. [OK] www.kp.ru                                (clean: 41, ad: 12, pages: 1)
-334. [OK] www.mk.ru                                (clean: 63, ad: 0, pages: 1)
-335. [OK] www.rambler.ru                           (clean: 36, ad: 18, pages: 1)
-336. [OK] www.rbc.ru                               (clean: 228, ad: 102, pages: 2)
-337. [OK] www.retail.ru                            (clean: 4995, ad: 1602, pages: 2)
-338. [OK] www.rosbalt.ru                           (clean: 72, ad: 18, pages: 2)
-339. [OK] www.sports.ru                            (clean: 492, ad: 306, pages: 4)
-340. [OK] www.tbank.ru                             (clean: 0, ad: 24, pages: 1)
-341. [OK] www.techradar.com                        (clean: 1964, ad: 840, pages: 2, strong: 3)
-342. [OK] www.temu.com                             (clean: 5, ad: 46, pages: 1, strong: 1)
-343. [OK] www.tourdom.ru                           (clean: 2235, ad: 180, pages: 2)
-344. [OK] www.tourprom.ru                          (clean: 483, ad: 66, pages: 1)
-345. [OK] www.travelpayouts.com                    (clean: 0, ad: 24, pages: 2)
-346. [OK] www.vedomosti.ru                         (clean: 36, ad: 0, pages: 2)
-347. [OK] www.yahoo.com                            (clean: 5046, ad: 90, pages: 2)
-348. [OK] www.yandex.ru                            (clean: 20, ad: 144, pages: 4)
-349. [OK] www.yapfiles.ru                          (clean: 20, ad: 24, pages: 2)
-350. [OK] www.yaplakal.com                         (clean: 1719, ad: 0, pages: 2)
-351. [OK] www.yuga.ru                              (clean: 313, ad: 0, pages: 2)
-352. [OK] xray.mail.ru                             (clean: 84, ad: 42, pages: 2)
-353. [OK] yandex.ru                                (clean: 2990, ad: 30018, pages: 52, strong: 181)
-354. [OK] yastatic.net                             (clean: 240, ad: 20412, pages: 50)
-355. [OK] zoom.cnews.ru                            (clean: 602, ad: 0, pages: 1)
+01. [OK] 33432.ms.vk.ru                           (clean: 0, ad: 12, pages: 1)
+02. [OK] a-69243735-51-62-1d000d-000.pms.mail.ru  (clean: 17, ad: 0, pages: 1)
+03. [OK] a-73564516-6-422-1d000d-000.pms.mail.ru  (clean: 17, ad: 0, pages: 1)
+04. [OK] a1.api.bbc.com                           (clean: 24, ad: 12, pages: 1)
+05. [OK] a4621041136.cdn.optimizely.com           (clean: 0, ad: 12, pages: 1)
+06. [OK] abt.s3.yandex.net                        (clean: 60, ad: 81, pages: 3)
+07. [OK] acapi.yahoo.com                          (clean: 192, ad: 18, pages: 2)
+08. [OK] aflt.market.yandex.ru                    (clean: 80, ad: 66, pages: 2)
+09. [OK] agent.lenta.ru                           (clean: 12, ad: 6, pages: 1)
+10. [OK] ajax.googleapis.com                      (clean: 80, ad: 84, pages: 4)
+11. [OK] analytics.google.com                     (clean: 0, ad: 198, pages: 4, name-hint)
+12. [OK] analytics.iportal.ru                     (clean: 0, ad: 2886, pages: 4, name-hint)
+13. [OK] api-common.tbank-online.com              (clean: 0, ad: 30, pages: 1)
+14. [OK] api.lenta.ru                             (clean: 24, ad: 12, pages: 1)
+15. [OK] api.mindbox.ru                           (clean: 0, ad: 42, pages: 1)
+16. [OK] api.mk.ru                                (clean: 12, ad: 6, pages: 1)
+17. [OK] api.okcdn.ru                             (clean: 0, ad: 96, pages: 2)
+18. [OK] api.onesignal.com                        (clean: 180, ad: 90, pages: 3)
+19. [OK] api.retail.ru                            (clean: 120, ad: 30, pages: 2)
+20. [OK] api.t-j.ru                               (clean: 72, ad: 70, pages: 1, strong: 1)
+21. [OK] api.vk.ru                                (clean: 0, ad: 48, pages: 2)
+22. [OK] api.vkvideo.ru                           (clean: 0, ad: 102, pages: 2)
+23. [OK] api.yapfiles.ru                          (clean: 0, ad: 39, pages: 1)
+24. [OK] apps.ign.com                             (clean: 46, ad: 0, pages: 2)
+25. [OK] assets-prd.ignimgs.com                   (clean: 65, ad: 84, pages: 2)
+26. [OK] assets.adobedtm.com                      (clean: 0, ad: 120, pages: 2)
+27. [OK] assets.ign.com                           (clean: 96, ad: 48, pages: 1)
+28. [OK] atlas.rambler.ru                         (clean: 36, ad: 12, pages: 1)
+29. [OK] auth.rambler.ru                          (clean: 82, ad: 18, pages: 1)
+30. [OK] autofill.yandex.ru                       (clean: 100, ad: 60, pages: 3)
+31. [OK] avatars.mds.yandex.net                   (clean: 715, ad: 2808, pages: 22)
+32. [OK] back.tourdom.ru                          (clean: 34, ad: 0, pages: 2)
+33. [OK] bazr.ru                                  (clean: 0, ad: 108, pages: 1)
+34. [OK] bl.rutube.ru                             (clean: 0, ad: 12, pages: 1)
+35. [OK] bordeaux.futurecdn.net                   (clean: 0, ad: 54, pages: 2)
+36. [OK] buy-eu.piano.io                          (clean: 35, ad: 129, pages: 1)
+37. [OK] c.pravo.ru                               (clean: 133, ad: 24, pages: 2)
+38. [OK] c2-eu.piano.io                           (clean: 0, ad: 24, pages: 2)
+39. [OK] cdn-s01.rambler.ru                       (clean: 24, ad: 93, pages: 3)
+40. [OK] cdn.ampproject.org                       (clean: 0, ad: 90, pages: 1)
+41. [OK] cdn.banki.ru                             (clean: 3083, ad: 1176, pages: 2)
+42. [OK] cdn.bazr.ru                              (clean: 10, ad: 138, pages: 1)
+43. [OK] cdn.cookielaw.org                        (clean: 0, ad: 144, pages: 2)
+44. [OK] cdn.dp.ru                                (clean: 34, ad: 0, pages: 2)
+45. [OK] cdn.fishki.net                           (clean: 233, ad: 0, pages: 2)
+46. [OK] cdn.forbes.ru                            (clean: 2460, ad: 1104, pages: 1)
+47. [OK] cdn.hsmedia.ru                           (clean: 19200, ad: 16737, pages: 4)
+48. [OK] cdn.iportal.ru                           (clean: 110, ad: 30, pages: 2)
+49. [OK] cdn.iz.ru                                (clean: 3125, ad: 144, pages: 2)
+50. [OK] cdn.jsdelivr.net                         (clean: 0, ad: 39, pages: 1)
+51. [OK] cdn.mos.cms.futurecdn.net                (clean: 140, ad: 174, pages: 2)
+52. [OK] cdn.onesignal.com                        (clean: 120, ad: 162, pages: 3)
+53. [OK] cdn.optimizely.com                       (clean: 0, ad: 63, pages: 2)
+54. [OK] cdn.privacy-mgmt.com                     (clean: 30, ad: 582, pages: 3)
+55. [OK] cdn.setka.news                           (clean: 5, ad: 6, pages: 1)
+56. [OK] cdn.t-static.ru                          (clean: 5, ad: 186, pages: 2)
+57. [OK] cdn.tinypass.com                         (clean: 0, ad: 42, pages: 2)
+58. [OK] cdn.tourprom.ru                          (clean: 238, ad: 0, pages: 1)
+59. [OK] cdn.uxfeedback.ru                        (clean: 0, ad: 156, pages: 2)
+60. [OK] cdn.viafoura.net                         (clean: 0, ad: 42, pages: 2)
+61. [OK] cdn.viqeo.tv                             (clean: 5, ad: 48, pages: 3)
+62. [OK] cdn.ziffstatic.com                       (clean: 55, ad: 485, pages: 2, strong: 2)
+63. [OK] cdn10.vedomosti.ru                       (clean: 2227, ad: 90, pages: 1, группа x3)
+64. [OK] cdn28.vedomosti.ru                       (clean: 2227, ad: 90, pages: 1, группа x3)
+65. [OK] cdn5.vedomosti.ru                        (clean: 2227, ad: 90, pages: 2, группа x3)
+66. [OK] cdnjs.cloudflare.com                     (clean: 0, ad: 273, pages: 3)
+67. [OK] cfg.tbank-online.com                     (clean: 0, ad: 18, pages: 1)
+68. [OK] challenges.cloudflare.com                (clean: 0, ad: 33, pages: 1)
+69. [OK] champagne.futurecdn.net                  (clean: 0, ad: 54, pages: 2)
+70. [OK] code.jquery.com                          (clean: 0, ad: 42, pages: 2)
+71. [OK] connect.ok.ru                            (clean: 0, ad: 12, pages: 1)
+72. [OK] consent.cmp.oath.com                     (clean: 0, ad: 42, pages: 2)
+73. [OK] counter.yadro.ru                         (clean: 220, ad: 1794, pages: 36, name-hint)
+74. [OK] cs.pikabu.ru                             (clean: 1011, ad: 168, pages: 1, группа x8)
+75. [OK] cs13.pikabu.ru                           (clean: 1011, ad: 168, pages: 1, группа x8)
+76. [OK] cs14.pikabu.ru                           (clean: 1011, ad: 168, pages: 1, группа x8)
+77. [OK] cs17.pikabu.ru                           (clean: 1011, ad: 168, pages: 1, группа x8)
+78. [OK] cs18.pikabu.ru                           (clean: 1011, ad: 168, pages: 1, группа x8)
+79. [OK] cs45.pikabu.ru                           (clean: 1011, ad: 168, pages: 1, группа x8)
+80. [OK] cs5.pikabu.ru                            (clean: 1011, ad: 168, pages: 1, группа x8)
+81. [OK] cs6.pikabu.ru                            (clean: 1011, ad: 168, pages: 1, группа x8)
+82. [OK] css.yuga.ru                              (clean: 177, ad: 0, pages: 2)
+83. [OK] developers.rambler.ru                    (clean: 12, ad: 60, pages: 2)
+84. [OK] did.tech.euronews.com                    (clean: 72, ad: 36, pages: 2)
+85. [OK] dumpster.cdn.sports.ru                   (clean: 294, ad: 24, pages: 2)
+86. [OK] dzen.ru                                  (clean: 5, ad: 6, pages: 1)
+87. [OK] ec.yimg.com                              (clean: 0, ad: 270, pages: 2)
+88. [OK] embeds.rambler.ru                        (clean: 94, ad: 234, pages: 1)
+89. [OK] emp.bbci.co.uk                           (clean: 40, ad: 42, pages: 2)
+90. [OK] err.lenta.ru                             (clean: 264, ad: 108, pages: 1)
+91. [OK] favicon.yandex.net                       (clean: 355, ad: 96, pages: 6)
+92. [OK] fcpe.beeline.ru                          (clean: 15, ad: 18, pages: 3)
+93. [OK] federated-id.live.api.bbc.co.uk          (clean: 40, ad: 18, pages: 1)
+94. [OK] feeds.kommersant.ru                      (clean: 34, ad: 60, pages: 2)
+95. [OK] filearchive.cnews.ru                     (clean: 204, ad: 0, pages: 2)
+96. [OK] files.1mi.media                          (clean: 355, ad: 1434, pages: 2)
+97. [OK] finance.mail.ru                          (clean: 205, ad: 114, pages: 1)
+98. [OK] finance.rambler.ru                       (clean: 12, ad: 0, pages: 1)
+99. [OK] firebaseinstallations.googleapis.com     (clean: 80, ad: 36, pages: 2)
+100. [OK] fishki.net                               (clean: 919, ad: 42, pages: 2)
+101. [OK] fonts.googleapis.com                     (clean: 990, ad: 204, pages: 15)
+102. [OK] fonts.gstatic.com                        (clean: 405, ad: 162, pages: 11)
+103. [OK] forms.ign.com                            (clean: 216, ad: 84, pages: 2)
+104. [OK] freyr.futurecdn.net                      (clean: 0, ad: 42, pages: 2)
+105. [OK] g.ign.com                                (clean: 24, ad: 12, pages: 2)
+106. [OK] gazeta.press                             (clean: 12, ad: 0, pages: 1)
+107. [OK] gazeta.ru                                (clean: 12, ad: 0, pages: 1)
+108. [OK] geo.yahoo.com                            (clean: 120, ad: 360, pages: 2)
+109. [OK] geolocation.onetrust.com                 (clean: 0, ad: 24, pages: 2)
+110. [OK] gn-web-assets.api.bbc.com                (clean: 82, ad: 54, pages: 2)
+111. [OK] i.otzovik.com                            (clean: 68, ad: 0, pages: 1, группа x3)
+112. [OK] i2020.otzovik.com                        (clean: 68, ad: 0, pages: 1, группа x3)
+113. [OK] i2026.otzovik.com                        (clean: 68, ad: 0, pages: 1, группа x3)
+114. [OK] ia.box                                   (clean: 10, ad: 12, pages: 2)
+115. [OK] icdn.lenta.ru                            (clean: 1257, ad: 0, pages: 1)
+116. [OK] ichef.bbci.co.uk                         (clean: 780, ad: 210, pages: 2)
+117. [OK] id.sber.ru                               (clean: 0, ad: 225, pages: 3)
+118. [OK] id.tbank.ru                              (clean: 0, ad: 30, pages: 1)
+119. [OK] im2.kommersant.ru                        (clean: 3027, ad: 1342, pages: 2, strong: 4)
+120. [OK] image.sendsay.ru                         (clean: 0, ad: 39, pages: 2)
+121. [OK] images.euronews.com                      (clean: 969, ad: 0, pages: 2)
+122. [OK] images.justwatch.com                     (clean: 10, ad: 12, pages: 1)
+123. [OK] img.gazeta.ru                            (clean: 68, ad: 0, pages: 1)
+124. [OK] img.imgsmail.ru                          (clean: 0, ad: 54, pages: 2)
+125. [OK] img.yuga.ru                              (clean: 24, ad: 0, pages: 2)
+126. [OK] imgredirect.rambler.ru                   (clean: 24, ad: 12, pages: 1)
+127. [OK] imgs2.imgsmail.ru                        (clean: 240, ad: 96, pages: 2)
+128. [OK] imgserve.rambler.ru                      (clean: 36, ad: 114, pages: 3)
+129. [OK] imgstats.rambler.ru                      (clean: 34, ad: 0, pages: 1)
+130. [OK] informer.yandex.ru                       (clean: 100, ad: 24, pages: 4)
+131. [OK] infox.ru                                 (clean: 12, ad: 0, pages: 1)
+132. [OK] irecommend.ru                            (clean: 2080, ad: 162, pages: 2)
+133. [OK] iv.okcdn.ru                              (clean: 10, ad: 12, pages: 2)
+134. [OK] iz.ru                                    (clean: 570, ad: 18, pages: 2)
+135. [OK] js.hostingradio.ru                       (clean: 0, ad: 12, pages: 1)
+136. [OK] js.yuga.ru                               (clean: 437, ad: 60, pages: 2)
+137. [OK] jsapi.login.yahoo.com                    (clean: 128, ad: 12, pages: 2)
+138. [OK] kp.ru                                    (clean: 48, ad: 0, pages: 2)
+139. [OK] lenta.ru                                 (clean: 84, ad: 30, pages: 2)
+140. [OK] lf16-tiktok-web.tiktokcdn-us.com         (clean: 0, ad: 21, pages: 1)
+141. [OK] lf16-tiktok-web.ttwstatic.com            (clean: 0, ad: 24, pages: 1)
+142. [OK] lh3.googleusercontent.com                (clean: 5, ad: 6, pages: 1)
+143. [OK] loc.yahoo.com                            (clean: 128, ad: 12, pages: 2)
+144. [OK] login.vk.com                             (clean: 0, ad: 24, pages: 1)
+145. [OK] login.vk.ru                              (clean: 0, ad: 24, pages: 2)
+146. [OK] logx.optimizely.com                      (clean: 0, ad: 12, pages: 1)
+147. [OK] mail.rambler.ru                          (clean: 24, ad: 6, pages: 1)
+148. [OK] market.cnews.ru                          (clean: 12, ad: 6, pages: 1)
+149. [OK] marketingplatform.google.com             (clean: 10, ad: 12, pages: 2)
+150. [OK] mcdn.imgsmail.ru                         (clean: 30, ad: 54, pages: 2)
+151. [OK] media-poll.mail.ru                       (clean: 72, ad: 36, pages: 2)
+152. [OK] media-trend.mail.ru                      (clean: 276, ad: 114, pages: 2)
+153. [OK] media.ixbt.com                           (clean: 476, ad: 0, pages: 2)
+154. [OK] media.ixbt.video                         (clean: 15, ad: 18, pages: 1)
+155. [OK] medvejiyugol.mirtesen.ru                 (clean: 24, ad: 0, pages: 1)
+156. [OK] meta.hostingradio.ru                     (clean: 0, ad: 24, pages: 1)
+157. [OK] mirtesen.ru                              (clean: 0, ad: 24, pages: 2)
+158. [OK] mollusk.apis.ign.com                     (clean: 96, ad: 24, pages: 2)
+159. [OK] ms.vkvideo.ru                            (clean: 0, ad: 12, pages: 1)
+160. [OK] mybbc-analytics.files.bbci.co.uk         (clean: 0, ad: 213, pages: 2, name-hint)
+161. [OK] n1s1.hsmedia.ru                          (clean: 1040, ad: 442, pages: 4, strong: 4)
+162. [OK] news.google.com                          (clean: 0, ad: 96, pages: 4)
+163. [OK] news.mail.ru                             (clean: 234, ad: 90, pages: 1)
+164. [OK] news.rambler.ru                          (clean: 1600, ad: 66, pages: 1)
+165. [OK] news.store.rambler.ru                    (clean: 119, ad: 0, pages: 1)
+166. [OK] nexus-gateway-prod.media.yahoo.com       (clean: 224, ad: 24, pages: 2)
+167. [OK] ngs.ru                                   (clean: 166, ad: 48, pages: 2)
+168. [OK] notifications.viafoura.co                (clean: 0, ad: 24, pages: 2)
+169. [OK] ok6-6.vkuser.net                         (clean: 10, ad: 12, pages: 1)
+170. [OK] opis-cdn.tinkoffjournal.ru               (clean: 140, ad: 210, pages: 2)
+171. [OK] otzovik.com                              (clean: 596, ad: 36, pages: 2)
+172. [OK] oyster.ignimgs.com                       (clean: 20, ad: 24, pages: 2)
+173. [OK] photobooth.cdn.sports.ru                 (clean: 731, ad: 0, pages: 2)
+174. [OK] pic.rtbcdn.ru                            (clean: 5, ad: 6, pages: 1)
+175. [OK] pikabu.ru                                (clean: 101, ad: 60, pages: 2)
+176. [OK] platform.twitter.com                     (clean: 0, ad: 183, pages: 4)
+177. [OK] player.mt.ru                             (clean: 0, ad: 24, pages: 2)
+178. [OK] pogoda.imgsmail.ru                       (clean: 5, ad: 6, pages: 1)
+179. [OK] polls-media.t-static.ru                  (clean: 0, ad: 39, pages: 1)
+180. [OK] polls.tbank.ru                           (clean: 0, ad: 18, pages: 1)
+181. [OK] portal.mail.ru                           (clean: 48, ad: 24, pages: 2)
+182. [OK] pravo.ru                                 (clean: 667, ad: 80, pages: 2, strong: 2)
+183. [OK] probe.mddc.t-j.ru                        (clean: 24, ad: 12, pages: 2)
+184. [OK] prostopollitik.mirtesen.ru               (clean: 12, ad: 0, pages: 1)
+185. [OK] quotiq.ru                                (clean: 120, ad: 234, pages: 2)
+186. [OK] r.mradx.net                              (clean: 270, ad: 942, pages: 3)
+187. [OK] rbc.ru                                   (clean: 12, ad: 0, pages: 1)
+188. [OK] rcmjs.rambler.ru                         (clean: 17, ad: 75, pages: 3)
+189. [OK] recaptcha.net                            (clean: 0, ad: 39, pages: 1)
+190. [OK] region1.analytics.google.com             (clean: 5, ad: 312, pages: 4, name-hint)
+191. [OK] resizer.mail.ru                          (clean: 34, ad: 0, pages: 2)
+192. [OK] ria.ru                                   (clean: 154, ad: 128, pages: 2, strong: 2)
+193. [OK] river-3-374.rtbcdn.ru                    (clean: 0, ad: 48, pages: 1)
+194. [OK] rozetked.me                              (clean: 769, ad: 12, pages: 2)
+195. [OK] rutube.ru                                (clean: 0, ad: 60, pages: 1)
+196. [OK] s.rbk.ru                                 (clean: 175, ad: 1638, pages: 1, группа x2)
+197. [OK] s.yimg.com                               (clean: 40, ad: 666, pages: 2)
+198. [OK] s0.rbk.ru                                (clean: 175, ad: 1638, pages: 1, группа x2)
+199. [OK] s01.stc.yc.kpcdn.net                     (clean: 225, ad: 782, pages: 2, группа x4)
+200. [OK] s01.yapfiles.ru                          (clean: 45, ad: 60, pages: 2, группа x2)
+201. [OK] s02.api.yc.kpcdn.net                     (clean: 0, ad: 12, pages: 1)
+202. [OK] s02.yapfiles.ru                          (clean: 45, ad: 60, pages: 1, группа x2)
+203. [OK] s09.stc.yc.kpcdn.net                     (clean: 225, ad: 782, pages: 1, группа x4)
+204. [OK] s12.stc.yc.kpcdn.net                     (clean: 225, ad: 782, pages: 1, группа x4)
+205. [OK] s13.stc.yc.kpcdn.net                     (clean: 225, ad: 782, pages: 1, группа x4)
+206. [OK] s3-cdn.iportal.ru                        (clean: 2305, ad: 978, pages: 4)
+207. [OK] sdk-api.apptracer.ru                     (clean: 0, ad: 72, pages: 3)
+208. [OK] search-api.fie.futurecdn.net             (clean: 15, ad: 6, pages: 1)
+209. [OK] sendsay.ru                               (clean: 0, ad: 12, pages: 1)
+210. [OK] senoval-master.cdn.sports.ru             (clean: 312, ad: 156, pages: 2)
+211. [OK] senoval.cdn.sports.ru                    (clean: 3589, ad: 120, pages: 2)
+212. [OK] sentry-office.forbes.ru                  (clean: 60, ad: 30, pages: 1)
+213. [OK] sentry-saas.rambler-co.ru                (clean: 0, ad: 60, pages: 2)
+214. [OK] sentry.io                                (clean: 0, ad: 60, pages: 2)
+215. [OK] sentry.rarus.ru                          (clean: 0, ad: 24, pages: 2)
+216. [OK] service.pravo.ru                         (clean: 24, ad: 92, pages: 2, strong: 2)
+217. [OK] setka.news                               (clean: 15, ad: 63, pages: 1)
+218. [OK] sf16-website-login.neutral.ttwstatic.com (clean: 0, ad: 180, pages: 3)
+219. [OK] site.yandex.net                          (clean: 120, ad: 162, pages: 2)
+220. [OK] slice.vanilla.futurecdn.net              (clean: 0, ad: 54, pages: 2)
+221. [OK] smartcaptcha.yandexcloud.net             (clean: 0, ad: 882, pages: 2)
+222. [OK] smartmedia.mail.ru                       (clean: 24, ad: 12, pages: 2)
+223. [OK] snippets.1mi.media                       (clean: 45, ad: 54, pages: 2)
+224. [OK] speech.1c.ai                             (clean: 0, ad: 69, pages: 1)
+225. [OK] sso-forms-prod.t-static.ru               (clean: 0, ad: 27, pages: 1)
+226. [OK] st.vk.ru                                 (clean: 30, ad: 375, pages: 1)
+227. [OK] st.vkvideo.ru                            (clean: 30, ad: 201, pages: 1)
+228. [OK] stat.tildaapi.com                        (clean: 0, ad: 42, pages: 1, name-hint)
+229. [OK] static.bbci.co.uk                        (clean: 40, ad: 42, pages: 2)
+230. [OK] static.cloudflareinsights.com            (clean: 0, ad: 122, pages: 1, strong: 2)
+231. [OK] static.cnews.ru                          (clean: 374, ad: 0, pages: 2)
+232. [OK] static.euronews.com                      (clean: 17, ad: 0, pages: 1)
+233. [OK] static.files.bbci.co.uk                  (clean: 2520, ad: 2109, pages: 2)
+234. [OK] static.gazeta.ru                         (clean: 744, ad: 76, pages: 1, strong: 1)
+235. [OK] static.mk.ru                             (clean: 272, ad: 0, pages: 1)
+236. [OK] static.rambler.ru                        (clean: 945, ad: 90, pages: 1)
+237. [OK] static.rutube.ru                         (clean: 65, ad: 110, pages: 1)
+238. [OK] static.tildacdn.com                      (clean: 25, ad: 57, pages: 1)
+239. [OK] static4.banki.ru                         (clean: 17, ad: 0, pages: 1)
+240. [OK] stats.mos.ru                             (clean: 5, ad: 48, pages: 3, name-hint)
+241. [OK] stg.html-load.com                        (clean: 0, ad: 42, pages: 2)
+242. [OK] storage.pravo.ru                         (clean: 731, ad: 0, pages: 2)
+243. [OK] strm-fra-04.strm.yandex.net              (clean: 45, ad: 12, pages: 1, группа x2)
+244. [OK] strm-fra-05.strm.yandex.net              (clean: 45, ad: 12, pages: 1, группа x2)
+245. [OK] strm.yandex.ru                           (clean: 40, ad: 12, pages: 2)
+246. [OK] sun9-50.vkuserphoto.ru                   (clean: 5, ad: 6, pages: 1)
+247. [OK] surge.lenta.ru                           (clean: 48, ad: 12, pages: 1)
+248. [OK] sync.inmobi.com                          (clean: 5, ad: 76, pages: 1, strong: 1, name-hint)
+249. [OK] syndication.twitter.com                  (clean: 5, ad: 42, pages: 3)
+250. [OK] t-j.ru                                   (clean: 72, ad: 12, pages: 2)
+251. [OK] t.sports.ru                              (clean: 600, ad: 432, pages: 4)
+252. [OK] templates.cds.yahoo.com                  (clean: 128, ad: 12, pages: 2)
+253. [OK] tj-static2-origin.t-static.ru            (clean: 1110, ad: 2934, pages: 2)
+254. [OK] tn.fishki.net                            (clean: 1414, ad: 0, pages: 2)
+255. [OK] top-fwz1.mail.ru                         (clean: 531, ad: 3609, pages: 32)
+256. [OK] tourprom.ru                              (clean: 12, ad: 0, pages: 1)
+257. [OK] trafffgen.rambler.ru                     (clean: 12, ad: 0, pages: 1)
+258. [OK] tyrion.viafoura.co                       (clean: 0, ad: 72, pages: 2)
+259. [OK] uaas.yandex.ru                           (clean: 120, ad: 72, pages: 3)
+260. [OK] udc.yahoo.com                            (clean: 448, ad: 84, pages: 2)
+261. [OK] vanilla.futurecdn.net                    (clean: 330, ad: 474, pages: 2)
+262. [OK] visor.sberbank.ru                        (clean: 10, ad: 48, pages: 3)
+263. [OK] vk.com                                   (clean: 45, ad: 309, pages: 10)
+264. [OK] vk.ru                                    (clean: 5, ad: 66, pages: 3)
+265. [OK] vk6-29.vkuser.net                        (clean: 0, ad: 180, pages: 1)
+266. [OK] vkvideo.ru                               (clean: 5, ad: 6, pages: 1)
+267. [OK] weather.rambler.ru                       (clean: 12, ad: 6, pages: 1)
+268. [OK] web-cdn.api.bbci.co.uk                   (clean: 40, ad: 24, pages: 2)
+269. [OK] webasr.yandex.net                        (clean: 100, ad: 24, pages: 2)
+270. [OK] widget-api.uxfeedback.ru                 (clean: 0, ad: 18, pages: 1)
+271. [OK] www.banki.ru                             (clean: 209, ad: 112, pages: 2, strong: 1)
+272. [OK] www.bbc.co.uk                            (clean: 40, ad: 24, pages: 2)
+273. [OK] www.bbc.com                              (clean: 24, ad: 0, pages: 2)
+274. [OK] www.cnews.ru                             (clean: 1689, ad: 30, pages: 2)
+275. [OK] www.dp.ru                                (clean: 1599, ad: 240, pages: 2)
+276. [OK] www.e1.ru                                (clean: 118, ad: 30, pages: 2)
+277. [OK] www.euronews.com                         (clean: 2285, ad: 756, pages: 2)
+278. [OK] www.fontanka.ru                          (clean: 178, ad: 54, pages: 2)
+279. [OK] www.forbes.ru                            (clean: 286, ad: 108, pages: 1)
+280. [OK] www.gazeta.press                         (clean: 12, ad: 12, pages: 2)
+281. [OK] www.gazeta.ru                            (clean: 303, ad: 120, pages: 1)
+282. [OK] www.google.ca                            (clean: 5, ad: 46, pages: 1, strong: 1)
+283. [OK] www.google.ch                            (clean: 5, ad: 46, pages: 1, strong: 1)
+284. [OK] www.google.com                           (clean: 0, ad: 453, pages: 7, strong: 6)
+285. [OK] www.google.de                            (clean: 10, ad: 92, pages: 2, strong: 2)
+286. [OK] www.google.dk                            (clean: 5, ad: 46, pages: 1, strong: 1)
+287. [OK] www.googletagmanager.com                 (clean: 10, ad: 1326, pages: 25)
+288. [OK] www.gstatic.com                          (clean: 20, ad: 87, pages: 2)
+289. [OK] www.ign.com                              (clean: 24, ad: 0, pages: 2)
+290. [OK] www.infox.ru                             (clean: 624, ad: 0, pages: 1)
+291. [OK] www.interfax.ru                          (clean: 1476, ad: 12, pages: 2)
+292. [OK] www.ixbt.com                             (clean: 1000, ad: 102, pages: 2)
+293. [OK] www.kommersant.ru                        (clean: 130, ad: 24, pages: 2)
+294. [OK] www.kp.ru                                (clean: 70, ad: 18, pages: 2)
+295. [OK] www.mk.ru                                (clean: 184, ad: 12, pages: 2)
+296. [OK] www.rambler.ru                           (clean: 36, ad: 18, pages: 1)
+297. [OK] www.rbc.ru                               (clean: 192, ad: 90, pages: 1)
+298. [OK] www.retail.ru                            (clean: 4079, ad: 1446, pages: 2)
+299. [OK] www.rosbalt.ru                           (clean: 120, ad: 36, pages: 2)
+300. [OK] www.sports.ru                            (clean: 462, ad: 294, pages: 4)
+301. [OK] www.tbank.ru                             (clean: 0, ad: 24, pages: 1)
+302. [OK] www.techradar.com                        (clean: 1637, ad: 792, pages: 2, strong: 6)
+303. [OK] www.temu.com                             (clean: 0, ad: 104, pages: 1, strong: 2)
+304. [OK] www.tourdom.ru                           (clean: 2306, ad: 186, pages: 2)
+305. [OK] www.tourprom.ru                          (clean: 500, ad: 72, pages: 1)
+306. [OK] www.travelpayouts.com                    (clean: 0, ad: 24, pages: 2)
+307. [OK] www.vedomosti.ru                         (clean: 24, ad: 0, pages: 2)
+308. [OK] www.yahoo.com                            (clean: 4982, ad: 90, pages: 2)
+309. [OK] www.yandex.ru                            (clean: 20, ad: 144, pages: 4)
+310. [OK] www.yapfiles.ru                          (clean: 40, ad: 225, pages: 2)
+311. [OK] www.yaplakal.com                         (clean: 1510, ad: 0, pages: 2)
+312. [OK] www.yuga.ru                              (clean: 211, ad: 0, pages: 2)
+313. [OK] xray.mail.ru                             (clean: 132, ad: 66, pages: 2)
+314. [OK] yandex.ru                                (clean: 1355, ad: 35681, pages: 44, strong: 216)
+315. [OK] yast.rutube.ru                           (clean: 15, ad: 18, pages: 1)
+316. [OK] yastatic.net                             (clean: 85, ad: 27759, pages: 45)
+317. [OK] zn4.cdn.net.ru                           (clean: 15, ad: 18, pages: 2)
