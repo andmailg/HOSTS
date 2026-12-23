@@ -87,6 +87,7 @@
 0.0.0.0 p.ad.gt
 0.0.0.0 pixels.ad.gt
 0.0.0.0 ad4m.at
+0.0.0.0 us1rtb-user-sync.adbind.net
 0.0.0.0 rtb.adbustr.com
 0.0.0.0 analytics.adcanvas.com
 0.0.0.0 media.adcanvas.com
@@ -243,6 +244,7 @@
 0.0.0.0 ssp.advertronic.io
 0.0.0.0 cdn.advideo.ru
 0.0.0.0 faststat.advideo.ru
+0.0.0.0 login.advideo.ru
 0.0.0.0 stat.advideo.ru
 0.0.0.0 cm-mx.advolve.io
 0.0.0.0 adx.bid
@@ -379,6 +381,7 @@
 0.0.0.0 cookiesync.api.bliink.io
 0.0.0.0 tr.blismedia.com
 0.0.0.0 connect.blockboardtech.com
+0.0.0.0 sync.graph.bluecava.com
 0.0.0.0 cm.bluevoox.com
 0.0.0.0 ogury.cm.bluevoox.com
 0.0.0.0 phx.bmtrcs.com
@@ -418,6 +421,7 @@
 0.0.0.0 a2044.casalemedia.com
 0.0.0.0 a2587.casalemedia.com
 0.0.0.0 a3619.casalemedia.com
+0.0.0.0 a3728.casalemedia.com
 0.0.0.0 a4123.casalemedia.com
 0.0.0.0 a5057.casalemedia.com
 0.0.0.0 a6038.casalemedia.com
@@ -536,6 +540,7 @@
 0.0.0.0 gum.criteo.com
 0.0.0.0 mug.criteo.com
 0.0.0.0 ssp-sync.criteo.com
+0.0.0.0 widget.criteo.com
 0.0.0.0 ads.eu.criteo.com
 0.0.0.0 ads.us.criteo.com
 0.0.0.0 cat.fr3.eu.criteo.com
@@ -557,6 +562,7 @@
 0.0.0.0 ipac.ctnsnet.com
 0.0.0.0 x.ctrltech.ai
 0.0.0.0 bid.ctv.house
+0.0.0.0 prebid.cwi.re
 0.0.0.0 cxense.com
 0.0.0.0 cdn.cxense.com
 0.0.0.0 comcluster.cxense.com
@@ -960,6 +966,7 @@
 0.0.0.0 cs-rtb.minutemedia-prebid.com
 0.0.0.0 cs.minutemedia-prebid.com
 0.0.0.0 pbs-cs.minutemedia-prebid.com
+0.0.0.0 fetch.mivarquen.xyz
 0.0.0.0 ml314.com
 0.0.0.0 in.ml314.com
 0.0.0.0 vi.ml314.com
@@ -1252,6 +1259,7 @@
 0.0.0.0 vp.rambler.ru
 0.0.0.0 api.vp.rambler.ru
 0.0.0.0 metrics.rapidedge.io
+0.0.0.0 us1rtb-user-sync.rapidtag.net
 0.0.0.0 sync.rbstsystems.live
 0.0.0.0 pbs-bunny.receptivity.io
 0.0.0.0 pbs.receptivity.io
@@ -1588,6 +1596,7 @@
 0.0.0.0 yahoo2.global.transmit.live
 0.0.0.0 sentry.travelata.ru
 0.0.0.0 ads.travelaudience.com
+0.0.0.0 de.eu.travelaudience.com
 0.0.0.0 partners.tremorhub.com
 0.0.0.0 a.tribalfusion.com
 0.0.0.0 s.tribalfusion.com
@@ -1597,7 +1606,10 @@
 0.0.0.0 cdn.trust-id.ru
 0.0.0.0 id.trust-id.ru
 0.0.0.0 hb.trustedstack.com
+0.0.0.0 hblg-nv.hb.trustedstack.com
+0.0.0.0 hblg.hb.trustedstack.com
 0.0.0.0 lg1.hb.trustedstack.com
+0.0.0.0 trackingeventsny.tsbluebox.com
 0.0.0.0 tsdtocl.com
 0.0.0.0 tt.ttarget.ru
 0.0.0.0 ad.turn.com
