@@ -87,6 +87,8 @@
 0.0.0.0 p.ad.gt
 0.0.0.0 pixels.ad.gt
 0.0.0.0 ad4m.at
+0.0.0.0 as.ad4m.at
+0.0.0.0 rs.ad4m.at
 0.0.0.0 us1rtb-user-sync.adbind.net
 0.0.0.0 rtb.adbustr.com
 0.0.0.0 analytics.adcanvas.com
@@ -162,6 +164,7 @@
 0.0.0.0 acdn.adnxs.com
 0.0.0.0 ib.adnxs.com
 0.0.0.0 lax1-ib.adnxs.com
+0.0.0.0 nym2-ib.adnxs.com
 0.0.0.0 secure.adnxs.com
 0.0.0.0 sync.adotmob.com
 0.0.0.0 cdn.adplay.ru
@@ -677,6 +680,7 @@
 0.0.0.0 sync-tm.everesttech.net
 0.0.0.0 c.evidon.com
 0.0.0.0 l.evidon.com
+0.0.0.0 sync.ex.co
 0.0.0.0 m.exactag.com
 0.0.0.0 swim.excellentwave.me
 0.0.0.0 load77.exelator.com
@@ -736,6 +740,7 @@
 0.0.0.0 adserver.gear-hub.ru
 0.0.0.0 gamd.hit.gemius.pl
 0.0.0.0 ls.hit.gemius.pl
+0.0.0.0 pm.geniusmonkey.com
 0.0.0.0 rumcdn.geoedge.be
 0.0.0.0 wrappers.geoedge.be
 0.0.0.0 pixel.getads.ru
@@ -965,6 +970,7 @@
 0.0.0.0 rtb-use.mfadsrvr.com
 0.0.0.0 rtb.mfadsrvr.com
 0.0.0.0 cm.mgid.com
+0.0.0.0 trck.miles-and-more-kreditkarte.com
 0.0.0.0 t-de.mindtake.com
 0.0.0.0 t.mindtake.com
 0.0.0.0 cs-rtb.minutemedia-prebid.com
@@ -1036,6 +1042,7 @@
 0.0.0.0 cdn.nexus-network-systems.com
 0.0.0.0 rtb.nexverse.ai
 0.0.0.0 fast.nexx360.io
+0.0.0.0 cdn.ngs.ru
 0.0.0.0 lciapi.ninthdecimal.com
 0.0.0.0 t.dsp.nitrortb.ru
 0.0.0.0 nodals.io
@@ -1104,6 +1111,7 @@
 0.0.0.0 eu-u.openx.net
 0.0.0.0 google-bidout-d.openx.net
 0.0.0.0 ox-rtb-us-west1.openx.net
+0.0.0.0 ox-rtb-us-west2.openx.net
 0.0.0.0 pbs-us-east.openx.net
 0.0.0.0 rtb.openx.net
 0.0.0.0 tmn-d.openx.net
@@ -1319,6 +1327,7 @@
 0.0.0.0 sync.rmdsp.ru
 0.0.0.0 cloud.roistat.com
 0.0.0.0 exctg.roller.de
+0.0.0.0 coil.rosespark.info
 0.0.0.0 wt.rqtrk.eu
 0.0.0.0 zd.rqtrk.eu
 0.0.0.0 zm.rqtrk.eu
@@ -1445,6 +1454,7 @@
 0.0.0.0 csync-apac.smartadserver.com
 0.0.0.0 csync-us.smartadserver.com
 0.0.0.0 csync.smartadserver.com
+0.0.0.0 qc.smartadserver.com
 0.0.0.0 rtb-csync.smartadserver.com
 0.0.0.0 rtbvast-use1.smartadserver.com
 0.0.0.0 ssb-global.smartadserver.com
@@ -1491,6 +1501,7 @@
 0.0.0.0 csync-apac.smilewanted.com
 0.0.0.0 csync.smilewanted.com
 0.0.0.0 tg.socdm.com
+0.0.0.0 beacon.sojern.com
 0.0.0.0 solfrin.com
 0.0.0.0 chap.solidhill.pro
 0.0.0.0 sync.go.sonobi.com
@@ -1573,6 +1584,7 @@
 0.0.0.0 sync.techdsp.ru
 0.0.0.0 ad-cdn.technoratimedia.com
 0.0.0.0 sync.technoratimedia.com
+0.0.0.0 uat-net.technoratimedia.com
 0.0.0.0 hawk.techradar.com
 0.0.0.0 telecid.ru
 0.0.0.0 hunt.terracereads.com
